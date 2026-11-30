@@ -1,0 +1,290 @@
+{
+  "slug": "2026-12",
+  "issue": 2,
+  "date": "2026-12-02",
+  "sr": {
+    "subject": "Hladna jutra: zagrej auto dok je još na kablu",
+    "preheader": "Koliko struje troši predgrevanje i kako da ga uskladiš sa nižom tarifom, šta je novo u Evolako i kako komšija dobija 4 meseca pretplate za 0 RSD.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Decembar donosi hladna jutra. Ovog meseca: kako da kabinu zagreje struja iz mreže, a ne baterija, i šta je novo u Evolako."
+      },
+      {
+        "type": "h2",
+        "text": "Predgrevanje dok je auto na kablu"
+      },
+      {
+        "type": "p",
+        "text": "Kad auto predgrevaš dok je priključen kod kuće, kabinu greje struja iz mreže, a baterija i domet ostaju za vožnju. Po merenju ADAC-a, jedno zagrevanje kabine sa −10 na 20 °C troši 1,5–2,3 kWh. Po noćnoj tarifi u plavoj zoni to je oko 9–14 RSD po jutru, odnosno oko 180–280 RSD za 20 radnih dana."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Podesi vreme polaska",
+            "text": "U aplikaciji auta ili na njegovom ekranu zadaj kada krećeš, pa auto sam počne da greje pre toga. Neka predgrevanje završi u vreme polaska, a ne sat ranije: na −10 °C samo održavanje toplote u kabini traži oko 1,5–2 kW."
+          },
+          {
+            "title": "Uskladi ga sa nižom tarifom",
+            "text": "Niža tarifa traje osam sati, isto leti i zimi: u Beogradu od 24 do 8, u Vojvodini od 23 do 7, a u centralnoj Srbiji od 22 do 6 časova. Ako u Beogradu krećeš u 7.30, celo predgrevanje ide po nižoj tarifi. Za nižu tarifu treba ti dvotarifno brojilo."
+          },
+          {
+            "title": "Ostavi auto na kablu",
+            "text": "Neka auto ostane priključen i kad se baterija napuni: Tesla to preporučuje po hladnom vremenu, da baterija ostane topla. Za kratku vožnju do prodavnice predgrevanje ti ne treba."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Na mrazu je važna snaga priključka. Šuko utičnica na 10 A daje oko 2,3 kW, a za stalnih 20 °C u kabini na −10 °C treba oko 1,5–2 kW, pa za punjenje ostaje malo. Pojačana utičnica na namenskoj liniji daje do 3,7 kW, a wallbox od 11 kW znatno više, pa auto greje i puni u isto vreme."
+      },
+      {
+        "type": "p",
+        "text": "Evolako START je pojačana utičnica sa MID brojilom koje meri i struju za predgrevanje — 39.000 RSD. WALLBOX od 11 kW košta od 94.000 RSD, a sa MID brojilom 104.000 RSD. To su konačne cene sa osnovnom ugradnjom pored razvodne table; procena na licu mesta je 2.990 RSD i uračunava se u cenu ugradnje."
+      },
+      {
+        "type": "button",
+        "text": "Pročitaj vodič o predgrevanju",
+        "href": "https://www.evolako.rs/predgrevanje-zimi-na-kablu"
+      },
+      {
+        "type": "h2",
+        "text": "Novo u Evolako"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Radimo u celoj Srbiji, a na evolako.rs su sada i stranice za 28 gradova, od Subotice do Vranja.",
+          "Besplatni šabloni za skupštinu stanara: zahtev upravniku, predlog odluke skupštine, saglasnost vlasnika iznajmljene garaže, odgovori na pitanja stanara i čeklista. Besplatni su za sve — i ako punjač ne ugrađuje Evolako.",
+          "Novi vodiči: „Kabl za punjenje električnog automobila“, „MID brojilo za punjač“, „Punjač u garaži i požar“ i „Solarni paneli i električni auto kod kuće“."
+        ]
+      },
+      {
+        "type": "button",
+        "text": "Svi vodiči",
+        "href": "https://www.evolako.rs/vodici"
+      },
+      {
+        "type": "h2",
+        "text": "Moj Evolako i aplikacija"
+      },
+      {
+        "type": "p",
+        "text": "Moj Evolako (app.evolako.rs) je tvoj nalog na webu, bez lozinke — preko Google naloga ili kodom na e-poštu. Posle ugradnje tu stižu mesečni obračuni i tu je tvoj kod preporuke. Kako izgleda iznutra, vidi u demou: primeri podataka iz Novog Sada i Beograda, ništa se ne šalje i ništa se ne plaća. Aplikacija za iPhone i Android stiže uskoro."
+      },
+      {
+        "type": "button",
+        "text": "Otvori demo",
+        "href": "https://app.evolako.rs/demo"
+      },
+      {
+        "type": "h2",
+        "text": "Pozovi komšiju"
+      },
+      {
+        "type": "p",
+        "text": "Imaš Evolako? Tvoj kod preporuke je u Moj Evolako, na ekranu „Pozovi komšiju“. Komšija ga upisuje pre ugradnje, a kad mu komplet bude ugrađen, dobija ukupno 4 meseca pretplate za 0 RSD — 2 povrh 2 koja dobija svaki novi korisnik. Ti dobijaš 2 besplatna meseca za svakog komšiju čiji je komplet ugrađen, a meseci se sabiraju bez ograničenja."
+      },
+      {
+        "type": "button",
+        "text": "Kako radi preporuka",
+        "href": "https://www.evolako.rs/preporuka"
+      },
+      {
+        "type": "p",
+        "text": "Pitanje o predgrevanju ili punjenju kod kuće? Piši na hello@evolako.com — javljamo se u roku od 48 sati."
+      }
+    ]
+  },
+  "en": {
+    "subject": "Cold mornings: warm up your car while it's still plugged in",
+    "preheader": "How much power preheating takes and how to time it with the night rate, what's new at Evolako, and how a neighbor gets 4 months of subscription for 0 RSD.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "December brings cold mornings. This month: how to let the grid, not the battery, warm up your car — and what's new at Evolako."
+      },
+      {
+        "type": "h2",
+        "text": "Preheat while it's plugged in"
+      },
+      {
+        "type": "p",
+        "text": "When you preheat your car while it's plugged in at home, power from the grid heats the cabin, and the battery's charge stays for the road. ADAC measured 1.5–2.3 kWh to warm a cabin from −10 to 20 °C. At the night rate in the EPS blue zone, that comes to about 9–14 RSD per morning, or about 180–280 RSD over 20 workdays."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Set a departure time",
+            "text": "In the car's app or on its screen, set when you're leaving, and the car will start heating on its own. Time it to finish when you leave, not an hour early: at −10 °C, just keeping the cabin warm takes about 1.5–2 kW."
+          },
+          {
+            "title": "Match it to the night rate",
+            "text": "The cheaper night rate lasts eight hours, the same in summer and winter: midnight to 8 a.m. in Belgrade, 11 p.m. to 7 a.m. in Vojvodina, and 10 p.m. to 6 a.m. in central Serbia. If you're in Belgrade and leave at 7:30, all of the preheating runs at the night rate. You need a two-rate meter for this."
+          },
+          {
+            "title": "Leave it plugged in",
+            "text": "Keep the car plugged in even after the battery is full: Tesla recommends this in cold weather to keep the battery warm. For a quick drive to the store, you don't need to preheat."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "text": "In freezing weather, the power of your outlet matters. A regular wall outlet on 10 A gives about 2.3 kW, while keeping the cabin at 20 °C when it's −10 °C outside takes about 1.5–2 kW, leaving little for charging. A heavy-duty outlet on its own circuit gives up to 3.7 kW, and an 11 kW wallbox much more, so the car can heat and charge at the same time."
+      },
+      {
+        "type": "p",
+        "text": "Evolako START is a heavy-duty outlet with a MID meter that also measures the power used for preheating — 39,000 RSD. The 11 kW WALLBOX starts at 94,000 RSD, or 104,000 RSD with a MID meter. These are final prices with basic installation next to the distribution board; the on-site assessment is 2,990 RSD and counts toward the installation price."
+      },
+      {
+        "type": "button",
+        "text": "Read the preheating guide",
+        "href": "https://www.evolako.rs/en/predgrevanje-zimi-na-kablu"
+      },
+      {
+        "type": "h2",
+        "text": "New at Evolako"
+      },
+      {
+        "type": "list",
+        "items": [
+          "We work all over Serbia, and evolako.rs now has pages for 28 cities, from Subotica to Vranje.",
+          "Free templates for the residents' assembly: a request to the building manager, a draft decision, consent from the owner of a rented garage, answers to residents' questions, and a checklist. They're free for everyone, even if Evolako isn't the one installing your charger. The templates themselves are in Serbian.",
+          "New guides on charging cables, MID meters, chargers in garages and fire safety, and solar panels with an electric car at home."
+        ]
+      },
+      {
+        "type": "button",
+        "text": "All guides",
+        "href": "https://www.evolako.rs/en/vodici"
+      },
+      {
+        "type": "h2",
+        "text": "My Evolako and the app"
+      },
+      {
+        "type": "p",
+        "text": "My Evolako (app.evolako.rs) is your account on the web, with no password — sign in with Google or a code sent to your email. After installation, that's where your monthly statements arrive and where you'll find your referral code. To see what it looks like inside, open the demo: sample data from Novi Sad and Belgrade, nothing is sent and nothing is paid. The app for iPhone and Android is coming soon."
+      },
+      {
+        "type": "button",
+        "text": "Open the demo",
+        "href": "https://app.evolako.rs/demo?lang=en"
+      },
+      {
+        "type": "h2",
+        "text": "Invite a neighbor"
+      },
+      {
+        "type": "p",
+        "text": "Already have Evolako? Your referral code is in My Evolako, on the “Invite a neighbor” screen. Your neighbor enters it before installation, and once their kit is installed, they get 4 months of subscription for 0 RSD — 2 on top of the 2 every new customer gets. You get 2 months free for every neighbor whose kit is installed, and the months add up with no limit."
+      },
+      {
+        "type": "button",
+        "text": "How referrals work",
+        "href": "https://www.evolako.rs/en/preporuka"
+      },
+      {
+        "type": "p",
+        "text": "Questions about preheating or charging at home? Email hello@evolako.com — we reply within 48 hours."
+      }
+    ]
+  },
+  "ru": {
+    "subject": "Холодные утра: прогревай машину, пока она на кабеле",
+    "preheader": "Сколько тратит прогрев и как совместить его с ночным тарифом, что нового в Evolako и как сосед получает 4 месяца подписки за 0 RSD.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "В декабре утра уже холодные. В этом выпуске — как сделать, чтобы салон грела сеть, а не батарея, и что нового в Evolako."
+      },
+      {
+        "type": "h2",
+        "text": "Прогрев, пока машина на кабеле"
+      },
+      {
+        "type": "p",
+        "text": "Когда ты прогреваешь машину, пока она подключена дома, салон греет ток из сети, а заряд батареи остаётся на дорогу. По замерам ADAC, один прогрев салона с −10 до 20 °C тратит 1,5–2,3 кВт·ч. По ночному тарифу в «синей» зоне это около 9–14 RSD за утро, или около 180–280 RSD за 20 рабочих дней."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Задай время выезда",
+            "text": "В приложении машины или на её экране укажи, когда выезжаешь, и машина сама начнёт греть заранее. Пусть прогрев заканчивается к выезду, а не за час: при −10 °C машина только на поддержание тепла в салоне тратит около 1,5–2 кВт."
+          },
+          {
+            "title": "Совмести его с ночным тарифом",
+            "text": "Ночной тариф длится восемь часов, летом и зимой одинаково: в Белграде с 24 до 8, в Воеводине с 23 до 7, в центральной Сербии с 22 до 6 часов. Если ты в Белграде и выезжаешь в 7:30, весь прогрев идёт по ночному тарифу. Для этого нужен двухтарифный счётчик."
+          },
+          {
+            "title": "Оставляй машину на кабеле",
+            "text": "Не отключай машину, даже когда батарея зарядилась: Tesla советует так делать в холод, чтобы батарея оставалась тёплой. Для короткой поездки до магазина прогрев не нужен."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "text": "В мороз важна мощность подключения. Обычная розетка на 10 А даёт около 2,3 кВт, а чтобы держать в салоне 20 °C при −10 °C на улице, нужно около 1,5–2 кВт — на зарядку остаётся мало. Усиленная розетка на отдельной линии даёт до 3,7 кВт, а wallbox на 11 кВт — намного больше, так что машина греется и заряжается одновременно."
+      },
+      {
+        "type": "p",
+        "text": "Evolako START — усиленная розетка со счётчиком MID, который учитывает и ток на прогрев, — 39.000 RSD. WALLBOX на 11 кВт стоит от 94.000 RSD, со счётчиком MID — 104.000 RSD. Это итоговые цены с базовым монтажом рядом с электрощитом; выезд на осмотр — 2.990 RSD, сумма засчитывается в цену установки."
+      },
+      {
+        "type": "button",
+        "text": "Читать гайд о прогреве",
+        "href": "https://www.evolako.rs/ru/predgrevanje-zimi-na-kablu"
+      },
+      {
+        "type": "h2",
+        "text": "Новое в Evolako"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Работаем по всей Сербии, а на evolako.rs появились страницы 28 городов — от Суботицы до Вране.",
+          "Бесплатные шаблоны для собрания жильцов: заявление управляющему, проект решения собрания, согласие владельца арендованного гаража, ответы на вопросы жильцов и чек-лист. Они бесплатны для всех, даже если зарядку ставит не Evolako. Сами шаблоны — на сербском.",
+          "Новые гайды: «Кабель для зарядки электромобиля», «Счётчик MID для зарядки», «Зарядка в гараже и пожар» и «Солнечные панели и электромобиль дома»."
+        ]
+      },
+      {
+        "type": "button",
+        "text": "Все гайды",
+        "href": "https://www.evolako.rs/ru/vodici"
+      },
+      {
+        "type": "h2",
+        "text": "Мой Evolako и приложение"
+      },
+      {
+        "type": "p",
+        "text": "Мой Evolako (app.evolako.rs) — твой личный кабинет в браузере, без пароля: вход через Google или по коду из письма. После установки там появляются ежемесячные отчёты и твой код рекомендации. Как это выглядит изнутри, посмотри в демо: примеры данных из Нови-Сада и Белграда, ничего не отправляется и ничего не оплачивается. Приложение для iPhone и Android скоро выйдет."
+      },
+      {
+        "type": "button",
+        "text": "Открыть демо",
+        "href": "https://app.evolako.rs/demo?lang=ru"
+      },
+      {
+        "type": "h2",
+        "text": "Позови соседа"
+      },
+      {
+        "type": "p",
+        "text": "Уже пользуешься Evolako? Твой код рекомендации — в кабинете Мой Evolako, на экране «Позови соседа». Сосед вводит его до установки, а когда комплект установлен, получает 4 месяца подписки за 0 RSD — на 2 больше обычных двух, которые получает каждый новый клиент. Ты получаешь 2 бесплатных месяца за каждого соседа, у которого установлен комплект, и месяцы суммируются без ограничений."
+      },
+      {
+        "type": "button",
+        "text": "Как это работает",
+        "href": "https://www.evolako.rs/ru/preporuka"
+      },
+      {
+        "type": "p",
+        "text": "Есть вопрос о прогреве или зарядке дома? Пиши на hello@evolako.com — ответим в течение 48 часов."
+      }
+    ]
+  }
+}
