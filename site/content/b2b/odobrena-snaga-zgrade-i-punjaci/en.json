@@ -1,0 +1,286 @@
+{
+ "page": "odobrena-snaga-zgrade-i-punjaci",
+ "slug": "/odobrena-snaga-zgrade-i-punjaci",
+ "tone": "vi",
+ "kind": "article",
+ "seo": {
+  "title": "Approved power and chargers without an upgrade | Evolako",
+  "description": "How many charging spots a building can add without a power increase: where approved power is stated, how to measure the reserve per phase, what EDS asks.",
+  "og_title": "A building’s approved power and chargers: how many spots without upgrading the connection",
+  "og_description": "Approved power, the per-phase reserve and load management: how many charging spots a building can connect without a power increase, what EDS asks for and who files the request."
+ },
+ "hero": {
+  "kicker": "Guide for businesses and buildings",
+  "h1": "A building’s approved power and chargers: how many spots without upgrading the connection",
+  "lead": "Without an increase in approved power, a building can supply as many charging spots as its reserve allows: the current of the main fuses per phase, minus what the lift, pumps and lighting actually draw. With load management, EU practice assumes about 1.5 kW per car, so an overnight reserve of about 9 kW covers six spots.",
+  "updated": "@auto"
+ },
+ "card": {
+  "title": "A building’s approved power and chargers",
+  "text": "Where approved power is stated, how to measure the reserve per phase and when a power increase is needed."
+ },
+ "sections": [
+  {
+   "type": "article",
+   "id": "tekst",
+   "blocks": [
+    {
+     "p": [
+      "The same procedure applies to garages of apartment buildings, hotels and companies. How participating owners pay for the spots and the shared line in an apartment building is described on the page about ",
+      {
+       "a": "chargers for apartment buildings",
+       "href": "/punjaci-za-stambene-zgrade"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Approved power is stated in the connection approval and on the bill"
+    },
+    {
+     "p": "Approved power is the maximum active power at the connection point, set in the connection approval (Regulation on the conditions of delivery and supply of electricity, Art. 17). Every metering point has its own: the common-consumption meter, the garage meter, if there is one, and the meter of each apartment."
+    },
+    {
+     "p": "On the EPS bill, the billed power item shows how many kW you pay for every month, as a rule according to the approved power. Where there is no record, a three-phase connection with direct metering is deemed to have 17.25 kW approved (Regulation, Art. 18)."
+    },
+    {
+     "p": "In the meter cabinet, the limit is held by the main fuses or a current limiter, and 17.25 kW corresponds to 3×25 A fuses. The network up to the meter, including the meter and the equipment in the meter cabinet, is owned by the distribution system operator (Law on Housing and Building Maintenance, Art. 11(3)). So the seals stay in place: if the rated current cannot be seen from outside, the figure is taken from the connection approval or requested from EDS."
+    },
+    {
+     "h2": "The reserve is measured per phase, in the charging hours"
+    },
+    {
+     "p": "3×25 A fuses mean 25 A on each of the three phases, not 17.25 kW to share freely. The lift and pumps load all three phases, while lighting and smaller appliances usually load one each, so the reserve differs from phase to phase."
+    },
+    {
+     "p": "An electrician measures the current of each phase on the supply after the meter for at least a week, including a weekend. The instrument should log the highest currents over short intervals, because an hourly average hides the lift starting. The reserve per phase is the main fuse current minus the highest measured current and a safety margin."
+    },
+    {
+     "p": "The margin is not a formality: when the main fuses trip, the lift, pumps and lighting go off along with the chargers."
+    },
+    {
+     "p": "For conversions, 230 V per phase is enough: 10 A is about 2.3 kW, and 16 A about 3.7 kW. An 11 kW wallbox draws 16 A on each of the three phases (3×16 A)."
+    },
+    {
+     "p": "The standard IEC 60364-7-722 (clause 722.311) assumes that all connecting points can be used at the same time. So they are counted at full current, unless load control is built into the charger or installed upstream. Without load management, two 11 kW wallboxes draw 32 A on each phase, more than the 25 A of the main fuses, even without the lift and lighting."
+    },
+    {
+     "table": {
+      "head": [
+       "Spots",
+       "With management, energy per night",
+       "Without management, 11 kW wallbox"
+      ],
+      "rows": [
+       [
+        "2",
+        "about 21 kWh",
+        "22 kW"
+       ],
+       [
+        "4",
+        "about 42 kWh",
+        "44 kW"
+       ],
+       [
+        "6",
+        "about 63 kWh",
+        "66 kW"
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "The second column is a rough estimate from EU practice: 1.5 kW over seven hours of night gives about 10.5 kWh per car, enough for about 50 km a day. For larger garages, the calculation is in the guide ",
+      {
+       "a": "how much power a garage needs for 10, 20 or 50 chargers",
+       "href": "/koliko-snage-treba-garazi-za-punjace"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Load management shares the reserve between spots"
+    },
+    {
+     "p": "Load management keeps the current of all chargers below a set limit, for each phase separately. With static management, the electrician sets a fixed limit based on the worst measured hour. With dynamic management, current sensors on the supply after the meter continuously measure the building’s consumption, and the chargers get whatever is left at that moment."
+    },
+    {
+     "p": "A wallbox signals the allowed current to the car, from 6 A upward under IEC 61851-1. A car charging on three phases then takes no less than about 4.1 kW (3 × 230 V × 6 A), and on a single phase about 1.4 kW. When there is not enough reserve for everyone, a good system lets the chargers take turns: check this when choosing the equipment."
+    },
+    {
+     "p": "Some cars charge on a single phase, so the electrician rotates the phases between wallboxes when connecting them. In case of a sensor or communication fault, the chargers are set to a fixed safe current, not to full power."
+    },
+    {
+     "p": "Example: a reserve of 16 A per phase equals one wallbox at full power, about 11 kW. On it, two wallboxes can charge at the same time at 8 A each, while a third waits. Over seven hours of night that is about 77 kWh. By the 1.5 kW rule that is up to seven cars, if they stay plugged in all night and the system lets them take turns."
+    },
+    {
+     "p": "Load management cannot reduce the current of a socket, because the portable charging cable sets it. It can only decide how many sockets are on at the same time. So each socket is counted at the rating of its circuit breaker: with 16 A that is 3.7 kW. Six such sockets, two per phase, draw 32 A per phase. Also check whether the cable resumes charging by itself after being switched off."
+    },
+    {
+     "h2": "When an increase in approved power is needed"
+    },
+    {
+     "p": "An increase is usually needed in three cases:"
+    },
+    {
+     "ul": [
+      "when the overnight reserve is less than about 1.5 kW per car being charged;",
+      "when, in the charging hours, some phase does not have even 6 A free;",
+      "when a hotel or company must charge during the day, with the building at full consumption."
+     ]
+    },
+    {
+     "p": "Before that, check whether some spots can run off the participants’ apartment meters. The charger then shares power with the apartment, and the cable through the common parts needs the association’s authorization (Law on Housing and Building Maintenance, Art. 12(1)(3))."
+    },
+    {
+     "p": "Elektrodistribucija Srbije (EDS, the grid operator) increases power by a decision in an administrative procedure, if it is technically possible. The request is filed by the person named in the connection approval, that is, the owner or user of the property or the person who concluded the electricity sales contract (AERS). For the common-consumption meter this is, as a rule, the residents’ association; if the contract is still in the name of the developer or a former house council, first check with EDS who files the request."
+    },
+    {
+     "p": "On the association’s behalf, the request is filed by the building manager, who represents it and carries out its decisions (Art. 50, items 1 and 7), and only after the assembly decision. It is filed on the EDS form for a change of power (“Zahtev za izdavanje odobrenja za priključenje za promenu snage”), with the national administrative fee. EDS states a 15-day deadline for the decision under the Energy Law, but that is the deadline for the decision, not for the works."
+    },
+    {
+     "h2": "A power increase is paid for once and every month"
+    },
+    {
+     "p": "The decision states the total connection cost: under the AERS methodology, equipment, materials, works, the design, documentation and a share of system costs. It is paid to EDS, under a contract concluded after the decision becomes final."
+    },
+    {
+     "p": "For billed power you pay a monthly amount, the approved kW multiplied by the price per kW, even in months without consumption (AERS). This amount is part of the common-consumption bill."
+    },
+    {
+     "p": [
+      "So, along with the decision to install the chargers, the assembly sets the fee paid by the owners of those items (Law on Housing and Building Maintenance, Art. 42(1)(16)). It covers the higher monthly amount and the cost of the increase. Each participant accepts this obligation by signing, and the decision says in advance what applies if they sell the apartment or drop out. How this is settled is described in the guide ",
+      {
+       "a": "who pays for charging electricity in a building garage",
+       "href": "/ko-placa-struju-za-punjenje-u-zgradi"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "A low-voltage metering point of up to 43.47 kW three-phase falls into the general-consumption category (Široka potrošnja), where the only power charge is billed power, according to the approved power. For larger connections whose power is metered, power above the approved level is billed as excess power, at four times the price of approved power for network access (AERS)."
+    },
+    {
+     "h2": "What EDS asks for even when power is not increased"
+    },
+    {
+     "p": "The Distribution System Operating Rules require the operator’s consent before “special loads” are connected (point 4.1.9). As examples they give non-linear consumers and high-power motors, along with other devices that significantly change the property’s impact on the grid. The customer files the request before any works."
+    },
+    {
+     "p": "Chargers are not named in that point, but as devices with rectifiers they probably count as non-linear consumers. The safest course is for the customer, in a building the residents’ association, to ask the competent EDS branch in writing, before ordering equipment, whether it requires consent. The letter comes with a technical description of the works, with the power of each charger and the load management limit."
+    },
+    {
+     "p": "After the works, point 4.1.10 applies: for an extension of the installation not foreseen at connection, the user must obtain a new statement of conformity of the internal installation. In the letter before the works, also ask which statement the branch accepts and who issues it, then submit it after the works with the documentation of the work performed."
+    },
+    {
+     "h2": "What to prepare for the assessment and what it costs"
+    },
+    {
+     "p": "For a rough estimate, the latest EPS bill for the meter the chargers would use, photos of the distribution board and the number of interested owners are enough. At the site assessment, which costs 2.990 RSD and is credited toward the installation price, we check the approved power, the currents per phase and the cable route to the spots."
+    },
+    {
+     "p": "A spot with a MID-certified meter costs 39.000 RSD with a reinforced socket or 104.000 RSD with an 11 kW wallbox. In the ZGRADA package, a spot with a reinforced socket, a share of the shared line and a sub-panel with load management costs from 96.000 RSD, depending on the number of participants. Prices are final, with no VAT: the sole proprietor is not in the VAT system."
+    },
+    {
+     "p": [
+      "If a power increase is still needed, you file the request with EDS. You pay the cost to EDS under its decision, and we list it in the quote as a separate item, without our markup, so you know the total. Work out a rough price for your building in the ",
+      {
+       "a": "charger price calculator",
+       "href": "/kalkulator-cene-punjaca?tip=zgrada"
+      },
+      "."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "sources",
+   "id": "izvori",
+   "h2": "Sources",
+   "items": [
+    {
+     "title": "Regulation on the conditions of delivery and supply of electricity (Official Gazette of RS, Nos. 84/2023, 58/2025, 67/2025, 48/2026 and 81/2026), Arts. 17 and 18",
+     "url": "https://www.paragraf.rs/propisi/uredba_o_uslovima_isporuke_i_snabdevanja_elektricnom_energijom.html"
+    },
+    {
+     "title": "Law on Housing and Building Maintenance (Official Gazette of RS, Nos. 104/2016 and 9/2020 — other law), Arts. 11, 12, 42 and 50",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html"
+    },
+    {
+     "title": "AERS: Methodology for setting the price of electricity for guaranteed supply, consolidated text (October 2026), points V.1.4, VI.1.1 and VII.1",
+     "url": "https://www.aers.rs/media/FILES/Metodologije/Preciscen/2026-10-08%20metodologija%20GS%20EE%20sg-84-14-109-15-106-16-79-17-99-18-150-20-75-22-141-22-101-24,28-25,74-25,40-26.pdf"
+    },
+    {
+     "title": "Energy Agency of the Republic of Serbia (AERS): price regulation — questions and answers (billed and excess power, who files the request)",
+     "url": "https://www.aers.rs/regulacija-cena-pitanja-i-odgovori"
+    },
+    {
+     "title": "AERS: connection costs",
+     "url": "https://www.aers.rs/troskovi-prikljucenja"
+    },
+    {
+     "title": "Elektrodistribucija Srbije: connection procedure outside the unified procedure (change of power, form and deadline)",
+     "url": "https://elektrodistribucija.rs/usluge/postupak-prikljucenja-na-dsee/postupak-prikljucenja-van-objedinjenoj"
+    },
+    {
+     "title": "Elektrodistribucija Srbije: Distribution System Operating Rules, points 4.1.9 and 4.1.10",
+     "url": "https://elektrodistribucija.rs/propisi/Pravila_o_Radu_20072017.pdf"
+    },
+    {
+     "title": "EPS: the bill explained (billed power, as a rule according to approved power)",
+     "url": "https://www.eps.rs/lat/snabdevanje/Stranice/objasnjenje-racuna.aspx"
+    },
+    {
+     "title": "EPS: basic terms (approved power of a metering point)",
+     "url": "https://www.eps.rs/lat/snabdevanje/Stranice/osnovni-pojmovi.aspx"
+    },
+    {
+     "title": "Electrical Installation Guide (Schneider Electric): EV charging — electrical installation design, IEC 60364-7-722, clause 722.311",
+     "url": "https://www.electrical-installation.org/enwiki/EV_charging_-_electrical_installation_design"
+    },
+    {
+     "title": "Beckhoff: IEC 61851 — the control pilot signal and the charging current",
+     "url": "https://infosys.beckhoff.com/content/1033/el6761/18724365579.html"
+    },
+    {
+     "title": "ABB: smart charge@home — frequently asked questions (minimum current 6 A, static and dynamic load management)",
+     "url": "https://e-mobility.abb.com/en/node/117"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "cta",
+   "h2": "Evolako for apartment buildings",
+   "text": "We install a sub-panel with load management and a MID meter at every spot, and provide templates for the residents’ assembly. We work all over Serbia and reply to inquiries within 48h.",
+   "button": {
+    "label": "Chargers for apartment buildings",
+    "href": "/punjaci-za-stambene-zgrade"
+   }
+  },
+  {
+   "type": "links",
+   "id": "srodni",
+   "h2": "Related guides",
+   "items": [
+    {
+     "title": "How much power a garage needs for 10, 20 or 50 chargers",
+     "text": "The overnight math, load management and when a power increase is needed.",
+     "href": "/koliko-snage-treba-garazi-za-punjace"
+    },
+    {
+     "title": "Who pays for charging electricity in a building garage: MID metering and statements with no markup",
+     "text": "A MID meter at every spot, the kWh price from the building’s bill and the assembly decision on statements.",
+     "href": "/ko-placa-struju-za-punjenje-u-zgradi"
+    },
+    {
+     "title": "Chargers in an apartment building garage: a 5-step plan for building managers",
+     "text": "From residents’ sign-ups to the assembly decision, installation and statements.",
+     "href": "/punjaci-u-garazi-zgrade-plan-za-upravnike"
+    }
+   ]
+  }
+ ]
+}

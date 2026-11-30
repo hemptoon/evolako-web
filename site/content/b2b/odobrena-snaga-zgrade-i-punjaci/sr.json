@@ -1,0 +1,286 @@
+{
+ "page": "odobrena-snaga-zgrade-i-punjaci",
+ "slug": "/odobrena-snaga-zgrade-i-punjaci",
+ "tone": "vi",
+ "kind": "article",
+ "seo": {
+  "title": "Odobrena snaga zgrade i punjači bez pojačanja | Evolako",
+  "description": "Koliko mesta za punjenje zgrada može da priključi bez povećanja snage: gde piše odobrena snaga, kako se meri rezerva po fazi i šta traži EDS.",
+  "og_title": "Odobrena snaga zgrade i punjači: koliko mesta bez pojačanja priključka",
+  "og_description": "Odobrena snaga, rezerva po fazama i upravljanje snagom: koliko mesta za punjenje zgrada može da priključi bez povećanja snage, šta traži EDS i ko podnosi zahtev."
+ },
+ "hero": {
+  "kicker": "Vodič za firme i zgrade",
+  "h1": "Odobrena snaga zgrade i punjači: koliko mesta bez pojačanja priključka",
+  "lead": "Bez povećanja odobrene snage zgrada može da napaja onoliko mesta za punjenje koliko dozvoljava rezerva: struja glavnih osigurača po fazi, umanjena za stvarnu potrošnju lifta, pumpi i rasvete. Uz upravljanje snagom se, prema praksi u EU, računa oko 1,5 kW po automobilu, pa noćna rezerva od oko 9 kW pokriva šest mesta.",
+  "updated": "@auto"
+ },
+ "card": {
+  "title": "Odobrena snaga zgrade i punjači",
+  "text": "Gde piše odobrena snaga, kako se meri rezerva po fazi i kada je potrebno povećanje snage."
+ },
+ "sections": [
+  {
+   "type": "article",
+   "id": "tekst",
+   "blocks": [
+    {
+     "p": [
+      "Isti postupak važi za garaže zgrada, hotela i firmi. Kako vlasnici koji učestvuju plaćaju mesta i zajedničku liniju u stambenoj zgradi, opisano je na stranici o ",
+      {
+       "a": "punjačima za stambene zgrade",
+       "href": "/punjaci-za-stambene-zgrade"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Odobrena snaga piše u odobrenju za priključenje i na računu"
+    },
+    {
+     "p": "Odobrena snaga je najveća aktivna snaga na mestu priključenja, određena u odobrenju za priključenje (Uredba o uslovima isporuke i snabdevanja električnom energijom, čl. 17). Ima je svako merno mesto: brojilo zajedničke potrošnje, brojilo garaže, ako ga ima, i brojilo svakog stana."
+    },
+    {
+     "p": "Na računu EPS-a stavka obračunska snaga pokazuje koliko kW se plaća svakog meseca, po pravilu prema odobrenoj snazi. Kad podatka nema, za trofazni priključak sa direktnim merenjem smatra se da je odobreno 17,25 kW (Uredba, čl. 18)."
+    },
+    {
+     "p": "U mernom ormanu granicu drže glavni osigurači ili limitator, a 17,25 kW odgovara osiguračima 3×25 A. Mreža do merila, sa brojilom i opremom u mernom ormanu, u svojini je operatora distributivnog sistema (Zakon o stanovanju i održavanju zgrada, čl. 11 st. 3). Plombe se zato ne skidaju: ako se nazivna struja ne vidi spolja, podatak se traži iz odobrenja za priključenje ili od EDS-a."
+    },
+    {
+     "h2": "Rezerva se meri po fazama, u satima punjenja"
+    },
+    {
+     "p": "Osigurači 3×25 A znače 25 A na svakoj od tri faze, a ne 17,25 kW koje se slobodno dele. Lift i pumpe opterećuju sve tri faze, a rasveta i manji uređaji obično po jednu, pa je rezerva na svakoj fazi drugačija."
+    },
+    {
+     "p": "Električar meri struju svake faze na dovodu iza brojila, bar nedelju dana, uključujući vikend. Instrument treba da beleži najveće struje u kratkim intervalima, jer prosek po satu skriva polazak lifta. Rezerva po fazi je struja glavnog osigurača umanjena za najveću izmerenu struju i za bezbednosni dodatak."
+    },
+    {
+     "p": "Dodatak nije formalnost: kad glavni osigurači prorade, sa punjačima se gase i lift, pumpe i rasveta."
+    },
+    {
+     "p": "Za preračunavanje je dovoljan napon od 230 V po fazi: 10 A je oko 2,3 kW, a 16 A oko 3,7 kW. Wallbox od 11 kW uzima po 16 A na svakoj od tri faze (3×16 A)."
+    },
+    {
+     "p": "Standard IEC 60364-7-722 (tačka 722.311) polazi od toga da sva priključna mesta mogu da rade istovremeno. Zato se računaju punom strujom, osim kada postoji upravljanje opterećenjem u punjaču ili ispred njega. Bez upravljanja dva wallboxa od 11 kW traže po 32 A na svakoj fazi, više od 25 A glavnih osigurača, i bez lifta i rasvete."
+    },
+    {
+     "table": {
+      "head": [
+       "Mesta",
+       "Uz upravljanje, energija za noć",
+       "Bez upravljanja, wallbox 11 kW"
+      ],
+      "rows": [
+       [
+        "2",
+        "oko 21 kWh",
+        "22 kW"
+       ],
+       [
+        "4",
+        "oko 42 kWh",
+        "44 kW"
+       ],
+       [
+        "6",
+        "oko 63 kWh",
+        "66 kW"
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "Druga kolona je gruba procena iz prakse u EU: 1,5 kW za sedam sati noći daje oko 10,5 kWh po automobilu, za oko 50 km dnevno. Za veće garaže računica je u vodiču ",
+      {
+       "a": "koliko snage treba garaži za 10, 20 ili 50 punjača",
+       "href": "/koliko-snage-treba-garazi-za-punjace"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Upravljanje snagom deli rezervu između mesta"
+    },
+    {
+     "p": "Upravljanje snagom drži struju svih punjača ispod zadate granice, za svaku fazu posebno. Kod statičkog upravljanja električar zada stalnu granicu prema najgorem izmerenom satu. Kod dinamičkog, strujni senzori na dovodu iza brojila stalno mere potrošnju zgrade, pa punjači dobijaju ono što u tom trenutku ostane."
+    },
+    {
+     "p": "Wallbox automobilu signalom zadaje dozvoljenu struju, po standardu IEC 61851-1 od 6 A naviše. Automobil koji se puni trofazno tada ne uzima manje od oko 4,1 kW (3 × 230 V × 6 A), a jednofazno oko 1,4 kW. Kada rezerve nema za sve, dobar sistem pušta punjače redom: proverite to pri izboru opreme."
+    },
+    {
+     "p": "Neki automobili se pune jednofazno, pa električar pri povezivanju rotira faze između wallboxova. Za kvar senzora ili veze punjači se podešavaju na zadatu bezbednu struju, a ne na punu snagu."
+    },
+    {
+     "p": "Primer: rezerva od 16 A po fazi odgovara jednom wallboxu na punoj snazi, oko 11 kW. Na njoj istovremeno pune dva wallboxa sa po 8 A, a treći čeka. Za sedam sati noći to je oko 77 kWh. Po pravilu od 1,5 kW to je do sedam automobila, ako su priključeni cele noći, a sistem ih pušta redom."
+    },
+    {
+     "p": "Upravljanje ne može da smanji struju utičnice, jer je određuje prenosni kabl za punjenje. Može samo da odredi koliko je utičnica uključeno u isto vreme. Zato se svaka utičnica računa po svom automatskom osiguraču: sa 16 A to je 3,7 kW. Šest takvih utičnica, po dve na fazi, traži 32 A po fazi. Proverite i da li kabl posle isključenja sam nastavlja punjenje."
+    },
+    {
+     "h2": "Kada je potrebno povećanje odobrene snage"
+    },
+    {
+     "p": "Povećanje je obično potrebno u tri slučaja:"
+    },
+    {
+     "ul": [
+      "kada je noćna rezerva manja od oko 1,5 kW po automobilu koji se puni;",
+      "kada u satima punjenja na nekoj fazi nema ni 6 A slobodno;",
+      "kada hotel ili firma moraju da pune danju, uz punu potrošnju objekta."
+     ]
+    },
+    {
+     "p": "Pre toga proverite da li deo mesta može da radi sa brojila stanova učesnika. Punjač tada deli snagu sa stanom, a za kabl kroz zajedničke delove treba ovlašćenje zajednice (Zakon o stanovanju i održavanju zgrada, čl. 12 st. 1 tač. 3)."
+    },
+    {
+     "p": "Snagu povećava Elektrodistribucija Srbije rešenjem u upravnom postupku, ako za to postoje tehničke mogućnosti. Zahtev podnosi lice na čije ime glasi odobrenje za priključenje, odnosno vlasnik ili korisnik objekta ili lice koje je zaključilo ugovor o prodaji električne energije (AERS). Za brojilo zajedničke potrošnje to je po pravilu stambena zajednica; ako ugovor još glasi na investitora ili kućni savet, prvo sa EDS-om proverite ko podnosi zahtev."
+    },
+    {
+     "p": "U ime zajednice zahtev podnosi upravnik, koji je zastupa i izvršava njene odluke (čl. 50 tač. 1 i 7), i to tek posle odluke skupštine. Podnosi se na obrascu EDS-a „Zahtev za izdavanje odobrenja za priključenje za promenu snage“, uz republičku administrativnu taksu. EDS navodi rok za rešenje od 15 dana po Zakonu o energetici, ali to je rok za odluku, a ne za radove."
+    },
+    {
+     "h2": "Povećanje snage se plaća jednom i svakog meseca"
+    },
+    {
+     "p": "U rešenju piše ukupan trošak priključenja: po metodologiji AERS-a oprema, materijal, radovi, projekat, dokumentacija i deo troškova sistema. Plaća se Elektrodistribuciji, po ugovoru koji se zaključuje posle konačnog rešenja."
+    },
+    {
+     "p": "Za obračunsku snagu plaća se mesečni iznos, odobreni kW pomnoženi cenom po kW, i u mesecima bez potrošnje (AERS). Taj iznos je deo računa zajedničke potrošnje."
+    },
+    {
+     "p": [
+      "Zato skupština, uz odluku o postavljanju punjača, određuje i naknadu koju plaćaju vlasnici tih stvari (Zakon o stanovanju i održavanju zgrada, čl. 42 st. 1 tač. 16). U nju ulaze veći mesečni iznos i trošak povećanja. Svaki učesnik potpisom prihvata tu obavezu, a odluka unapred kaže šta važi kad proda stan ili odustane. Kako se to obračunava, opisano je u vodiču ",
+      {
+       "a": "ko plaća struju za punjače u garaži zgrade",
+       "href": "/ko-placa-struju-za-punjenje-u-zgradi"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "Merno mesto na niskom naponu do 43,47 kW trofazno spada u kategoriju Široka potrošnja, u kojoj se za snagu plaća samo obračunska snaga, prema odobrenoj. Kod većih priključaka, kojima se snaga meri, snaga preko odobrene plaća se kao prekomerna snaga, za pristup mreži četiri puta skuplje od odobrene (AERS)."
+    },
+    {
+     "h2": "Šta EDS traži i kada se snaga ne povećava"
+    },
+    {
+     "p": "Pravila o radu distributivnog sistema traže saglasnost operatora pre priključenja „specijalnih trošila“ (tačka 4.1.9). Kao primere navode nelinearne potrošače i motore velikih snaga, uz druge uređaje kojima se bitno menja uticaj objekta na mrežu. Zahtev podnosi kupac, pre bilo kakvih radova."
+    },
+    {
+     "p": "Punjači se u toj tački ne pominju, ali kao uređaji sa ispravljačem verovatno spadaju u nelinearne potrošače. Najsigurnije je da kupac, u zgradi stambena zajednica, pre naručivanja opreme pismeno pita nadležni ogranak EDS-a da li traži saglasnost. Uz dopis ide tehnički opis radova, sa snagom svakog punjača i granicom upravljanja snagom."
+    },
+    {
+     "p": "Posle radova važi tačka 4.1.10: za proširenje instalacije koje nije predviđeno pri priključenju korisnik je dužan da pribavi novu izjavu o usaglašenosti unutrašnjih instalacija. U dopisu pre radova pitajte i koju izjavu ogranak prihvata i ko je izdaje, pa je posle radova dostavite uz dokumentaciju o izvedenim radovima."
+    },
+    {
+     "h2": "Šta pripremiti za procenu i koliko košta"
+    },
+    {
+     "p": "Za okvirnu procenu dovoljni su poslednji račun EPS-a za brojilo sa kog bi se punilo, fotografije razvodne table i broj zainteresovanih vlasnika. Na proceni na licu mesta, koja košta 2.990 RSD i uračunava se u cenu ugradnje, proveravamo odobrenu snagu, struje po fazama i trasu do mesta."
+    },
+    {
+     "p": "Mesto sa MID brojilom košta 39.000 RSD sa pojačanom utičnicom ili 104.000 RSD sa wallboxom 11 kW. U paketu ZGRADA mesto sa pojačanom utičnicom, delom zajedničke linije i podtablom sa upravljanjem snagom košta od 96.000 RSD, zavisno od broja učesnika. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
+    },
+    {
+     "p": [
+      "Ako je povećanje snage ipak potrebno, zahtev Elektrodistribuciji podnosite vi. Trošak plaćate Elektrodistribuciji po rešenju, a u ponudi ga navodimo posebnom stavkom, bez naše marže, da znate ukupan iznos. Okvirnu cenu za svoju zgradu izračunajte u ",
+      {
+       "a": "kalkulatoru cene punjača",
+       "href": "/kalkulator-cene-punjaca?tip=zgrada"
+      },
+      "."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "sources",
+   "id": "izvori",
+   "h2": "Izvori",
+   "items": [
+    {
+     "title": "Uredba o uslovima isporuke i snabdevanja električnom energijom („Sl. glasnik RS“, br. 84/2023, 58/2025, 67/2025, 48/2026 i 81/2026), čl. 17 i 18",
+     "url": "https://www.paragraf.rs/propisi/uredba_o_uslovima_isporuke_i_snabdevanja_elektricnom_energijom.html"
+    },
+    {
+     "title": "Zakon o stanovanju i održavanju zgrada („Sl. glasnik RS“, br. 104/2016 i 9/2020 — dr. zakon), čl. 11, 12, 42 i 50",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html"
+    },
+    {
+     "title": "AERS: Metodologija za određivanje cene električne energije za garantovano snabdevanje, prečišćen tekst (oktobar 2026.), tačke V.1.4, VI.1.1 i VII.1",
+     "url": "https://www.aers.rs/media/FILES/Metodologije/Preciscen/2026-10-08%20metodologija%20GS%20EE%20sg-84-14-109-15-106-16-79-17-99-18-150-20-75-22-141-22-101-24,28-25,74-25,40-26.pdf"
+    },
+    {
+     "title": "Agencija za energetiku Republike Srbije (AERS): regulacija cena — pitanja i odgovori (obračunska i prekomerna snaga, ko podnosi zahtev)",
+     "url": "https://www.aers.rs/regulacija-cena-pitanja-i-odgovori"
+    },
+    {
+     "title": "AERS: troškovi priključenja",
+     "url": "https://www.aers.rs/troskovi-prikljucenja"
+    },
+    {
+     "title": "Elektrodistribucija Srbije: postupak priključenja van objedinjene procedure (promena snage, obrazac i rok)",
+     "url": "https://elektrodistribucija.rs/usluge/postupak-prikljucenja-na-dsee/postupak-prikljucenja-van-objedinjenoj"
+    },
+    {
+     "title": "Elektrodistribucija Srbije: Pravila o radu distributivnog sistema, tačke 4.1.9 i 4.1.10",
+     "url": "https://elektrodistribucija.rs/propisi/Pravila_o_Radu_20072017.pdf"
+    },
+    {
+     "title": "EPS: objašnjenje računa (obračunska snaga, po pravilu prema odobrenoj snazi)",
+     "url": "https://www.eps.rs/lat/snabdevanje/Stranice/objasnjenje-racuna.aspx"
+    },
+    {
+     "title": "EPS: osnovni pojmovi (odobrena snaga mernog mesta)",
+     "url": "https://www.eps.rs/lat/snabdevanje/Stranice/osnovni-pojmovi.aspx"
+    },
+    {
+     "title": "Electrical Installation Guide (Schneider Electric): projektovanje instalacije za punjenje električnih vozila, IEC 60364-7-722, tačka 722.311",
+     "url": "https://www.electrical-installation.org/enwiki/EV_charging_-_electrical_installation_design"
+    },
+    {
+     "title": "Beckhoff: IEC 61851 — signal kontrolnog pilota i struja punjenja",
+     "url": "https://infosys.beckhoff.com/content/1033/el6761/18724365579.html"
+    },
+    {
+     "title": "ABB: smart charge@home — česta pitanja (najmanja struja 6 A, statičko i dinamičko upravljanje snagom)",
+     "url": "https://e-mobility.abb.com/en/node/117"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "cta",
+   "h2": "Evolako za stambene zgrade",
+   "text": "Ugrađujemo podtablu sa upravljanjem snagom i MID brojilo na svakom mestu, a dajemo i šablone za skupštinu. Radimo u celoj Srbiji, a na upit odgovaramo u roku od 48h.",
+   "button": {
+    "label": "Punjači za stambene zgrade",
+    "href": "/punjaci-za-stambene-zgrade"
+   }
+  },
+  {
+   "type": "links",
+   "id": "srodni",
+   "h2": "Srodni vodiči",
+   "items": [
+    {
+     "title": "Koliko snage treba garaži za 10, 20 ili 50 punjača",
+     "text": "Noćna računica, upravljanje snagom i kada je potrebno povećanje snage.",
+     "href": "/koliko-snage-treba-garazi-za-punjace"
+    },
+    {
+     "title": "Ko plaća struju za punjače u garaži zgrade: MID merenje i obračun bez marže",
+     "text": "MID brojilo na svakom mestu, cena kWh sa računa zgrade i odluka skupštine o obračunu.",
+     "href": "/ko-placa-struju-za-punjenje-u-zgradi"
+    },
+    {
+     "title": "Punjači u garaži stambene zgrade: plan u 5 koraka za upravnike",
+     "text": "Od prijava stanara do odluke skupštine, ugradnje i obračuna.",
+     "href": "/punjaci-u-garazi-zgrade-plan-za-upravnike"
+    }
+   ]
+  }
+ ]
+}
