@@ -1,0 +1,253 @@
+{
+ "page": "punjac-kad-nisi-vlasnik",
+ "slug": "/punjac-kad-nisi-vlasnik",
+ "tone": "ti",
+ "kind": "article",
+ "seo": {
+  "title": "EV charger in a rented apartment or garage | Evolako",
+  "description": "A charger at a place you rent in Serbia: the owner’s written consent, whose meter it uses, paying by the MID meter and what happens to the equipment.",
+  "og_title": "EV charger in a rented apartment or garage in Serbia: the owner’s consent, MID metering and billing",
+  "og_description": "What the law says about changes to a rented property, what the consent template covers, how you pay the owner for electricity and what you take when you move."
+ },
+ "hero": {
+  "kicker": "Vodič",
+  "h1": "EV charger in a rented apartment or garage in Serbia: the owner’s consent, MID metering and billing",
+  "lead": "To have a charger at a place you rent, you need the owner’s written consent. It settles whose meter the charger runs on, how you pay for electricity and what happens to the equipment when the lease ends.",
+  "updated": "@auto"
+ },
+ "card": {
+  "title": "EV charger in a rented apartment or garage",
+  "text": "The owner’s consent, whose meter it runs on, how you pay for electricity and what you take when you move."
+ },
+ "sections": [
+  {
+   "type": "article",
+   "id": "tekst",
+   "blocks": [
+    {
+     "p": "As a tenant you don’t decide on changes to the apartment or garage on your own, but that doesn’t mean going without home charging. You need an agreement on paper, separate metering and a setup you can leave behind or take with you when you move out."
+    },
+    {
+     "p": [
+      "Before you talk to the owner, check what is technically possible at your spot. Start with the page ",
+      {
+       "a": "check your garage",
+       "href": "/proveri-svoju-garazu"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "First, the owner’s written consent"
+    },
+    {
+     "p": "Under Serbia’s Law on Obligations (Article 585), a tenant who has changed the rented property must return it in the condition in which it was handed over. Additions that can be removed without damage may be taken along, and the landlord may keep them by paying their value at the time of return."
+    },
+    {
+     "p": "So don’t leave the deal at a spoken “fine” or a text message. Written consent protects both sides: the owner knows exactly what gets installed, and you know what is expected of you when you move out."
+    },
+    {
+     "p": "A wallbox and a MID meter come off the wall without damage, so the rule on additions applies to them. The circuit in the wall and the protection in the distribution board can’t be removed without work, so the duty to restore the original condition applies to them unless you agree otherwise. That is why the consent should state what stays and what you take. If your lease (ugovor o zakupu) already has a clause on alterations, align the consent with it."
+    },
+    {
+     "h2": "What to ask the owner before any work"
+    },
+    {
+     "p": "Bring a short list to the conversation. The answers decide what goes into the consent."
+    },
+    {
+     "ul": [
+      "Do they agree to the installation, and will they confirm it in a written statement or an addendum to the lease?",
+      "Which meter would the charger be connected to, and who pays the bill for that meter?",
+      "What is the approved power (odobrena snaga) of the connection? The figure is on the electricity bill.",
+      "Who pays for the equipment and the installation, and what happens to them when you move out?",
+      "Does the cable run through the building’s common areas, and who then approaches the building manager (upravnik)?"
+     ]
+    },
+    {
+     "p": [
+      "If charging needs more approved power, the consent states who files the request with the grid operator (EDS): the owner, or you with the owner’s authorization. Agree on who covers that cost, too. How the procedure goes is described in the guide on ",
+      {
+       "a": "increasing your power with EDS",
+       "href": "/povecanje-snage-struje-eds"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "What the consent template says"
+    },
+    {
+     "p": [
+      "A free template of the garage owner’s consent statement is on the page ",
+      {
+       "a": "assembly templates",
+       "href": "/sabloni-za-skupstinu"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "The template is in Serbian, in the Latin script, because that is the form you and the owner sign. You can use it no matter who installs the charger. This is what it settles:"
+    },
+    {
+     "ul": [
+      "The subject and a description of the work: which device is installed, at what power, where the cable runs and who does the work.",
+      "Supply and metering: whether the charger runs on the owner’s metering point, on yours or on the building’s shared one.",
+      "Costs: who pays for the equipment and the installation, and by which day of the month you pay for the previous month’s electricity.",
+      "The building’s common areas: who files the request with the building manager if the cable runs through them.",
+      "The end of the lease: what happens to the charger and the wiring when you move out.",
+      "Maintenance, liability for damage, and access to the garage for the assessment, installation and service."
+     ]
+    },
+    {
+     "p": "The statement comes with a technical description filled in by the contractor: the device, the MID meter, the supply point, the cable route and the protection. The template isn’t legal advice, so adapt it to your lease."
+    },
+    {
+     "h2": "Whose meter, and how you pay for electricity"
+    },
+    {
+     "p": "The charger is connected downstream of a meter: the garage’s meter or the apartment’s. If you already pay the bill for that meter, charging shows up on the same bill and no separate settlement with the owner is needed."
+    },
+    {
+     "p": "If the owner pays the bill, the charger’s consumption has to be measured separately. That is what a MID meter is for. It measures only the charger, so you pay the owner for the measured kWh at the rate on the owner’s bill, with no markup."
+    },
+    {
+     "p": "Owners usually care about one thing: not paying for someone else’s charging. So show them a statement every month, with the MID meter reading and the amount at the rate on their bill, and pay that amount together with the rent."
+    },
+    {
+     "p": "Leave the building’s shared meter as the last option. Its bill is paid by the residents’ community, so the template allows that connection only with a decision of the residents’ assembly (skupština stambene zajednice)."
+    },
+    {
+     "p": [
+      "You can also send the owner the guide written for them: ",
+      {
+       "a": "a rental garage with an EV charger",
+       "href": "/garaza-za-izdavanje-sa-punjacem"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "A garage in an apartment building: when the assembly comes in"
+    },
+    {
+     "p": "In a garage or garage box with its own meter and distribution board, the owner’s consent is usually enough. With a parking space in a shared garage, the cable to the space usually runs through the building’s common areas."
+    },
+    {
+     "p": "Placing things in the common areas of a building is decided by the residents’ assembly (Law on Housing and Building Maintenance, Article 42, paragraph 1, item 16). In that case you also need its decision before any work starts."
+    },
+    {
+     "p": "The members of the assembly are the owners of the units. Under Article 41 of the same law, a tenant of a unit may take part in the meeting and vote instead of the owner. The law excludes a few matters, and the owner can tell the assembly or the building manager that they don’t allow it."
+    },
+    {
+     "p": "A decision on placing things in the common areas (item 16) is not among the exceptions, so as a tenant you can vote on it unless the owner has forbidden it. A decision on disposing of common areas (item 12) is an exception, and the owner votes on it. The safest route is to agree in the consent that the owner doesn’t forbid your participation, or that the owner attends the meeting in person."
+    },
+    {
+     "p": "The consent also states who files the request with the manager. Go to the meeting with a clear proposal: where the charger goes, where the cable runs and how consumption is metered. The outcome of the vote depends neither on you nor on the contractor."
+    },
+    {
+     "h2": "What stays and what you take when you move out"
+    },
+    {
+     "p": "What gets installed has two parts. The wiring is the circuit, the protection in the distribution board and the socket. The device is the wallbox on the wall or, with a heavy-duty socket, the MID meter. The portable charger that comes with the car is yours anyway."
+    },
+    {
+     "p": "For the end of the lease the template offers three arrangements, and you pick one with the owner:"
+    },
+    {
+     "ul": [
+      "you remove the device and the wiring at your own expense and restore the place to its original condition;",
+      "the owner keeps the device and the wiring and pays you the agreed compensation;",
+      "the owner keeps the wiring without compensation, and you take the device."
+     ]
+    },
+    {
+     "p": "Leave the removal to a licensed electrician. When you move out, write up a handover record with the owner: the MID meter reading, photos and who took over which equipment."
+    },
+    {
+     "h2": "What to choose when you rent"
+    },
+    {
+     "p": "The less you invest in someone else’s property, the easier it is to agree and to move. A heavy-duty socket on its own circuit charges at 2.3–3.7 kW through the portable charger that comes with the car, and you take that with you when you move."
+    },
+    {
+     "p": "An 11 kW wallbox makes sense if you are staying longer or need more range overnight. It comes off the wall, so you can take it along as well, while the circuit and the protection follow what the consent says."
+    },
+    {
+     "p": [
+      "Evolako installs both. START is a heavy-duty socket with a MID meter and costs 39.000 RSD (final price). The 11 kW WALLBOX starts at 94.000 RSD, or 104.000 RSD with a MID meter. When the charger runs on someone else’s meter, we install it only with a MID meter. All the packages are on the page ",
+      {
+       "a": "packages and prices",
+       "href": "/paketi-i-cene"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "The installation itself takes one working day. For a rented garage count on 1–2 weeks in total because of the owner’s consent, and 4–10 weeks when an assembly decision is needed as well."
+    },
+    {
+     "p": "The subscription is optional and has no contract: you can cancel it any month, and the kit works without it. With it you get a monthly statement with a report you forward to the owner. When a subscriber moves, we transfer the kit to the new address or hand it over to the next user of the garage."
+    },
+    {
+     "p": [
+      "If you already have a wallbox or are buying one yourself, what the installation includes is on the page ",
+      {
+       "a": "installation only",
+       "href": "/samo-ugradnja-punjaca"
+      },
+      "."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "sources",
+   "id": "izvori",
+   "h2": "Izvori",
+   "items": [
+    {
+     "title": "Law on Obligations (Zakon o obligacionim odnosima), Art. 585 — returning the leased property",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_obligacionim_odnosima.html"
+    },
+    {
+     "title": "Law on Housing and Building Maintenance (Official Gazette of RS 104/2016 and 9/2020), Arts. 41 and 42",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "cta",
+   "h2": "Check the spot you rent",
+   "text": "Send photos of the distribution board and the spot: a rough estimate from photos is free, and we reply within 48 hours. The on-site assessment is 2.990 RSD and is credited toward the installation price. We speak Serbian, Russian and English.",
+   "button": {
+    "label": "Check your garage",
+    "href": "/proveri-svoju-garazu"
+   }
+  },
+  {
+   "type": "links",
+   "id": "srodni",
+   "h2": "Pročitaj i ovo",
+   "items": [
+    {
+     "title": "How much a car adds to your power bill",
+     "text": "How many kWh a car takes per month and what that costs at night and by day in the green, blue and red zone.",
+     "href": "/koliko-elektricni-auto-podize-racun-za-struju"
+    },
+    {
+     "title": "Charging your car from a Schuko socket",
+     "text": "How fast a Schuko socket charges, when it is safe and when you need a dedicated circuit or a wallbox.",
+     "href": "/punjenje-preko-suko-uticnice"
+    },
+    {
+     "title": "FAQ",
+     "text": "Short answers about installation, the MID meter, the power bill and building consent.",
+     "href": "/cesta-pitanja"
+    }
+   ]
+  }
+ ]
+}

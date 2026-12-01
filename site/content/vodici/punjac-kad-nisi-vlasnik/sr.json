@@ -1,0 +1,253 @@
+{
+ "page": "punjac-kad-nisi-vlasnik",
+ "slug": "/punjac-kad-nisi-vlasnik",
+ "tone": "ti",
+ "kind": "article",
+ "seo": {
+  "title": "Punjač u iznajmljenom stanu ili garaži: šta treba | Evolako",
+  "description": "Punjač na mestu koje iznajmljuješ: pisana saglasnost vlasnika, čije je brojilo, kako plaćaš struju po MID brojilu i šta biva sa opremom kad se iseliš.",
+  "og_title": "Punjač u iznajmljenom stanu ili garaži: saglasnost vlasnika, MID brojilo i obračun",
+  "og_description": "Šta zakon kaže o promenama u zakupljenom prostoru, šta piše u šablonu saglasnosti, kako plaćaš struju vlasniku i šta nosiš kad se seliš."
+ },
+ "hero": {
+  "kicker": "Vodič",
+  "h1": "Punjač u iznajmljenom stanu ili garaži: saglasnost vlasnika, MID brojilo i obračun",
+  "lead": "Za punjač na mestu koje iznajmljuješ treba ti pisana saglasnost vlasnika. U njoj dogovarate na čije brojilo ide punjač, kako plaćaš struju i šta biva sa opremom kad zakup prestane.",
+  "updated": "@auto"
+ },
+ "card": {
+  "title": "Punjač u iznajmljenom stanu ili garaži",
+  "text": "Saglasnost vlasnika, čije je brojilo, kako plaćaš struju i šta nosiš kad se seliš."
+ },
+ "sections": [
+  {
+   "type": "article",
+   "id": "tekst",
+   "blocks": [
+    {
+     "p": "Kao zakupac ne odlučuješ sam o izmenama u stanu ili garaži, ali zbog toga ne moraš da ostaneš bez punjenja kod kuće. Treba ti dogovor na papiru, odvojeno merenje potrošnje i rešenje koje možeš da ostaviš ili poneseš kad se iseliš."
+    },
+    {
+     "p": [
+      "Pre razgovora sa vlasnikom proveri šta tvoje mesto tehnički dozvoljava. Kreni od stranice ",
+      {
+       "a": "proveri svoju garažu",
+       "href": "/proveri-svoju-garazu"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Prvo pisana saglasnost vlasnika"
+    },
+    {
+     "p": "Po Zakonu o obligacionim odnosima zakupac koji je za vreme zakupa nešto menjao na stvari dužan je da je vrati u stanje u kom mu je predata (član 585). Dodatke koje može da odvoji bez oštećenja sme da odnese, a zakupodavac može da ih zadrži ako mu nadoknadi njihovu vrednost u vreme vraćanja."
+    },
+    {
+     "p": "Zato dogovor ne ostavljaj na usmenom „može“ ili na poruci. Pisana saglasnost štiti obe strane: vlasnik zna šta se tačno ugrađuje, a ti znaš šta se od tebe očekuje pri iseljenju."
+    },
+    {
+     "p": "Wallbox i MID brojilo skidaju se sa zida bez oštećenja, pa za njih važi pravilo o dodacima. Linija u zidu i zaštita u razvodnoj tabli ne odvajaju se bez radova, pa za njih važi obaveza vraćanja u prvobitno stanje, osim ako se drugačije dogovorite. Zato u saglasnost upišite šta ostaje, a šta nosiš. Ako tvoj ugovor o zakupu već ima odredbu o prepravkama, uskladi saglasnost sa njom."
+    },
+    {
+     "h2": "Šta da pitaš vlasnika pre radova"
+    },
+    {
+     "p": "Na razgovor ponesi kratak spisak. Od odgovora zavisi šta ulazi u saglasnost."
+    },
+    {
+     "ul": [
+      "Da li pristaje na ugradnju i da li će to potvrditi pisanom izjavom ili aneksom ugovora?",
+      "Na koje brojilo bi se punjač vezao i ko plaća račun za to brojilo?",
+      "Kolika je odobrena snaga priključka? Podatak je na računu za struju.",
+      "Ko plaća opremu i ugradnju i šta biva sa njima kad se iseliš?",
+      "Da li kabl prolazi kroz zajedničke delove zgrade i ko se tada obraća upravniku?"
+     ]
+    },
+    {
+     "p": [
+      "Ako je za punjenje potrebna veća odobrena snaga, u saglasnost se upisuje ko podnosi zahtev Elektrodistribuciji: vlasnik ili ti uz njegovo ovlašćenje. Dogovorite i ko snosi taj trošak. Kako postupak izgleda, piše u vodiču o ",
+      {
+       "a": "povećanju snage kod EDS-a",
+       "href": "/povecanje-snage-struje-eds"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Šta piše u šablonu saglasnosti"
+    },
+    {
+     "p": [
+      "Besplatan šablon izjave vlasnika iznajmljene garaže nalazi se na stranici ",
+      {
+       "a": "šabloni za skupštinu",
+       "href": "/sabloni-za-skupstinu"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "Šablon je na srpskom, latinicom, jer ga u tom obliku potpisujete vlasnik i ti. Možeš da ga koristiš bez obzira na to ko ugrađuje punjač. Njime se dogovara sledeće:"
+    },
+    {
+     "ul": [
+      "Predmet i opis radova: koji uređaj se ugrađuje, koje je snage, kuda ide kabl i ko izvodi radove.",
+      "Napajanje i merenje: da li punjač ide na merno mesto vlasnika, na tvoje ili na zajedničko merno mesto zgrade.",
+      "Troškovi: ko plaća opremu i ugradnju i do kog dana u mesecu plaćaš struju za prethodni mesec.",
+      "Zajednički delovi zgrade: ko podnosi zahtev upravniku ako kabl prolazi kroz njih.",
+      "Prestanak zakupa: šta biva sa punjačem i instalacijom kad se iseliš.",
+      "Održavanje, odgovornost za štetu i pristup garaži radi procene, ugradnje i servisa."
+     ]
+    },
+    {
+     "p": "Uz izjavu ide tehnički opis koji popunjava izvođač: uređaj, MID brojilo, mesto napajanja, trasa kabla i zaštita. Šablon nije pravni savet, pa ga prilagodi svom ugovoru o zakupu."
+    },
+    {
+     "h2": "Čije brojilo i kako plaćaš struju"
+    },
+    {
+     "p": "Punjač se priključuje iza brojila: na brojilo garaže ili na brojilo stana. Ako račun za to brojilo već plaćaš ti, punjenje ti stiže na istom računu i poseban obračun sa vlasnikom nije potreban."
+    },
+    {
+     "p": "Ako račun plaća vlasnik, potrošnju punjača treba meriti odvojeno. Tome služi MID brojilo: meri samo punjač, pa vlasniku plaćaš izmerene kWh po ceni sa njegovog računa, bez uvećanja."
+    },
+    {
+     "p": "Vlasnika najčešće zanima jedno: da ne plaća tuđe punjenje. Zato mu svakog meseca pokaži obračun, sa stanjem MID brojila i iznosom po ceni sa njegovog računa, a taj iznos plati uz kiriju."
+    },
+    {
+     "p": "Brojilo zajedničke potrošnje zgrade ostavi kao poslednju opciju. Njegov račun plaća stambena zajednica, pa šablon takvo priključenje predviđa samo uz odluku skupštine."
+    },
+    {
+     "p": [
+      "Vlasniku možeš da pošalješ i vodič pisan za njega: ",
+      {
+       "a": "garaža za izdavanje sa punjačem",
+       "href": "/garaza-za-izdavanje-sa-punjacem"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Garaža u zgradi: kada treba i skupština"
+    },
+    {
+     "p": "U garaži ili boksu sa sopstvenim brojilom i razvodnom tablom po pravilu je dovoljna saglasnost vlasnika. Kod garažnog mesta u zajedničkoj garaži kabl do mesta najčešće prolazi kroz zajedničke delove zgrade."
+    },
+    {
+     "p": "O postavljanju stvari na zajedničkim delovima zgrade odlučuje skupština stambene zajednice (Zakon o stanovanju i održavanju zgrada, član 42, stav 1, tačka 16). Tada pre radova treba i njena odluka."
+    },
+    {
+     "p": "Članovi skupštine su vlasnici posebnih delova. Po članu 41 istog zakona na sednici umesto vlasnika može da učestvuje i glasa i zakupac posebnog dela. Zakon izuzima nekoliko pitanja, a vlasnik može da obavesti skupštinu ili upravnika da to ne dozvoljava."
+    },
+    {
+     "p": "Odluka o postavljanju stvari na zajedničkim delovima (tačka 16) nije među izuzecima, pa o njoj kao zakupac možeš da glasaš ako vlasnik to nije zabranio. Odluka o raspolaganju zajedničkim delovima (tačka 12) jeste izuzetak i o njoj glasa vlasnik. Najsigurnije je da se u saglasnosti dogovorite da vlasnik ne zabranjuje tvoje učešće ili da na sednicu dođe sam."
+    },
+    {
+     "p": "U saglasnost se upisuje i ko podnosi zahtev upravniku. Na sednicu idi sa jasnim predlogom: gde stoji punjač, kuda ide kabl i kako se meri potrošnja. Ishod glasanja ne zavisi ni od tebe ni od izvođača."
+    },
+    {
+     "h2": "Šta ostaje, a šta nosiš kad se iseliš"
+    },
+    {
+     "p": "Ono što se ugrađuje ima dva dela. Instalaciju čine linija, zaštita u razvodnoj tabli i utičnica. Uređaj je wallbox na zidu ili, kod pojačane utičnice, MID brojilo. Prenosni punjač koji ide uz auto ionako je tvoj."
+    },
+    {
+     "p": "Za prestanak zakupa šablon nudi tri rešenja, a sa vlasnikom biraš jedno:"
+    },
+    {
+     "ul": [
+      "ti uklanjaš uređaj i instalaciju o svom trošku i vraćaš mesto u prvobitno stanje;",
+      "vlasnik zadržava uređaj i instalaciju i isplaćuje ti dogovorenu naknadu;",
+      "vlasnik zadržava instalaciju bez naknade, a ti nosiš uređaj."
+     ]
+    },
+    {
+     "p": "Demontažu prepusti ovlašćenom električaru. Pri iseljenju napravi sa vlasnikom zapisnik: stanje MID brojila, fotografije i ko je preuzeo koju opremu."
+    },
+    {
+     "h2": "Šta izabrati kad iznajmljuješ"
+    },
+    {
+     "p": "Što manje ulažeš u tuđi prostor, lakše se dogovaraš i lakše se seliš. Pojačana utičnica na posebnoj liniji puni sa 2,3–3,7 kW preko prenosnog punjača koji ide uz auto, a pri selidbi ga nosiš sa sobom."
+    },
+    {
+     "p": "Wallbox od 11 kW ima smisla ako ostaješ duže ili ti preko noći treba više kilometara. Skida se sa zida, pa i njega možeš da poneseš, a za liniju i zaštitu važi ono što piše u saglasnosti."
+    },
+    {
+     "p": [
+      "Evolako ugrađuje oba rešenja. START je pojačana utičnica sa MID brojilom i košta 39.000 RSD (konačna cena). WALLBOX od 11 kW košta od 94.000 RSD, a sa MID brojilom 104.000 RSD. Kad punjač ide na tuđe brojilo, ugrađujemo ga samo sa MID brojilom. Sve pakete vidiš na stranici ",
+      {
+       "a": "paketi i cene",
+       "href": "/paketi-i-cene"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "Sama ugradnja traje jedan radni dan. Za iznajmljenu garažu računaj 1–2 nedelje ukupno, zbog saglasnosti vlasnika, a kada treba i odluka skupštine, 4–10 nedelja."
+    },
+    {
+     "p": "Pretplata nije obavezna i nema ugovornu obavezu: otkazuješ je bilo kog meseca, a komplet radi i bez nje. Uz pretplatu svakog meseca dobijaš obračun sa izveštajem koji prosleđuješ vlasniku. Pretplatnicima pri selidbi komplet prenosimo na novu adresu ili ga predajemo sledećem korisniku garaže."
+    },
+    {
+     "p": [
+      "Ako wallbox već imaš ili ga kupuješ sam, šta ulazi u ugradnju piše na stranici ",
+      {
+       "a": "samo ugradnja punjača",
+       "href": "/samo-ugradnja-punjaca"
+      },
+      "."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "sources",
+   "id": "izvori",
+   "h2": "Izvori",
+   "items": [
+    {
+     "title": "Zakon o obligacionim odnosima, čl. 585 — vraćanje zakupljene stvari",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_obligacionim_odnosima.html"
+    },
+    {
+     "title": "Zakon o stanovanju i održavanju zgrada („Sl. glasnik RS“, br. 104/2016 i 9/2020), čl. 41 i čl. 42",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "cta",
+   "h2": "Proveri mesto koje iznajmljuješ",
+   "text": "Pošalji fotografije razvodne table i mesta: okvirna procena po fotografijama je besplatna, a odgovaramo u roku od 48 sati. Procena na licu mesta je 2.990 RSD i uračunava se u cenu ugradnje. Govorimo srpski, ruski i engleski.",
+   "button": {
+    "label": "Proveri svoju garažu",
+    "href": "/proveri-svoju-garazu"
+   }
+  },
+  {
+   "type": "links",
+   "id": "srodni",
+   "h2": "Pročitaj i ovo",
+   "items": [
+    {
+     "title": "Koliko auto podiže račun za struju",
+     "text": "Koliko kWh auto uzme mesečno i koliko to košta noću i danju u zelenoj, plavoj i crvenoj zoni.",
+     "href": "/koliko-elektricni-auto-podize-racun-za-struju"
+    },
+    {
+     "title": "Punjenje auta na šuko utičnicu",
+     "text": "Koliko puni šuko utičnica, kada je bezbedna i kada ti treba namenska linija ili wallbox.",
+     "href": "/punjenje-preko-suko-uticnice"
+    },
+    {
+     "title": "Česta pitanja",
+     "text": "Kratki odgovori o ugradnji, MID brojilu, računu za struju i saglasnosti zgrade.",
+     "href": "/cesta-pitanja"
+    }
+   ]
+  }
+ ]
+}
