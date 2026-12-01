@@ -457,6 +457,8 @@ def localize_href(href, lang):
     """An internal page link -> the same page in lang (/, /x, /x?q#h, /#h; absolute links on evolako.rs too).
     Files (/_a/...), the form endpoint, paths with a dot and links already in /en/ or /ru/ stay. Mirrors ln() of the
     engine, which does the same for links scripts add at runtime."""
+    if href == 'https://shop.evolako.rs/':          # the shop has its own /en/ and /ru/ (build.py add_shop_links)
+        return href + lang + '/'
     m = _INTERNAL.match(href)
     if not m:
         return None
