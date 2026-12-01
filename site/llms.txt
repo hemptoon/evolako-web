@@ -13,6 +13,10 @@ Prices are final: Evolako is run by a sole proprietor (preduzetnik) who is not i
 - ZGRADA (buildings) — from 96.000 per parking space: a shared line with MID metering for every user
 - UGRADNJA (installing a charger you already have) — from 24.000
 
+## Shop: chargers without installation
+
+- [Evolako prodavnica](https://shop.evolako.rs/): home and portable chargers, charging cables and accessories, DC chargers for businesses. Home chargers start at 69.900 RSD, delivery within Serbia is free, and installation can be added to an order from 24.000 RSD. Each product page states its delivery time and warranty
+
 ## How it works
 
 - A rough estimate from photos is free; the on-site assessment (procena) costs 2.990 RSD and is credited in full against the installation if you go ahead. It takes place within 72 h in Belgrade, Novi Sad and Vojvodina; elsewhere the date is agreed by message

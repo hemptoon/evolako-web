@@ -90,6 +90,7 @@ IX = importlib.util.module_from_spec(_IX_SPEC)   # site/tools/indexnow.py: key, 
 _IX_SPEC.loader.exec_module(IX)
 import content as CT    # noqa: E402  (site/content.py: guides, news and B2B guides published after the switch)
 import a11y as AX       # noqa: E402  (site/a11y.py: skip link, landmarks, focus ring, contrast — 09.11.2026)
+import struktura as ST  # noqa: E402  (site/struktura.py: header, footer and home page since 01.12.2026)
 
 SITE = 'https://www.evolako.rs'
 SITE_ID = '6ab19bf9a3bb86f8fb7bba00'
@@ -275,49 +276,6 @@ https://:version.:project.pages.dev/*
 ROUTES = {'version': 1, 'include': ['/*'], 'exclude': ['/' + ASSET_DIR + '/*']}
 
 
-# Shop links (decision 01.12.2026): "Prodavnica" in the header bar and the "Usluga" panel of every page with the mega nav,
-# and a compact band under the price cards of the home page. Texts are translated by site/i18n/en.json and ru.json.
-SHOP_URL = 'https://shop.evolako.rs/'
-SHOP_BAR_ANCHOR = '<li data-nav-list-item=""><a href="/paketi-i-cene" class="mega-nav__bar-link"><span class="mega-nav__bar-link-label">Cene</span></a></li>'
-SHOP_BAR = SHOP_BAR_ANCHOR + ('<li data-nav-list-item=""><a href="' + SHOP_URL + '" class="mega-nav__bar-link">'
-                              '<span class="mega-nav__bar-link-label">Prodavnica</span></a></li>')
-# one more bar item: the header already hides FAQ and Kontakt at 992-1059 px; with "Prodavnica" the bar needs that up
-# to 1139 px (RU is the longest) and FAQ stays hidden up to 1399 px (FAQ is also in the footer and the Usluga panel).
-# prerender.localize_css turns the hrefs into /en/... and /ru/... on those pages.
-SHOP_BAR_CSS = ('<style>@media (min-width:992px) and (max-width:1139px){.mega-nav__bar-list:not(.is--actions)>li:has(>a[href="/kontakt"]){display:none}}'
-                '@media (min-width:992px) and (max-width:1399px){.mega-nav__bar-list:not(.is--actions)>li:has(>a[href="/cesta-pitanja"]){display:none}}</style>')
-# the Cene item, also on /paketi-i-cene itself (aria-current and w--current there)
-SHOP_BAR_RE = re.compile(r'<li data-nav-list-item=""><a href="/paketi-i-cene"[^>]*class="mega-nav__bar-link[^"]*">'
-                         r'<span class="mega-nav__bar-link-label">Cene</span></a></li>')
-SHOP_PANEL_ANCHOR = '<span class="mega-nav__panel-link-desc">Start, Wallbox 11 kW i Zgrada — konačne cene</span></a></li>'
-SHOP_PANEL = SHOP_PANEL_ANCHOR + ('<li data-menu-fade=""><a href="' + SHOP_URL + '" class="mega-nav__panel-link">'
-                                  '<span class="mega-nav__panel-link-text">Prodavnica punjača</span>'
-                                  '<span class="mega-nav__panel-link-desc">Punjači i kablovi bez ugradnje, dostava po Srbiji</span></a></li>')
-SHOP_HOME_ANCHOR = 'Bez obaveza, otkažeš kad hoćeš.</span></div>'
-SHOP_HOME = SHOP_HOME_ANCHOR + (
-    '<style>.evo-shopband{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;'
-    'margin-top:20px;padding:18px 22px;border:1px solid rgba(11,18,32,.14);border-radius:16px;text-align:left}'
-    '.evo-shopband__t{display:grid;gap:4px;min-width:0;flex:1 1 320px}.evo-shopband__h{font-weight:600;font-size:1.05em}'
-    '.evo-shopband__p{opacity:.8}.evo-shopband__a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;'
-    'border-radius:999px;background:#2E6BFF;color:#fff;font-weight:600;text-decoration:none;white-space:nowrap}'
-    '.evo-shopband__a:hover{background:#1f57e0}.evo-shopband__a:focus-visible{outline:2px solid #0B1220;outline-offset:2px}'
-    '[data-theme="dark"] .evo-shopband{border-color:rgba(255,255,255,.18)}</style>'
-    '<div class="evo-shopband"><div class="evo-shopband__t"><span class="evo-shopband__h">Treba ti samo punjač?</span>'
-    '<span class="evo-shopband__p">U prodavnici su kućni punjači od 69.900 RSD, prenosni punjači i kablovi. '
-    'Dostava po Srbiji je besplatna, a ugradnju možeš dodati uz porudžbinu.</span></div>'
-    '<a class="evo-shopband__a" href="' + SHOP_URL + '">Otvori prodavnicu</a></div>')
-
-def add_shop_links(page, text, counts):
-    m = SHOP_BAR_RE.search(text)
-    if m and SHOP_URL + '" class="mega-nav__bar-link"' not in text:
-        text = text[:m.end()] + SHOP_BAR[len(SHOP_BAR_ANCHOR):] + text[m.end():]; counts['bar'] = counts.get('bar', 0) + 1
-        text = text.replace('</head>', SHOP_BAR_CSS + '</head>', 1)
-    if SHOP_PANEL_ANCHOR in text and 'Prodavnica punjača</span>' not in text:
-        text = text.replace(SHOP_PANEL_ANCHOR, SHOP_PANEL, 1); counts['panel'] = counts.get('panel', 0) + 1
-    if page == 'index' and SHOP_HOME_ANCHOR in text and 'evo-shopband' not in text:
-        text = text.replace(SHOP_HOME_ANCHOR, SHOP_HOME, 1); counts['home'] = counts.get('home', 0) + 1
-    return text
-
 
 def fail(msg):
     print('BUILD ERROR: ' + msg, file=sys.stderr)
@@ -460,7 +418,7 @@ class Build:
         self.hints_dropped = {}
         self.form_url_patched = None
         self.file_patches = {}      # copied script -> dist paths patched for /en/ and /ru/ (PR.FILE_PATCHES)
-        self.shop_counts = {}       # shop links added per kind (add_shop_links)
+        self.shop_counts = {}       # pages changed by site/struktura.py: header, footer, home, paketi
         self.inline_patches = {}    # inline patch name -> count over all pages (PR.INLINE_PATCHES)
         self.sr_faq = {}            # Serbian page -> FAQPage questions rewritten from the visible FAQ
         self.jezik_added = []       # pages whose Kontakt form got the hidden field Jezik
@@ -828,7 +786,10 @@ class Build:
         counts = {'rewritten': 0, 'absolute': 0, 'pct2F': 0, 'amp': 0, 'json_slash': 0, 'protocol_relative': 0}
         refs = set()
         text = text.replace(WEBFLOW_COMMENT, '', 1)
-        text = add_shop_links(page, text, self.shop_counts)
+        try:
+            text = ST.apply(page, text, self.shop_counts)     # header, footer and home page of 01.12.2026
+        except ST.StrukturaError as e:
+            fail(str(e))
         text, fams = self.replace_webfont_loader(page, text)
         text = self.drop_hints(page, text)
         text = self.rewrite_inline_scripts(page, text)
@@ -1419,7 +1380,7 @@ class Build:
     def llms_txt(self):
         """site/llms.txt (llmstxt.org, 28.10.2026): what Evolako is, its packages and main pages, for AI assistants. Written
         by hand in English and checked here so it cannot drift from the site: every link is a built page (or the Moj
-        Evolako account), every RSD amount is shown on the built Serbian /paketi-i-cene or home page, and none of the
+        Evolako account, or the shop), every RSD amount is shown on the built Serbian /paketi-i-cene or home page, and none of the
         words the copy never uses appears."""
         p = os.path.join(HERE, 'llms.txt')
         if not os.path.isfile(p):
@@ -1431,7 +1392,7 @@ class Build:
         pages |= {PR.page_url(SITE, l, s) for (l, s) in self.lang_out} | {SITE + '/'}
         links = re.findall(r'\]\((https?://[^)\s]+)\)', text)
         for u in links:
-            if u != 'https://app.evolako.rs/' and u not in pages:
+            if u != 'https://app.evolako.rs/' and u != ST.SHOP and u not in pages:
                 fail('site/llms.txt links to %s, which is not a built page' % u)
         shown = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', self.page_out[s])) for s in ('paketi-i-cene', 'index'))
         shown = ' '.join(shown.split())
@@ -1698,6 +1659,10 @@ class Build:
                 '%s [%d]' % (t, n) for t, n in items[:6]) + (' …' if len(items) > 6 else '')))
 
     def report_languages(self):
+        c = self.shop_counts
+        print('structure of 01.12.2026 (site/struktura.py): header on %d pages, footer links on %d, home page %d, '
+              '/paketi-i-cene band %d; shop showcase of %s' % (c.get('header', 0), c.get('footer', 0), c.get('home', 0),
+                                                              c.get('paketi', 0), ST.izlog()['checked']))
         n = len({s for _, s in self.lang_out})
         print('languages: /en/ and /ru/ for %d pages (%d files) — static <html lang>, title, meta, canonical, og:url, '
               'og:locale, JSON-LD in the page language; hreflang sr/en/ru/x-default on %d Serbian pages and all /en/, '

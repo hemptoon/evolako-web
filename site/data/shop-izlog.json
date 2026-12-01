@@ -1,0 +1,16 @@
+{
+ "_about": "The shop showcase of the home page (site/struktura.py): three chargers of shop.evolako.rs with their names, facts, prices and delivery line exactly as the shop shows them, and the lowest price of a home charger (from_price). Checked against the shop on the date in `checked`. When a price, a name or the delivery line changes in the shop (shop4/src/catalog.py, i18n.py), change it here in the same release; the EN/RU texts are in site/i18n/en.json and ru.json. The photos are the shop's own (img/p/<id>/1-720.webp), copied to site/public.",
+ "checked": "2026-12-01",
+ "from_price": "69.900",
+ "items": [
+  {"id": "iocharger-mini-22-kw-rfid", "img": "shop-iocharger-mini.webp", "brand": "Iocharger",
+   "name": "Mini 11/22 kW sa RFID čitačem, kabl 5 m", "facts": ["11/22 kW", "kabl 5 m", "RFID"],
+   "price": "69.900", "lead": "Isporuka od sredine januara"},
+  {"id": "iocharger-iocah20-uticnica", "img": "shop-iocharger-iocah20-uticnica.webp", "brand": "Iocharger",
+   "name": "IOCAH20 sa Type 2 utičnicom", "facts": ["22 kW", "utičnica", "RFID"],
+   "price": "83.900", "lead": "Isporuka od sredine januara"},
+  {"id": "iocharger-iocah20-kabl", "img": "shop-iocharger-iocah20-kabl.webp", "brand": "Iocharger",
+   "name": "IOCAH20 sa kablom 5 m", "facts": ["22 kW", "kabl 5 m", "RFID"],
+   "price": "94.900", "lead": "Isporuka od sredine januara"}
+ ]
+}

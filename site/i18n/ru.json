@@ -1529,9 +1529,301 @@
    "ru": "Магазин",
    "sr": "Prodavnica"
   },
-  "1ny044f": {
-   "ru": "Зарядки и кабели без установки, доставка по Сербии",
-   "sr": "Punjači i kablovi bez ugradnje, dostava po Srbiji"
+  "1589akj": {
+   "ru": "Открыть магазин",
+   "sr": "Otvori prodavnicu"
+  },
+  "1x3k52u": {
+   "ru": "990 RSD в месяц, первые 2 месяца 0 RSD",
+   "sr": "990 RSD mesečno, prva 2 meseca 0 RSD"
+  },
+  "1tohz5m": {
+   "ru": "Автосалоны",
+   "sr": "Auto saloni"
+  },
+  "tfzddu": {
+   "ru": "Белград, Нови-Сад, Ниш и вся Сербия",
+   "sr": "Beograd, Novi Sad, Niš i cela Srbija"
+  },
+  "1tfea0l": {
+   "ru": "Выбираешь модель — курьер привозит её по твоему адресу. Доставка по Сербии бесплатная.",
+   "sr": "Biraš model, a kurir ga donosi na tvoju adresu. Dostava po Srbiji je besplatna."
+  },
+  "1smbiz9": {
+   "ru": "Весь каталог",
+   "sr": "Cela ponuda"
+  },
+  "1fwcgwr": {
+   "ru": "Цены, дом, электричество и безопасность",
+   "sr": "Cene, zgrada, struja i bezbednost"
+  },
+  "v9p9lm": {
+   "ru": "DC-станции и крупные заказы",
+   "sr": "DC punjači i veće količine"
+  },
+  "tm2syy": {
+   "ru": "DC-станции для компаний",
+   "sr": "DC punjači za firme"
+  },
+  "5fs8ip": {
+   "ru": "Компании и объекты",
+   "sr": "Firme i objekti"
+  },
+  "u7vqoy": {
+   "ru": "Компании и служебные машины",
+   "sr": "Firme i službena vozila"
+  },
+  "m1e3h8": {
+   "ru": "Гаражи и парковки",
+   "sr": "Garaže i parkinzi"
+  },
+  "u7prvu": {
+   "ru": "Гости заряжаются ночью, расход — по каждому месту",
+   "sr": "Gosti pune preko noći, trošak po mestu"
+  },
+  "1s9puk6": {
+   "ru": "Отели и апартаменты",
+   "sr": "Hoteli i apartmani"
+  },
+  "qvk4tk": {
+   "ru": "IOCAH20 с розеткой Type 2",
+   "sr": "IOCAH20 sa Type 2 utičnicom"
+  },
+  "8f9ktz": {
+   "ru": "IOCAH20 с кабелем 5 м",
+   "sr": "IOCAH20 sa kablom 5 m"
+  },
+  "1xpypf3": {
+   "ru": "Зарядка уже есть?",
+   "sr": "Imaš punjač?"
+  },
+  "1rk3dj": {
+   "ru": "Зарядка уже есть? Установка от 24.000 RSD",
+   "sr": "Imaš punjač? Ugradnja od 24.000 RSD"
+  },
+  "sv4g4w": {
+   "ru": "Поставка с середины января",
+   "sr": "Isporuka od sredine januara"
+  },
+  "1a5fu18": {
+   "ru": "Публичные зарядки в Сербии, с ценами",
+   "sr": "Javni punjači u Srbiji, sa cenama"
+  },
+  "1d15sbe": {
+   "ru": "Кабели и аксессуары",
+   "sr": "Kablovi i oprema"
+  },
+  "cxrlhj": {
+   "ru": "Как проходит установка",
+   "sr": "Kako ide ugradnja"
+  },
+  "a2zzes": {
+   "ru": "Как считают электричество с домом",
+   "sr": "Kako se struja obračunava sa zgradom"
+  },
+  "fetv7": {
+   "ru": "Калькулятор цены за место",
+   "sr": "Kalkulator cene po mestu"
+  },
+  "125dc7l": {
+   "ru": "Сколько мощности нужно на самом деле",
+   "sr": "Koliko snage ti zaista treba"
+  },
+  "1fvbmj9": {
+   "ru": "Комплект работает и без подписки, договора на срок нет. С подпиской ты получаешь:",
+   "sr": "Komplet radi i bez pretplate, a ugovorne obaveze nema. Sa pretplatom dobijaš:"
+  },
+  "t5ibhp": {
+   "ru": "Домашние и переносные зарядки, кабели и аксессуары. К заказу можно добавить установку — от 24.000 RSD.",
+   "sr": "Kućni i prenosni punjači, kablovi i oprema. Ugradnju možeš dodati uz porudžbinu — od 24.000 RSD."
+  },
+  "1563iob": {
+   "ru": "Домашняя зарядка с установкой или только зарядка из магазина. MID-счётчик и точный отчёт каждый месяц — легально и до 10 раз дешевле публичных зарядок.",
+   "sr": "Kućni punjač sa ugradnjom ili samo punjač iz prodavnice. MID brojilo i mesečni obračun do dinara — legalno i do 10× jeftinije od javnog punjenja."
+  },
+  "on2faf": {
+   "ru": "Домашние зарядки",
+   "sr": "Kućni punjači"
+  },
+  "1k7ivgw": {
+   "ru": "Домашняя зарядка для покупателей электромобилей",
+   "sr": "Kućno punjenje za kupce električnih automobila"
+  },
+  "svqhim": {
+   "ru": "Счётчик MID для зарядки",
+   "sr": "MID brojilo za punjač"
+  },
+  "i2u08": {
+   "ru": "Mini 11/22 кВт с RFID, кабель 5 м",
+   "sr": "Mini 11/22 kW sa RFID čitačem, kabl 5 m"
+  },
+  "2u8i9d": {
+   "ru": "Новое",
+   "sr": "Novo"
+  },
+  "5m9m97": {
+   "ru": "Новостройки и застройщики",
+   "sr": "Novogradnja i investitori"
+  },
+  "1meahdh": {
+   "ru": "Пять бесплатных шаблонов документов",
+   "sr": "Pet besplatnih šablona papira"
+  },
+  "1wif7kd": {
+   "ru": "Напиши нам — ответим в течение 48 ч",
+   "sr": "Piši nam — javljamo se u roku od 48 h"
+  },
+  "gaeqe9": {
+   "ru": "Чем отличаются и какой подойдёт твоему гаражу",
+   "sr": "Po čemu se razlikuju i koji je za tvoju garažu"
+  },
+  "13yr8bp": {
+   "ru": "Усиленная розетка или wallbox 11 кВт с базовым монтажом рядом с электрощитом. Цена итоговая.",
+   "sr": "Pojačana utičnica ili wallbox 11 kW sa osnovnom ugradnjom pored razvodne table. Cena je konačna."
+  },
+  "cd5x25": {
+   "ru": "Помощь",
+   "sr": "Pomoć"
+  },
+  "oed8al": {
+   "ru": "Помощь с выбором зарядки",
+   "sr": "Pomoć pri izboru punjača"
+  },
+  "1ptjphn": {
+   "ru": "Переносные зарядки",
+   "sr": "Prenosni punjači"
+  },
+  "18hqhug": {
+   "ru": "Подписка по желанию",
+   "sr": "Pretplata po izboru"
+  },
+  "ysxaa0": {
+   "ru": "Магазин для компаний",
+   "sr": "Prodavnica za firme"
+  },
+  "14e6p99": {
+   "ru": "Зарядка на 11 или 22 кВт дома",
+   "sr": "Punjač od 11 ili 22 kW kod kuće"
+  },
+  "18rnv0v": {
+   "ru": "Зарядка с установкой",
+   "sr": "Punjač sa ugradnjom"
+  },
+  "1o64wdp": {
+   "ru": "Зарядки с бесплатной доставкой",
+   "sr": "Punjači sa besplatnom dostavom"
+  },
+  "1rcwede": {
+   "ru": "Зарядка электромобиля дома",
+   "sr": "Punjenje električnog auta kod kuće"
+  },
+  "131wajb": {
+   "ru": "Зарядка дома у сотрудника или на парковке компании",
+   "sr": "Punjenje kod kuće zaposlenog ili na parkingu firme"
+  },
+  "1ec10fx": {
+   "ru": "Решения для компаний и домов →",
+   "sr": "Rešenja za firme i zgrade →"
+  },
+  "1jf8qyu": {
+   "ru": "Только зарядка",
+   "sr": "Samo punjač"
+  },
+  "1smvxyh": {
+   "ru": "Только установка",
+   "sr": "Samo ugradnja"
+  },
+  "nutnl1": {
+   "ru": "Многоквартирные дома",
+   "sr": "Stambene zgrade"
+  },
+  "101ocml": {
+   "ru": "Многоквартирные дома и управляющие",
+   "sr": "Stambene zgrade i upravnici"
+  },
+  "10wdg8i": {
+   "ru": "Каждый платит за электричество по своему счётчику",
+   "sr": "Svaki korisnik plaća struju po svom brojilu"
+  },
+  "1o0tjvt": {
+   "ru": "Всё для компаний и домов",
+   "sr": "Sve za firme i zgrade"
+  },
+  "1qm5gh4": {
+   "ru": "Все зарядки и аксессуары",
+   "sr": "Svi punjači i oprema"
+  },
+  "19jhblb": {
+   "ru": "Tesla, BYD, VW, Renault и другие модели",
+   "sr": "Tesla, BYD, VW, Renault i drugi modeli"
+  },
+  "vzsxea": {
+   "ru": "Трасса и коробка у каждого места, пока дом строится",
+   "sr": "Trasa i kutija kod svakog mesta dok se zgrada gradi"
+  },
+  "15wnkrf": {
+   "ru": "Установка",
+   "sr": "Ugradnja"
+  },
+  "fox9sa": {
+   "ru": "Установим wallbox, который у тебя уже есть: рядом с электрощитом, до 2 м кабеля, с УЗО (FID) и автоматом.",
+   "sr": "Ugrađujemo wallbox koji već imaš: pored razvodne table, do 2 m kabla, sa FID zaštitom i automatskim osiguračem."
+  },
+  "67wmdb": {
+   "ru": "Wallbox с кабелем или с розеткой",
+   "sr": "Wallbox sa kablom ili sa utičnicom"
+  },
+  "30qeyi": {
+   "ru": "Для дома, отеля или компании",
+   "sr": "Za zgradu, hotel ili firmu"
+  },
+  "13rdfwm": {
+   "ru": "Дом, отель, гараж или компания?",
+   "sr": "Zgrada, hotel, garaža ili firma?"
+  },
+  "1vcwzqn": {
+   "ru": "кабель 5 м",
+   "sr": "kabl 5 m"
+  },
+  "100e2pv": {
+   "ru": "от 24.000 RSD",
+   "sr": "od 24.000 RSD"
+  },
+  "1cfrnvd": {
+   "ru": "от 39.000 RSD",
+   "sr": "od 39.000 RSD"
+  },
+  "1vhffaf": {
+   "ru": "от 69.900 RSD",
+   "sr": "od 69.900 RSD"
+  },
+  "1fx1wgz": {
+   "ru": "розетка",
+   "sr": "utičnica"
+  },
+  "1n1t7rh": {
+   "ru": "Шаблоны для собрания жильцов",
+   "sr": "Šabloni za skupštinu"
+  },
+  "mjjj3a": {
+   "ru": "Шаблоны для собрания жильцов и расчёт по счётчику MID",
+   "sr": "Šabloni za skupštinu i obračun po MID brojilu"
+  },
+  "1l2qyyp": {
+   "ru": "Что входит в подписку →",
+   "sr": "Šta pokriva pretplata →"
+  },
+  "y3fo5": {
+   "ru": "Что нужно и сколько это стоит",
+   "sr": "Šta ti treba i koliko košta"
+  },
+  "o657v0": {
+   "ru": "Что тебе нужно?",
+   "sr": "Šta ti treba?"
+  },
+  "19d8o0p": {
+   "ru": "Бесплатная доставка",
+   "sr": "Besplatna dostava"
   },
   "1c9fwq4": {
    "ru": "Нужна только зарядка?",
@@ -1541,9 +1833,13 @@
    "ru": "В магазине домашние зарядки от 69.900 RSD, переносные зарядки и кабели. Доставка по Сербии бесплатная, установку можно добавить к заказу.",
    "sr": "U prodavnici su kućni punjači od 69.900 RSD, prenosni punjači i kablovi. Dostava po Srbiji je besplatna, a ugradnju možeš dodati uz porudžbinu."
   },
-  "1589akj": {
-   "ru": "Открыть магазин",
-   "sr": "Otvori prodavnicu"
+  "1k0fxei": {
+   "ru": "Можно купить только зарядку, без установки?",
+   "sr": "Mogu li da kupim samo punjač, bez ugradnje?"
+  },
+  "13ms9mb": {
+   "ru": "Можно. В магазине есть домашние и переносные зарядки, кабели и аксессуары, доставка по Сербии бесплатная. К заказу можно добавить установку — от 24.000 RSD.",
+   "sr": "Možeš. U prodavnici su kućni i prenosni punjači, kablovi i oprema, a dostava po Srbiji je besplatna. Ugradnju možeš dodati uz porudžbinu — od 24.000 RSD."
   }
  }
 }

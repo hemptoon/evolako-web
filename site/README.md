@@ -68,6 +68,41 @@ serve `dist/` (e.g. `tools/qa_dist.py`'s server) and run `scripts/qa/a11y_check.
 hemptoon/blokvolt-rs; the nightly «Accessibility» workflow there checks www.evolako.rs (RUNBOOK 3.41). New snapshot CSS
 or a kit style with light grey text on white: use `#5A6478` (5.6:1), not `#8A8F9B` / `#8A93A6`.
 
+## Structure: header, footer and home page (since 01.12.2026)
+
+`struktura.py` is the first step of `build_page` (owner's word 01.12.2026: the shop first; guides, FAQ and contact leave
+the header bar; the home page is built around the ways to buy). It rewrites the snapshot's markup, so the snapshot stays
+as Webflow published it:
+
+- **every page**: the bar of the mega nav is Prodavnica (shop.evolako.rs, tag «Novo») · Ugradnja ▾ · Za firme i zgrade ▾ ·
+  Pomoć ▾, with three panels (the lists are at the top of `struktura.py`; a panel link needs its EN/RU in
+  `i18n/en.json` / `ru.json` — the nav is on every page, so a page's own dictionary is not enough); the footer column
+  «Podrška» gets Vodiči and Novosti. `prerender.localize_href` sends shop links of `/en/` and `/ru/` pages to the
+  shop's `/en/…` and `/ru/…`;
+- **home page**: hero (second button = the shop, no map link), the «ways» cards under it (charger alone / with
+  installation / installation only + a line for buildings and companies), the shop showcase, then the snapshot's
+  sections in a new order (prices · how it works · what you get · short subscription · numbers · why · calculator ·
+  who it is for · why Evolako · FAQ · final call); the long subscription block lives on `/paketi-i-cene#pretplata`, the
+  photo strip is gone. The build stops if a section of the snapshot is missing or something stands between them;
+- **`/paketi-i-cene`**: a band about the shop after the packages.
+
+**Shop showcase** — `data/shop-izlog.json`: the three chargers (name, facts, price, delivery line as the shop shows
+them), the lowest price of a home charger (`from_price`, used in the cards and the band) and the date they were checked.
+The site is built offline, so nothing reads the shop: **when a price, a name or the delivery line changes in the shop,
+change the file in the same release** (and the EN/RU of a changed text in `i18n/*.json`; a price inside a text is part
+of its key, e.g. «od 69.900 RSD»). Photos: the shop's `img/p/<id>/1-720.webp`, copied to `public/shop-<…>.webp`.
+`llms.txt` names the shop too (its amounts must be on the built home page). Check after a build, and whenever the shop
+changes: `python3 site/tools/shop_izlog.py` compares the file with the live shop (price list, the cheapest home charger)
+and every link to the shop in `dist/` with the shop's sitemap; `--shop <folder>` reads a build of the shop instead.
+In the shop the section pages are named in English under `/en/` and `/ru/` (`/en/home-chargers/`), the products keep
+their address — `prerender.SHOP_SECTIONS` holds the names; a new section of the shop needs a line there.
+
+QA: the reference comparison of `tools/qa_dist.py` no longer fits the header and the home page (they differ from the
+Webflow original on purpose) — run it with `--no-reference` and look at the pages yourself: header at 992–1440 px in
+SR/EN/RU (RU is the longest; at 992–1099 px the tag «Novo» is hidden), the three panels, the phone menu, the home page
+at 1440 / 768 / 390, the Cyrillic mode. The tag «Novo» is temporary — remove `ev2-new` from `struktura.py` when the shop
+is no longer new.
+
 ## Changing a published page (code or snapshot)
 
 Pages of the Webflow era live in `snapshot/pages/<slug>.html`; the build makes `/en/` and `/ru/` from them. A change

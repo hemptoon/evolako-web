@@ -453,12 +453,30 @@ def alternates(site, slug):
 _INTERNAL = re.compile(r'^(https?://(?:www\.)?evolako\.rs)?(/[^?#]*)([?#][\s\S]*)?$')
 
 
+SHOP_SITE = 'https://shop.evolako.rs/'
+# shop.evolako.rs: a product has the same address in every language (/x/, /en/x/, /ru/x/); the section pages are
+# named in English under /en/ and /ru/ (hreflang of the shop, checked 01.12.2026). A new section of the shop → a line here
+SHOP_SECTIONS = {
+    'kucni-punjaci': 'home-chargers', 'prenosni-punjaci': 'portable-chargers',
+    'kablovi-i-oprema': 'cables-and-accessories', 'dc-punjaci': 'dc-chargers', 'izbor-punjaca': 'charger-finder',
+    'za-firme': 'for-business', 'uporedi': 'compare', 'rezervacija': 'reservation',
+    'isporuka-i-placanje': 'delivery-and-payment', 'reklamacije-i-garancija': 'complaints-and-warranty',
+    'uslovi-kupovine': 'terms', 'odustanak': 'withdrawal',
+}
+
+
 def localize_href(href, lang):
     """An internal page link -> the same page in lang (/, /x, /x?q#h, /#h; absolute links on evolako.rs too).
     Files (/_a/...), the form endpoint, paths with a dot and links already in /en/ or /ru/ stay. Mirrors ln() of the
     engine, which does the same for links scripts add at runtime."""
-    if href == 'https://shop.evolako.rs/':          # the shop has its own /en/ and /ru/ (build.py add_shop_links)
-        return href + lang + '/'
+    if href.startswith(SHOP_SITE):                  # the shop has every page under /en/ and /ru/ too
+        rest = href[len(SHOP_SITE):]
+        if re.match(r'(?:en|ru)(?:/|$)', rest):
+            return None
+        m = re.fullmatch(r'([a-z0-9-]+)(/?)([?#].*)?', rest)
+        if m and m.group(1) in SHOP_SECTIONS:       # its section pages have English addresses there
+            rest = SHOP_SECTIONS[m.group(1)] + m.group(2) + (m.group(3) or '')
+        return SHOP_SITE + lang + '/' + rest
     m = _INTERNAL.match(href)
     if not m:
         return None
