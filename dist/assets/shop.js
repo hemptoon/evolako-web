@@ -41,10 +41,10 @@
     var n = cart().reduce(function (a, l) { return a + (l.q || 1); }, 0);
     $$('[data-cart-count]').forEach(function (el) { el.textContent = n; el.setAttribute('data-n', n); });
   }
-  function addToCart(id, inst) {
+  function addToCart(id, inst, fast, g4) {
     var c = cart(), found = null;
-    c.forEach(function (l) { if (l.id === id && !!l.i === !!inst) found = l; });
-    if (found) found.q = Math.min(20, (found.q || 1) + 1); else c.push({ id: id, q: 1, i: !!inst });
+    c.forEach(function (l) { if (l.id === id && !!l.i === !!inst && !!l.f === !!fast && !!l.g === !!g4) found = l; });
+    if (found) found.q = Math.min(20, (found.q || 1) + 1); else c.push({ id: id, q: 1, i: !!inst, f: !!fast, g: !!g4 });
     setCart(c);
     showToast('<span>' + esc(T.toast_added) + '</span><a href="' + D.urls.cart + '">' + esc(T.toast_view) + '</a>');
   }
@@ -52,10 +52,14 @@
     var b = ev.target.closest('[data-add]');
     if (!b) return;
     ev.preventDefault();
-    var inst = false;
+    var inst = false, fast = false, g4 = false;
     var form = b.closest('[data-buy]');
-    if (form) { var r = form.querySelector('input[name="opt"]:checked'); inst = !!(r && r.value === 'inst'); }
-    addToCart(b.getAttribute('data-add'), inst);
+    if (form) {
+      var r = form.querySelector('input[name="opt"]:checked'); inst = !!(r && r.value === 'inst');
+      var sr = form.querySelector('input[name="src"]:checked'); fast = !!(sr && sr.value === 'fast');
+      var g = form.querySelector('input[name="g4"]'); g4 = !!(g && g.checked);
+    }
+    addToCart(b.getAttribute('data-add'), inst, fast, g4);
   });
   renderCount();
 
@@ -435,13 +439,16 @@
   // ---------- product page: option price + overnight calculator + sticky bar ----------
   var buy = $('[data-buy]');
   if (buy) {
-    var base = +buy.getAttribute('data-price'), out = $('[data-total]', buy);
-    $$('input[name="opt"]', buy).forEach(function (r) {
-      r.addEventListener('change', function () {
-        if (!out || !base) return;
-        out.textContent = r.value === 'inst' ? T.from + ' ' + fmt(base + 24000) : fmt(base);
-      });
-    });
+    var base = +buy.getAttribute('data-price'), fastP = +buy.getAttribute('data-fast'), g4P = +buy.getAttribute('data-g4'), out = $('[data-total]', buy);
+    function updTotal() {
+      if (!out || !base) return;
+      var sr = $('input[name="src"]:checked', buy), g = $('input[name="g4"]', buy), o = $('input[name="opt"]:checked', buy);
+      var v = (sr && sr.value === 'fast' && fastP ? fastP : base) + (g && g.checked ? g4P : 0);
+      var inst = o && o.value === 'inst';
+      out.textContent = inst ? T.from + ' ' + fmt(v + 24000) : fmt(v);
+      var bp = $('[data-boxp]', buy); if (bp) bp.textContent = fmt(v);
+    }
+    $$('input[name="opt"], input[name="src"], input[name="g4"]', buy).forEach(function (r) { r.addEventListener('change', updTotal); });
     var sticky = $('.sticky-buy');
     if (sticky && 'IntersectionObserver' in window) {
       new IntersectionObserver(function (es) { es.forEach(function (e) { sticky.classList.toggle('show', !e.isIntersecting); }); }, { threshold: 0 }).observe($('.buy-ctas', buy));
@@ -482,7 +489,7 @@
       var data = {}; new FormData(f).forEach(function (v, k) { data[k] = v; });
       data.page = location.pathname; data.lang = LANG;
       if (f.getAttribute('data-form') === 'cart') {
-        data.stavke = cart().map(function (l) { var p = BY[l.id]; return (p ? p.name : l.id) + ' × ' + (l.q || 1) + (l.i ? ' + ugradnja' : ''); }).join('; ');
+        data.stavke = cart().map(function (l) { var p = BY[l.id]; return (p ? p.name : l.id) + ' × ' + (l.q || 1) + (l.f ? ' + brža isporuka' : '') + (l.g ? ' + 4G modem' : '') + (l.i ? ' + ugradnja' : ''); }).join('; ');
       }
       function done() {
         f.hidden = true;
@@ -508,12 +515,14 @@
     var goods = 0, inst = 0, unknown = false;
     lines.innerHTML = c.map(function (l, i) {
       var p = BY[l.id], q = l.q || 1;
-      if (p.price) goods += p.price * q; else unknown = true;
+      var unit = p.price ? ((l.f && p.fast ? p.fast : p.price) + (l.g && p.g4 ? p.g4 : 0)) : 0;
+      if (p.price) goods += unit * q; else unknown = true;
+      var extra = (l.f && p.fast ? '<p class="meta">+ ' + esc(T.line_fast) + '</p>' : '') + (l.g && p.g4 ? '<p class="meta">+ ' + esc(T.line_g4) + '</p>' : '');
       if (l.i) inst += 24000 * q;
       var instRow = p.cat === 'kucni' ? '<label class="inst"><input type="checkbox" data-li="' + i + '"' + (l.i ? ' checked' : '') + '> ' + esc(T.line_inst) + '</label>' : '';
-      return '<div class="line"><a class="stage" href="' + p.url + '" tabindex="-1" aria-hidden="true">' + ill(p) + '</a><div><h3><a href="' + p.url + '">' + esc(p.name) + '</a></h3><p class="meta">' + esc(p.lead) + '</p>' +
+      return '<div class="line"><a class="stage" href="' + p.url + '" tabindex="-1" aria-hidden="true">' + ill(p) + '</a><div><h3><a href="' + p.url + '">' + esc(p.name) + '</a></h3><p class="meta">' + esc(l.f && p.fast ? '' : p.lead) + '</p>' + extra +
         '<div class="ctl"><span class="qty" role="group" aria-label="' + esc(T.qty) + '"><button type="button" data-q="' + i + '" data-d="-1" aria-label="' + esc(T.qty_dec) + '">−</button><output>' + q + '</output><button type="button" data-q="' + i + '" data-d="1" aria-label="' + esc(T.qty_inc) + '">+</button></span>' +
-        '<button type="button" class="link-btn" data-rm="' + i + '">' + esc(T.remove) + '</button></div>' + instRow + '</div><div class="lp">' + (p.price ? fmt(p.price * q) : esc(T.price_ask)) + '</div></div>';
+        '<button type="button" class="link-btn" data-rm="' + i + '">' + esc(T.remove) + '</button></div>' + instRow + '</div><div class="lp">' + (p.price ? fmt(unit * q) : esc(T.price_ask)) + '</div></div>';
     }).join('');
     $('[data-s="goods"]', sum).textContent = fmt(goods) + (unknown ? ' +' : '');
     var ir = $('[data-s-row="inst"]', sum); ir.hidden = !inst; $('[data-s="inst"]', sum).textContent = fmt(inst);

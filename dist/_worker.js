@@ -16,7 +16,20 @@ const SECURITY = {
   'referrer-policy': 'strict-origin-when-cross-origin',
   'permissions-policy': 'camera=(), microphone=(), geolocation=()',
   'x-frame-options': 'SAMEORIGIN',
+  'strict-transport-security': 'max-age=31536000; includeSubDomains',
+  'content-security-policy': "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-hashes' 'sha256-GZIcz60Uwd6wT3vaYke/atSr53TehbYAPepOa3d03Vw=' 'sha256-Y5AUVfUpRsZPp3pxRuHsYOw4zXTU+7YiZwKkWH+WVBY=' 'sha256-DLLyqt3VUTK+i8fqmzfzX4MEGxpdUHwtlXSurR0XZ3s='; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'",
 };
+
+// Old product URLs (01.12.2026: Mini 11 kW merged into Mini 11/22 kW).
+const MOVED = {
+  '/iocharger-mini-11-kw/': '/iocharger-mini-22-kw-rfid/',
+  '/en/iocharger-mini-11-kw/': '/en/iocharger-mini-22-kw-rfid/',
+  '/ru/iocharger-mini-11-kw/': '/ru/iocharger-mini-22-kw-rfid/',
+};
+const ORIGINS = ['https://shop.evolako.rs'];
+const MAX_BODY = 16 * 1024;
+const RATE_MAX = 5;          // requests per IP
+const RATE_WINDOW = 600;     // seconds
 
 const SOON = `<!doctype html><html lang="sr-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><title>Evolako prodavnica uskoro</title>
@@ -80,9 +93,32 @@ async function forward(env, rec) {
   } catch { return false; }
 }
 
+// Too many requests from one IP in RATE_WINDOW seconds (KV is eventually consistent: a soft limit, enough against floods).
+async function limited(request, env) {
+  if (!env.LEADS) return false;
+  const ip = request.headers.get('cf-connecting-ip') || 'x';
+  const slot = Math.floor(Date.now() / 1000 / RATE_WINDOW);
+  const k = `rate:${ip}:${slot}`;
+  try {
+    const n = parseInt((await env.LEADS.get(k)) || '0', 10) + 1;
+    await env.LEADS.put(k, String(n), { expirationTtl: RATE_WINDOW * 2 });
+    return n > RATE_MAX;
+  } catch { return false; }
+}
+
 async function upit(request, env) {
+  const origin = request.headers.get('origin');
+  if (!origin || !ORIGINS.includes(origin)) return json({ ok: false, error: 'origin' }, 403);
+  if (!(request.headers.get('content-type') || '').includes('application/json')) return json({ ok: false, error: 'type' }, 415);
+  const len = parseInt(request.headers.get('content-length') || '0', 10);
+  if (len > MAX_BODY) return json({ ok: false, error: 'too_large' }, 413);
+  if (await limited(request, env)) return json({ ok: false, error: 'rate' }, 429);
   let data;
-  try { data = await request.json(); } catch { return json({ ok: false, error: 'bad_json' }, 400); }
+  try {
+    const raw = await request.text();
+    if (raw.length > MAX_BODY) return json({ ok: false, error: 'too_large' }, 413);
+    data = JSON.parse(raw);
+  } catch { return json({ ok: false, error: 'bad_json' }, 400); }
   if (data.website) return json({ ok: true }); // honeypot
   const rec = { source: 'shop', createdAt: new Date().toISOString() };
   for (const k of FIELDS) if (data[k] != null && data[k] !== '') rec[k] = String(data[k]).slice(0, 1200);
@@ -151,6 +187,8 @@ export default {
       if (request.method !== 'POST') return json({ ok: false, error: 'method' }, 405);
       return upit(request, env);
     }
+
+    if (MOVED[url.pathname]) return Response.redirect(url.origin + MOVED[url.pathname], 301);
 
     const resp = await env.ASSETS.fetch(request);
     const extra = {};
