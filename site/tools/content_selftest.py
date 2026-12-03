@@ -298,6 +298,12 @@ def main():
     base = args.keep or tempfile.mkdtemp(prefix='evo-content-selftest-')
     if os.path.realpath(base).startswith(os.path.realpath(SITE_DIR) + os.sep):
         raise SystemExit('--keep must be outside site/')
+    # the live guides from site/content go in too, so a snapshot guide may link to a guide published later
+    # (e.g. /koliko-... -> /obracunska-snaga-posle-2026); they render but are not compared
+    live = os.path.join(SITE_DIR, 'content')
+    for sub in sorted(os.listdir(live)):
+        if os.path.isdir(os.path.join(live, sub)):
+            shutil.copytree(os.path.join(live, sub), os.path.join(base, sub), dirs_exist_ok=True)
     fails = 0
     trs = {}
     for kind, slug in GUIDES:

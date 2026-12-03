@@ -1844,6 +1844,14 @@
   "1pgdgpl": {
    "sr": "Cene u tabeli su naša računica na osnovu cenovnika EPS-a i navedenih naknada, zaokružene. Obračunska snaga, trošak snabdevača i TV taksa uglavnom ne rastu zbog punjenja. Izuzetak su trofazna domaćinstva sa 11,04–17,25 kW dok važi prelazno pravilo AERS-a: kada punjenje podigne mesec preko 350 kWh, obračunava se 11,04 umesto 6,90 kW.",
    "ru": "Цены в таблице — наш расчёт по ценам EPS с учётом этих сборов, с округлением. Расчётная мощность, плата поставщику и ТВ-сбор обычно не растут из-за зарядки. Исключение — трёхфазные домохозяйства с 11,04–17,25 кВт, пока действует переходное правило AERS: если зарядка поднимает месяц выше 350 кВт·ч, считается 11,04 вместо 6,90 кВт."
+  },
+  "1u1psv5": {
+   "sr": "Šta se menja posle 31. decembra 2026, piše u vodiču",
+   "ru": "Что изменится после 31 декабря 2026 года, читай в гайде"
+  },
+  "1je366d": {
+   "sr": "obračunska snaga posle 2026",
+   "ru": "расчётная мощность после 2026 года"
   }
  }
 }
