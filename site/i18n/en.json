@@ -1944,6 +1944,10 @@
   "13ms9mb": {
    "en": "You can. The shop has home and portable chargers, cables and accessories, and delivery across Serbia is free. You can add installation to your order — from 24.000 RSD.",
    "sr": "Možeš. U prodavnici su kućni i prenosni punjači, kablovi i oprema, a dostava po Srbiji je besplatna. Ugradnju možeš dodati uz porudžbinu — od 24.000 RSD."
+  },
+  "1pgdgpl": {
+   "sr": "Cene u tabeli su naša računica na osnovu cenovnika EPS-a i navedenih naknada, zaokružene. Obračunska snaga, trošak snabdevača i TV taksa uglavnom ne rastu zbog punjenja. Izuzetak su trofazna domaćinstva sa 11,04–17,25 kW dok važi prelazno pravilo AERS-a: kada punjenje podigne mesec preko 350 kWh, obračunava se 11,04 umesto 6,90 kW.",
+   "en": "The prices in the table are our own calculation based on the EPS price list and the fees listed, rounded. Billed capacity, the supplier cost and the TV fee mostly do not grow with charging. The exception is three-phase households with 11.04–17.25 kW while the AERS transitional rule applies: when charging pushes a month over 350 kWh, 11.04 kW is billed instead of 6.90 kW."
   }
  }
 }

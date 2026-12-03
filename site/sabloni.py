@@ -318,7 +318,7 @@ Podnosilac: ____________________ [ime i prezime]'''),
 ## 3. Kvorum, glasanje i većina
 [ ] Izračunajte kvorum: obična većina od ukupnog broja glasova članova koji imaju pravo glasa po tom pitanju (čl. 45); vlasnik posebnog dela ima jedan glas.
 [ ] Ako nema kvoruma, zakažite ponovljenu sednicu sa istim dnevnim redom; tada kvorum čini 1/3 ukupnog broja glasova.
-[ ] Omogućite glasanje van sednice: vlasnik može glasati pisanim ili elektronskim putem i tada se smatra prisutnim za kvorum (čl. 44 st. 8).
+[ ] Omogućite glasanje van sednice: vlasnik može glasati pisanim ili elektronskim putem i tada se smatra prisutnim za kvorum (čl. 44 st. 4).
 [ ] Sačuvajte punomoćja — izdaju se u pisanom obliku i čuvaju uz zapisnik.
 [ ] Evidentirajte nedostupne vlasnike: vlasnik koji se tri puta uzastopno ne odazove na uredno zakazanu sednicu ne računa se u kvorum ni u ukupan broj glasova.
 [ ] Utvrdite potrebnu većinu pre glasanja: o postavljanju stvari na zajedničkim delovima i visini naknade odlučuje se običnom većinom (čl. 42 st. 1 tač. 16); ako odluka znači raspolaganje zajedničkim delovima, a prema Ministarstvu i njihov zakup, potrebne su 2/3 ukupnog broja glasova (čl. 44 st. 2).
