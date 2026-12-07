@@ -98,7 +98,7 @@
      "p": "If there still isn’t enough power, you can ask Elektrodistribucija Srbije (EDS, the grid operator) to increase the approved power. It is approved if it is technically possible, and the request is filed on the form “Zahtev za izdavanje odobrenja za priključenje za promenu snage” (request for a connection approval for a change of power). According to EDS, the deadline for deciding on the request is 15 days under the Energy Law; that is the deadline for the decision, not for the work."
     },
     {
-     "p": "According to an answer from AERS (the Energy Agency), the request may be filed only by the person in whose name the connection approval was issued. If you lease the car park, check whose name the booth’s connection approval is in and agree in advance on who files the request."
+     "p": "According to an answer from AERS (the Energy Agency), the request may be filed only by the person in whose name the connection approval was issued, the owner or user of the connected building, or the party that signed the electricity sales contract. If you lease the car park, check whose name the booth’s connection approval is in and agree in advance on who files the request."
     },
     {
      "p": [
@@ -117,13 +117,13 @@
      "p": "The work and the pedestals require the landowner’s consent, which you obtain. If the car park is on public land, we check what applies to it before the quote."
     },
     {
-     "p": "Installing a charger requires a decision approving the works under Art. 145 of the Law on Planning and Construction. This is set out in Art. 4, para. 1, item 35 of the Rulebook on Special Types of Structures and Special Types of Works (Official Gazette of RS 87/2023, 16/2024 and 16/2026)."
+     "p": "Installing a charger requires a decision approving the works under Art. 145 of the Law on Planning and Construction. This is set out in Art. 4, para. 2, item 35 of the Rulebook on Special Types of Structures and Special Types of Works (Official Gazette of RS 87/2023, 16/2024 and 16/2026)."
     },
     {
      "p": "At the site assessment, we tell you what applies to your car park, and the final decision rests with the competent municipal or city authority. We provide the technical description of the work and the as-built documentation, and the decision, where required, is obtained by the property owner."
     },
     {
-     "p": "If you lease the car park, check with your lawyer before the work starts:"
+     "p": "If you lease the car park, agree in writing with the landowner before the work starts:"
     },
     {
      "ul": [
@@ -143,10 +143,17 @@
      "p": "Access to the wallbox can be by a card the attendant issues with the parking ticket, or open, for anyone who parks in that space. A MID meter (a mark of the EU Measuring Instruments Directive) at each space measures kWh, so you know how much was used at which space."
     },
     {
-     "p": "You can include charging in the parking price, offer it with a daily or monthly pass, or charge for it separately based on the MID meter. Before you introduce billing per kWh, check with your lawyer and accountant how it is treated under energy and tax regulations. Check with the Directorate of Measures and Precious Metals whether a meter you use to bill another party is subject to verification."
+     "p": [
+      "You can include charging in the parking price, offer it with a daily or monthly pass, or charge for it separately based on the MID meter. When the meter reading determines how much a user pays, the meter is subject to legal metrological control (Art. 3 of the Law on Metrology). What applies to each of these models under the VAT, fiscalization and energy rules is explained in the guide to ",
+      {
+       "a": "billing for EV charging at a car park",
+       "href": "/naplata-punjenja-na-parkingu"
+      },
+      "."
+     ]
     },
     {
-     "p": "For VAT purposes, electricity is treated as goods and taxed at the 20% rate (Arts. 4 and 23 of the VAT Law). A business subject to fiscalization records charges to individuals through an electronic fiscal device, regardless of the payment method (Arts. 3 and 4 of the Fiscalization Law). Agree with your accountant on how to show charging on receipts and in your books."
+     "p": "For VAT purposes, electricity is treated as goods and taxed at the 20% rate (Arts. 4 and 23 of the VAT Law). A business subject to fiscalization records charges to individuals through an electronic fiscal device, regardless of the payment method (Arts. 3 and 4 of the Fiscalization Law)."
     },
     {
      "p": "We maintain the chargers: the warranty is 2 years and applies without a subscription too. With a subscription, you get a reply within 48h, priority service and a yearly check of the wiring and equipment. Every month you also receive a PDF and CSV with kWh per space, as the basis for invoicing users and for your accounts."
@@ -214,7 +221,7 @@
      "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
     },
     {
-     "title": "Rulebook on Special Types of Structures and Special Types of Works, Art. 4, para. 1, item 35",
+     "title": "Rulebook on Special Types of Structures and Special Types of Works, Art. 4, para. 2, item 35",
      "url": "https://www.paragraf.rs/propisi/pravilnik-posebne-vrste-objekata-radova-za-koje-nije-potrebno-pribavljati-akt.html"
     },
     {
@@ -224,6 +231,10 @@
     {
      "title": "Law on Fiscalization, Arts. 3 and 4",
      "url": "https://www.paragraf.rs/propisi/zakon-o-fiskalizaciji-republike-srbije.html"
+    },
+    {
+     "title": "Law on Metrology (Official Gazette of RS 15/2016), Art. 3",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_metrologiji.html"
     },
     {
      "title": "Elektrodistribucija Srbije: connection procedure outside the unified procedure",

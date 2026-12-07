@@ -1,0 +1,251 @@
+{
+ "page": "naplata-punjenja-na-parkingu",
+ "slug": "/naplata-punjenja-na-parkingu",
+ "tone": "vi",
+ "kind": "article",
+ "seo": {
+  "title": "Naplata punjenja na parkingu: tri modela | Evolako",
+  "description": "Parking može da naplati punjenje u ceni karte, uz mesečnu kartu ili po MID brojilu. Šta za svaki model kažu propisi o PDV-u, računu i licenci.",
+  "og_title": "Naplata punjenja na parkingu: u ceni karte, uz mesečnu kartu ili po brojilu",
+  "og_description": "Tri modela naplate punjenja na čuvanom ili naplatnom parkingu i šta za svaki od njih kažu propisi o PDV-u, fiskalizaciji, energetici i merilima."
+ },
+ "hero": {
+  "kicker": "Vodič za firme i zgrade",
+  "h1": "Naplata punjenja na parkingu: u ceni karte, uz mesečnu kartu ili po brojilu",
+  "lead": "Parking može da naplati punjenje na tri načina: u ceni sata ili dana na mestu sa punjačem, uz mesečnu kartu ili po kWh sa MID brojila. Model birate prema tome koliko dugo automobili stoje i ko su korisnici, a naplata po kWh traži najviše opreza zbog propisa o energetici.",
+  "updated": "@auto"
+ },
+ "card": {
+  "title": "Naplata punjenja na parkingu",
+  "text": "U ceni karte, uz mesečnu kartu ili po brojilu: kako izabrati model i šta traže propisi."
+ },
+ "sections": [
+  {
+   "type": "article",
+   "id": "tekst",
+   "blocks": [
+    {
+     "p": [
+      "Vodič je za vlasnike i operatere čuvanih i naplatnih parkinga, na primer kod aerodroma, stanica, hotela i sajmova ili u centru grada. Cene mesta sa punjačem i primeri za parkinge sa šest i deset mesta su na stranici o ",
+      {
+       "a": "punjačima za čuvane i dugoročne parkinge",
+       "href": "/punjaci-za-parkinge"
+      },
+      "."
+     ]
+    },
+    {
+     "p": [
+      "Stubovi, trasa kabla iz kućice i snaga priključka objašnjeni su u vodiču o ",
+      {
+       "a": "punjačima na čuvanom parkingu",
+       "href": "/punjaci-na-cuvanom-parkingu"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Model 1: punjenje u ceni sata ili dana"
+    },
+    {
+     "p": "Za mesta sa punjačem uvodite posebnu tarifu po satu ili po danu, a vozač struju ne plaća posebno. Naplata ide preko kućice, rampe ili automata koje već imate, na istom računu kao parking."
+    },
+    {
+     "p": "Parking servis Novi Sad je početkom 2026. predložio Gradskom veću 500 RSD po satu za gradska mesta sa punjačem od 11 kW, za parking i punjenje zajedno. Prema Parking servisu, od toga je 264 RSD za punjenje, a 236 RSD za parking, amortizaciju i održavanje."
+    },
+    {
+     "p": "Slabost ovog modela je što cena ne zavisi od energije. Automobil koji se puni snagom od 3–4 kW za sat dobije 3–4 kWh, oko trećinu onoga što dobije automobil koji prima 11 kW, a plaća isto. Zato kod mesta napišite snagu punjača, a cenu sata postavite tako da pokrije i punjenje punom snagom."
+    },
+    {
+     "p": "Gde automobili stoje noć ili više dana, prirodnija je dnevna tarifa: punjenje se završi za nekoliko sati, a mesto ostaje zauzeto do odlaska. Na mestima za kraće parkiranje unapred objavite pravilo za automobil koji je završio punjenje, a ostao na mestu."
+    },
+    {
+     "h2": "Model 2: punjenje uz mesečnu kartu"
+    },
+    {
+     "p": "Korisnik mesečne karte plaća višu mesečnu cenu, a punjenje je u nju uključeno. Model odgovara stalnim korisnicima: stanarima iz kraja bez garaže i zaposlenima iz obližnjih firmi, čiji automobil redovno stoji na parkingu preko noći ili tokom radnog dana."
+    },
+    {
+     "p": "Pristup možete da vežete za karticu: wallbox sa RFID čitačem pušta struju samo uz karticu koju je čuvar izdao. Za korisnike sa sopstvenim prenosnim punjačem jeftinija je pojačana utičnica od 2,3–3,7 kW, na posebnom strujnom krugu sa sopstvenom zaštitom."
+    },
+    {
+     "p": "Paušalna mesečna cena odgovara korisnicima koji pune slično. Da jedan korisnik ne bi trošio koliko trojica, u pravila parkinga upišite gornju granicu, na primer broj noći ili dana punjenja mesečno. Ko je redovno premašuje, prelazi na tarifu iz modela 1 ili na ugovor po modelu 3."
+    },
+    {
+     "h2": "Model 3: po brojilu, samo uz ugovor i bez marže"
+    },
+    {
+     "p": "Svako mesto ima MID brojilo, a korisnik pored parkinga plaća kWh koje je preuzeo. Model je najpravičniji kada korisnici pune vrlo različito, ali je pravno najosetljiviji: naplata po kWh liči na prodaju struje, za koju zakon traži licencu."
+    },
+    {
+     "p": "Ako ga uvodite, onda samo za stalne korisnike sa ugovorom, kao prefakturisanje stvarnog troška. Izmerene kWh pomnožite prosečnom cenom sa računa za struju za isti period, bez marže i bez unapred određene cene kWh, a zaradu ostavite u ceni parkinga."
+    },
+    {
+     "p": "Prosečna cena je ukupan iznos računa podeljen ukupnim brojem kWh sa tog računa. Ako ste obveznik PDV-a, računajte je bez PDV-a, jer PDV sa računa za struju odbijate kao prethodni porez (čl. 28 Zakona o PDV); ako niste, računajte je sa PDV-om."
+    },
+    {
+     "p": "Račun za struju stiže posle isteka meseca, pa se po brojilu obračunava jednom mesečno, unazad. Sva brojila na mestima očitajte istog dana, što bliže datumu očitavanja na računu za struju. Posetiocima koji plaćaju na izlazu zato više odgovara model 1."
+    },
+    {
+     "p": "Uz pretplatu na servis svakog meseca dobijate PDF i CSV sa kWh po mestu, za obračun i knjigovodstvo."
+    },
+    {
+     "h2": "PDV i fiskalni račun"
+    },
+    {
+     "p": "Ako ste obveznik PDV-a, PDV od 20% obračunava se na ceo iznos naknade, bez obzira na to da li se punjenje smatra delom usluge parkiranja ili posebnim prometom struje. Struja se za potrebe PDV-a smatra dobrom, a ni ona ni parkiranje nisu na listi posebne stope od 10% (čl. 4 st. 2 i čl. 23 Zakona o PDV)."
+    },
+    {
+     "p": "I kWh prefakturisane bez marže ulaze u osnovicu: u nju se uračunavaju i svi sporedni troškovi koje obveznik zaračunava primaocu usluge (čl. 17 st. 3 tač. 2)."
+    },
+    {
+     "p": "Ako niste obveznik PDV-a, PDV ne obračunavate ni na punjenje, a naplata punjenja ulazi u vaš promet. Prema vodiču Poreske uprave, obaveza evidentiranja za PDV nastaje kada promet u prethodnih 12 meseci pređe 8.000.000 dinara, a evidenciona prijava se podnosi u roku od pet dana."
+    },
+    {
+     "p": "Za fiskalni račun i elektronsku fakturu važi sledeće:"
+    },
+    {
+     "ul": [
+      "Fizičkom licu se svaka naplata evidentira preko elektronskog fiskalnog uređaja, nezavisno od načina plaćanja, uključujući avans za mesečnu kartu (čl. 3 i 4 Zakona o fiskalizaciji).",
+      "Parking koji se primarno koristi za usluge fizičkim licima je maloprodajni objekat, pa fiskalni račun dobija i firma koja plati na kućici ili preko automata (čl. 2 tač. 9 i čl. 3 st. 2 i 4).",
+      "Za promet na malo elektronska faktura se ne izdaje (čl. 3 st. 2 Zakona o elektronskom fakturisanju). Izuzeci su imalac korporacijske kartice i javni sektor koji je zatraži u roku od sedam dana.",
+      "Promet firmi ili preduzetniku izvršen izvan maloprodajnog objekta nije promet na malo (čl. 3 st. 3 Zakona o fiskalizaciji). Kada ste i vi i kupac obveznici PDV-a, za njega se izdaje elektronska faktura preko SEF-a."
+     ]
+    },
+    {
+     "h2": "Licenca i overavanje brojila"
+    },
+    {
+     "p": "Zakon o energetici licencu traži za snabdevanje električnom energijom (čl. 16 st. 1 tač. 6 i čl. 17). Snabdevanje definiše kao prodaju električne energije kupcima za njihove potrebe (čl. 2 tač. 143), a punjenje vozila nije među izuzecima od licence u čl. 21."
+    },
+    {
+     "p": "Po tumačenju objavljenom na Paragrafu u februaru 2022, tadašnji čl. 210v davao je pružaocu usluge punjenja status krajnjeg kupca, bez obaveze licence. Zakon je posle toga menjan („Sl. glasnik RS“, br. 94/2024 i 109/2025), pa to tumačenje ne uzimajte kao sigurno."
+    },
+    {
+     "p": "Parking servis Novi Sad je u februaru 2026. naveo da zbog zakonskih ograničenja nije mogao da uvede naplatu po kilovat-satu. Zato su modeli 1 i 2, u kojima prodajete uslugu parkinga sa punjenjem, pravno najjednostavniji. Pre uvođenja modela 3 pismeno pitajte Agenciju za energetiku (AERS) da li je za takav obračun potrebna licenca."
+    },
+    {
+     "p": "Kada stanje brojila određuje koliko korisnik plaća, brojilo se koristi u prometu usluga i podleže zakonskoj kontroli (čl. 3 Zakona o metrologiji). Brojilo sa direktnim priključenjem overava se svakih 12 godina od ocenjivanja usaglašenosti (Pravilnik o vrstama merila koja podležu zakonskoj kontroli, čl. 3 i tabela)."
+    },
+    {
+     "p": "Usaglašeno brojilo sa oznakama propisanim u Srbiji prvi put se ne overava (čl. 5 istog pravilnika), pa te oznake proverite pri kupovini. Brojilo na overavanje podnosi vlasnik ili korisnik, a brojilo sa isteklim žigom ne sme da se koristi (čl. 27 i čl. 30 st. 2 Zakona o metrologiji)."
+    },
+    {
+     "p": "U modelima 1 i 2 cena ne zavisi od stanja brojila, pa ono služi samo za praćenje troška po mestu."
+    },
+    {
+     "h2": "Kako da izaberete model i šta košta oprema"
+    },
+    {
+     "p": "Model birajte prema korisnicima koje već imate:"
+    },
+    {
+     "ul": [
+      "dnevni i satni posetioci — model 1, cena sata ili dana sa punjenjem;",
+      "korisnici mesečne karte — model 2, uz gornju granicu u pravilima;",
+      "stalni korisnici sa ugovorom koji pune vrlo različito — model 3, posle odgovora AERS-a;",
+      "mešovit parking — model 1 za posetioce, a model 2 za mesečne korisnike."
+     ]
+    },
+    {
+     "p": "Cenu punjenja i snagu punjača istaknite na ulazu i kod punjača. U pravila parkinga upišite i šta važi kada se punjenje završi, kao i da se prenosni punjač koristi bez produžnih kablova i adaptera."
+    },
+    {
+     "p": "Mesto sa wallboxom 11 kW i MID brojilom košta 104.000 RSD, a mesto sa pojačanom utičnicom i MID brojilom 39.000 RSD. WALLBOX PLUS sa RFID karticama košta od 115.000 RSD, a sa MID brojilom 10.000 RSD više. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
+    },
+    {
+     "p": [
+      "Stubovi, razvodni orman sa upravljanjem snagom, trasa i dokumentacija računaju se po parkingu. Okvirni iznos za svoj parking dobićete u ",
+      {
+       "a": "kalkulatoru cene punjača za garaže i parkinge",
+       "href": "/kalkulator-cene-punjaca?tip=garaza"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "Procena na licu mesta košta 2.990 RSD i uračunava se u cenu ugradnje. Na proceni proveravamo odobrenu snagu priključka, trasu i podlogu, a u ponudi navodimo i način pristupa i naplate."
+    }
+   ]
+  },
+  {
+   "type": "sources",
+   "id": "izvori",
+   "h2": "Izvori",
+   "items": [
+    {
+     "title": "Zakon o porezu na dodatu vrednost (zaključno sa „Sl. glasnik RS“, br. 80/2026), čl. 4, 17, 23 i 28",
+     "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dodatu-vrednost.html"
+    },
+    {
+     "title": "Zakon o fiskalizaciji, čl. 2, 3 i 4",
+     "url": "https://www.paragraf.rs/propisi/zakon-o-fiskalizaciji-republike-srbije.html"
+    },
+    {
+     "title": "Zakon o elektronskom fakturisanju, čl. 2 i 3",
+     "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskom-fakturisanju.html"
+    },
+    {
+     "title": "Zakon o energetici (zaključno sa „Sl. glasnik RS“, br. 109/2025), čl. 2, 16, 17 i 21",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_energetici.html"
+    },
+    {
+     "title": "Zakon o metrologiji („Sl. glasnik RS“, br. 15/2016), čl. 3, 27 i 30",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_metrologiji.html"
+    },
+    {
+     "title": "Pravilnik o vrstama merila koja podležu zakonskoj kontroli („Sl. glasnik RS“, br. 37/2021 i 84/2022), čl. 3 i 5 i tabela intervala overavanja",
+     "url": "https://www.paragraf.rs/propisi_download/pravilnik-o-vrstama-merila-koja-podlezu-zakonskoj-kontroli.pdf"
+    },
+    {
+     "title": "Poreska uprava: vodič „Stambena zajednica kao poreski obveznik“ (mart 2025.) — prag od 8.000.000 dinara i evidenciona prijava",
+     "url": "https://www.purs.gov.rs/upload/media/2025/3/14/759250/Stambena_zajednica_kao_poreski_obveznik_mart_2025.pdf"
+    },
+    {
+     "title": "Paragraf: Uslovi za pružanje usluge punjenja vozila električnom energijom (7. februara 2022.)",
+     "url": "https://www.paragraf.rs/100pitanja/trgovina/uslovi-za-pruzanje-usluge-punjenja-vozila-elektricnom-energijom.html"
+    },
+    {
+     "title": "021.rs: Parking servis uvodi novu naplatu — 500 dinara po satu na parkinzima za električne automobile (28. januara 2026.)",
+     "url": "https://www.021.rs/novi-sad/vesti/433543/parking-servis-uvodi-novu-naplatu-sat-vremena-500-dinara-na-parkinzima-za-elektricne-automobile"
+    },
+    {
+     "title": "021.rs: Naplata parkinga za električne automobile u Novom Sadu (13. februara 2026.)",
+     "url": "https://www.021.rs/story/Novi-Sad/Vesti/434091/Naplata-parkinga-za-elektricne-automobile-u-Novom-Sadu-Da-li-se-moglo-drugacije.html"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "cta",
+   "h2": "Evolako za čuvane i dugoročne parkinge",
+   "text": "Punjač na stubu i MID brojilo na svakom mestu, upravljanje snagom i mesečni obračun po mestu uz pretplatu. Radimo u celoj Srbiji, a procenu na licu mesta dogovaramo porukom.",
+   "button": {
+    "label": "Punjači za parkinge",
+    "href": "/punjaci-za-parkinge"
+   }
+  },
+  {
+   "type": "links",
+   "id": "srodni",
+   "h2": "Srodni vodiči",
+   "items": [
+    {
+     "title": "Punjači na čuvanom parkingu: stubovi, trasa i snaga kućice",
+     "text": "Stubovi uz mesta, trasa kabla iz kućice i upravljanje snagom kada je priključak mali.",
+     "href": "/punjaci-na-cuvanom-parkingu"
+    },
+    {
+     "title": "Punjači na parkingu firme: koliko mesta za zaposlene i ko plaća struju",
+     "text": "Koliko mesta za zaposlene, snaga u radno vreme, MID brojilo i ko plaća struju za punjenje.",
+     "href": "/punjaci-na-parkingu-firme"
+    },
+    {
+     "title": "Koliko snage treba garaži za 10, 20 ili 50 punjača",
+     "text": "Noćna računica, upravljanje snagom i kada je potrebno povećanje snage.",
+     "href": "/koliko-snage-treba-garazi-za-punjace"
+    }
+   ]
+  }
+ ]
+}

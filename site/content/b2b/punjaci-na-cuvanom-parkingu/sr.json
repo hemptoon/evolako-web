@@ -98,7 +98,7 @@
      "p": "Kada ni tada snage nema dovoljno, od Elektrodistribucije Srbije možete zatražiti povećanje odobrene snage. Ono se odobrava ako za to postoje tehničke mogućnosti, a zahtev se podnosi na obrascu „Zahtev za izdavanje odobrenja za priključenje za promenu snage“. Prema EDS-u, rok za odlučivanje o zahtevu je 15 dana po Zakonu o energetici; to je rok za rešenje, a ne za radove."
     },
     {
-     "p": "Prema odgovoru AERS-a, zahtev može da podnese samo onaj na čije ime glasi odobrenje za priključenje. Ako parking koristite u zakupu, proverite na koga glasi odobrenje za priključenje kućice i unapred dogovorite ko podnosi zahtev."
+     "p": "Prema odgovoru AERS-a, zahtev može da podnese samo onaj na čije ime glasi odobrenje za priključenje, vlasnik ili korisnik priključenog objekta ili lice koje je zaključilo ugovor o prodaji električne energije. Ako parking koristite u zakupu, proverite na koga glasi odobrenje za priključenje kućice i unapred dogovorite ko podnosi zahtev."
     },
     {
      "p": [
@@ -117,13 +117,13 @@
      "p": "Za radove i stubove potrebna je saglasnost vlasnika zemljišta, koju pribavljate vi. Ako je parking na javnoj površini, pre ponude proveravamo šta za njega važi."
     },
     {
-     "p": "Za postavljanje punjača izdaje se rešenje o odobrenju za izvođenje radova po čl. 145 Zakona o planiranju i izgradnji. To propisuje čl. 4 st. 1 tač. 35 Pravilnika o posebnoj vrsti objekata i posebnoj vrsti radova („Sl. glasnik RS“, br. 87/2023, 16/2024 i 16/2026)."
+     "p": "Za postavljanje punjača izdaje se rešenje o odobrenju za izvođenje radova po čl. 145 Zakona o planiranju i izgradnji. To propisuje čl. 4 st. 2 tač. 35 Pravilnika o posebnoj vrsti objekata i posebnoj vrsti radova („Sl. glasnik RS“, br. 87/2023, 16/2024 i 16/2026)."
     },
     {
      "p": "Na proceni kažemo šta važi za vaš parking, a konačno odlučuje nadležni organ opštine ili grada. Dajemo tehnički opis radova i dokumentaciju o izvedenim radovima, a rešenje, ako je potrebno, pribavlja vlasnik objekta."
     },
     {
-     "p": "Ako parking koristite u zakupu, pre početka radova proverite sa pravnikom:"
+     "p": "Ako parking koristite u zakupu, pre početka radova sa vlasnikom zemljišta pismeno dogovorite:"
     },
     {
      "ul": [
@@ -143,10 +143,17 @@
      "p": "Pristup wallboxu može biti karticom koju čuvar izdaje uz parking kartu ili slobodan, za svakoga ko parkira na tom mestu. MID brojilo (oznaka evropske Direktive o mernim instrumentima) na svakom mestu meri kWh, pa znate koliko je potrošeno na kom mestu."
     },
     {
-     "p": "Punjenje možete uračunati u cenu parkinga, ponuditi uz dnevnu ili mesečnu kartu ili naplaćivati posebno po MID brojilu. Pre nego što uvedete naplatu po kWh, sa pravnikom i knjigovođom proverite kako se ona tretira po propisima o energetici i porezima. Da li brojilo kojim obračunavate struju drugom licu podleže overavanju, proverite kod Direkcije za mere i dragocene metale."
+     "p": [
+      "Punjenje možete uračunati u cenu parkinga, ponuditi uz dnevnu ili mesečnu kartu ili naplaćivati posebno po MID brojilu. Kada stanje brojila određuje koliko korisnik plaća, brojilo podleže zakonskoj kontroli (čl. 3 Zakona o metrologiji). Šta za svaki od ovih modela važi po propisima o PDV-u, fiskalizaciji i energetici, objašnjeno je u vodiču o ",
+      {
+       "a": "naplati punjenja na parkingu",
+       "href": "/naplata-punjenja-na-parkingu"
+      },
+      "."
+     ]
     },
     {
-     "p": "Električna energija se za potrebe PDV-a smatra dobrom i oporezuje se po stopi od 20% (čl. 4 i čl. 23 Zakona o PDV). Naplatu fizičkim licima obveznik fiskalizacije evidentira preko elektronskog fiskalnog uređaja, nezavisno od načina plaćanja (čl. 3 i 4 Zakona o fiskalizaciji). Kako da punjenje prikažete na računu i u knjigama, dogovorite sa svojim knjigovođom."
+     "p": "Električna energija se za potrebe PDV-a smatra dobrom i oporezuje se po stopi od 20% (čl. 4 i čl. 23 Zakona o PDV). Naplatu fizičkim licima obveznik fiskalizacije evidentira preko elektronskog fiskalnog uređaja, nezavisno od načina plaćanja (čl. 3 i 4 Zakona o fiskalizaciji)."
     },
     {
      "p": "Punjače održavamo mi: garancija je 2 godine i važi i bez pretplate. Uz pretplatu dobijate odgovor u roku od 48h, prioritetni servis i godišnju proveru instalacije i opreme. Svakog meseca stiže i PDF i CSV sa kWh po mestu, kao osnova za račune korisnicima i knjigovodstvo."
@@ -214,7 +221,7 @@
      "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
     },
     {
-     "title": "Pravilnik o posebnoj vrsti objekata i posebnoj vrsti radova, čl. 4 st. 1 tač. 35",
+     "title": "Pravilnik o posebnoj vrsti objekata i posebnoj vrsti radova, čl. 4 st. 2 tač. 35",
      "url": "https://www.paragraf.rs/propisi/pravilnik-posebne-vrste-objekata-radova-za-koje-nije-potrebno-pribavljati-akt.html"
     },
     {
@@ -224,6 +231,10 @@
     {
      "title": "Zakon o fiskalizaciji, čl. 3 i 4",
      "url": "https://www.paragraf.rs/propisi/zakon-o-fiskalizaciji-republike-srbije.html"
+    },
+    {
+     "title": "Zakon o metrologiji („Sl. glasnik RS“, br. 15/2016), čl. 3",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_metrologiji.html"
     },
     {
      "title": "Elektrodistribucija Srbije: postupak priključenja van objedinjene procedure",

@@ -1,0 +1,251 @@
+{
+ "page": "naplata-punjenja-na-parkingu",
+ "slug": "/naplata-punjenja-na-parkingu",
+ "tone": "vi",
+ "kind": "article",
+ "seo": {
+  "title": "How a car park can bill for EV charging | Evolako",
+  "description": "A car park can bill for charging in the ticket price, with a monthly pass or by MID meter. What VAT, receipt and licensing rules say about each.",
+  "og_title": "Billing for EV charging at a car park: in the ticket price, with a monthly pass or by meter",
+  "og_description": "Three ways a guarded or paid car park can bill for EV charging, and what Serbian VAT, fiscalization, energy and metrology rules say about each."
+ },
+ "hero": {
+  "kicker": "Guide for businesses and buildings",
+  "h1": "Billing for EV charging at a car park: in the ticket price, with a monthly pass or by meter",
+  "lead": "A car park can bill for charging in three ways: in the hourly or daily price of a space with a charger, with a monthly pass, or per kWh from a MID meter. You choose the model by how long cars stay and who your users are, and billing per kWh calls for the most caution because of the energy rules.",
+  "updated": "@auto"
+ },
+ "card": {
+  "title": "Billing for EV charging at a car park",
+  "text": "In the ticket price, with a monthly pass or by meter: how to choose a model and what the rules require."
+ },
+ "sections": [
+  {
+   "type": "article",
+   "id": "tekst",
+   "blocks": [
+    {
+     "p": [
+      "This guide is for owners and operators of guarded and paid car parks, for example at airports, stations, hotels and trade fairs or in the city center. Prices for spaces with a charger and examples for car parks with six and ten spaces are on the page about ",
+      {
+       "a": "chargers for guarded and long-term car parks",
+       "href": "/punjaci-za-parkinge"
+      },
+      "."
+     ]
+    },
+    {
+     "p": [
+      "Pedestals, the cable route from the booth and the connection’s power are explained in the guide to ",
+      {
+       "a": "EV chargers at a guarded car park",
+       "href": "/punjaci-na-cuvanom-parkingu"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Model 1: charging included in the hourly or daily price"
+    },
+    {
+     "p": "For spaces with a charger, you introduce a separate hourly or daily rate, and the driver does not pay for electricity separately. Payment goes through the booth, barrier or pay machine you already have, on the same receipt as the parking."
+    },
+    {
+     "p": "In early 2026, Parking servis Novi Sad proposed to the City Council 500 RSD per hour for city spaces with an 11 kW charger, for parking and charging together. According to Parking servis, 264 RSD of that is for charging and 236 RSD for parking, depreciation and maintenance."
+    },
+    {
+     "p": "The weakness of this model is that the price does not depend on energy. A car that charges at 3–4 kW gets 3–4 kWh in an hour, about a third of what a car that takes 11 kW gets, and pays the same. So post the charger’s power at the space and set the hourly price so that it also covers charging at full power."
+    },
+    {
+     "p": "Where cars stay overnight or for several days, a daily rate is more natural: charging finishes in a few hours, and the space stays occupied until the car leaves. For short-stay spaces, publish in advance the rule for a car that has finished charging but is still in the space."
+    },
+    {
+     "h2": "Model 2: charging with a monthly pass"
+    },
+    {
+     "p": "A monthly pass holder pays a higher monthly price, and charging is included in it. The model suits regular users: nearby residents without a garage and employees of nearby companies whose cars regularly stay in the car park overnight or during the working day."
+    },
+    {
+     "p": "You can tie access to a card: a wallbox with an RFID reader supplies power only with a card the attendant has issued. For users with their own portable charger, a reinforced socket of 2.3–3.7 kW is cheaper, on a separate circuit with its own protection."
+    },
+    {
+     "p": "A flat monthly price suits users who charge in a similar way. So that one user does not use as much as three, set an upper limit in the car park rules, for example a number of charging nights or days per month. A user who regularly exceeds it moves to the Model 1 rate or to a contract under Model 3."
+    },
+    {
+     "h2": "Model 3: by meter, only under a contract and with no markup"
+    },
+    {
+     "p": "Each space has a MID meter, and on top of parking the user pays for the kWh drawn. The model is the fairest when users charge very differently, but it is the most sensitive legally: billing per kWh looks like selling electricity, and the law requires a licence for that."
+    },
+    {
+     "p": "If you introduce it, do so only for regular users under a contract, as re-invoicing of the actual cost. Multiply the metered kWh by the average price from the electricity bill for the same period, with no markup and no kWh price set in advance, and keep your margin in the parking price."
+    },
+    {
+     "p": "The average price is the total amount of the bill divided by the total kWh on that bill. If you are a VAT payer, calculate it without VAT, because you deduct the VAT on the electricity bill as input tax (Art. 28 of the VAT Law); if you are not, calculate it with VAT."
+    },
+    {
+     "p": "The electricity bill arrives after the month ends, so metered charging is billed once a month, in arrears. Read all the space meters on the same day, as close as possible to the reading date on the electricity bill. For visitors who pay at the exit, Model 1 is therefore the better fit."
+    },
+    {
+     "p": "With a service subscription, every month you get a PDF and CSV with kWh per space, for billing and your accounts."
+    },
+    {
+     "h2": "VAT and fiscal receipts"
+    },
+    {
+     "p": "If you are a VAT payer, 20% VAT is charged on the full amount of the fee, whether charging is treated as part of the parking service or as a separate supply of electricity. For VAT purposes electricity is treated as goods, and neither electricity nor parking is on the list for the reduced 10% rate (Art. 4, para. 2 and Art. 23 of the VAT Law)."
+    },
+    {
+     "p": "Metered kWh re-invoiced with no markup are also part of the tax base: it includes all ancillary costs the taxpayer charges to the recipient of the service (Art. 17, para. 3, item 2)."
+    },
+    {
+     "p": "If you are not a VAT payer, you do not charge VAT on charging either, and charging fees count toward your turnover. According to a Tax Administration guide, the obligation to register for VAT arises when turnover in the previous 12 months exceeds 8.000.000 dinars, and the registration application is filed within five days."
+    },
+    {
+     "p": "For fiscal receipts and e-invoices, the following applies:"
+    },
+    {
+     "ul": [
+      "Every charge to an individual is recorded through an electronic fiscal device, regardless of the payment method, including an advance for a monthly pass (Arts. 3 and 4 of the Fiscalization Law).",
+      "A car park used primarily for services to individuals is a retail outlet, so a company that pays at the booth or through a pay machine also gets a fiscal receipt (Art. 2, item 9 and Art. 3, paras. 2 and 4).",
+      "No e-invoice is issued for retail sales (Art. 3, para. 2 of the Law on Electronic Invoicing). The exceptions are a corporate card holder and a public-sector buyer that requests one within seven days.",
+      "A sale to a company or sole proprietor made outside a retail outlet is not a retail sale (Art. 3, para. 3 of the Fiscalization Law). When both you and the buyer are VAT payers, an e-invoice is issued for it through SEF."
+     ]
+    },
+    {
+     "h2": "Licensing and meter verification"
+    },
+    {
+     "p": "The Energy Law requires a licence for electricity supply (Art. 16, para. 1, item 6 and Art. 17). It defines supply as selling electricity to customers for their own needs (Art. 2, item 143), and EV charging is not among the licence exemptions in Art. 21."
+    },
+    {
+     "p": "According to an interpretation published on Paragraf in February 2022, the then Art. 210v gave a charging service provider the status of a final customer, with no licence requirement. The law has been amended since (Official Gazette of RS 94/2024 and 109/2025), so do not treat that interpretation as settled."
+    },
+    {
+     "p": "In February 2026, Parking servis Novi Sad said that legal restrictions prevented it from introducing billing per kilowatt-hour. That is why Models 1 and 2, in which you sell a parking service with charging, are the simplest legally. Before introducing Model 3, ask the Energy Agency (AERS) in writing whether such billing requires a licence."
+    },
+    {
+     "p": "When the meter reading determines how much a user pays, the meter is used in trade in services and is subject to legal metrological control (Art. 3 of the Law on Metrology). A direct-connected meter is verified every 12 years from its conformity assessment (Rulebook on Types of Measuring Instruments Subject to Legal Control, Art. 3 and the table)."
+    },
+    {
+     "p": "A conforming meter with the markings prescribed in Serbia is not subject to initial verification (Art. 5 of the same rulebook), so check for those markings when you buy. The owner or user submits the meter for verification, and a meter whose verification mark has expired may not be used (Art. 27 and Art. 30, para. 2 of the Law on Metrology)."
+    },
+    {
+     "p": "In Models 1 and 2 the price does not depend on the meter reading, so the meter only tracks costs per space."
+    },
+    {
+     "h2": "How to choose a model and what the equipment costs"
+    },
+    {
+     "p": "Choose the model by the users you already have:"
+    },
+    {
+     "ul": [
+      "daily and hourly visitors — Model 1, an hourly or daily price with charging;",
+      "monthly pass holders — Model 2, with an upper limit in the rules;",
+      "regular users under contract who charge very differently — Model 3, after the AERS reply;",
+      "a mixed car park — Model 1 for visitors and Model 2 for monthly users."
+     ]
+    },
+    {
+     "p": "Post the charging price and the charger’s power at the entrance and at the charger. State in the car park rules what applies once charging is finished, and that a portable charger is used without extension cords or adapters."
+    },
+    {
+     "p": "A space with an 11 kW wallbox and a MID meter costs 104.000 RSD, and a space with a reinforced socket and a MID meter costs 39.000 RSD. The WALLBOX PLUS with RFID cards costs from 115.000 RSD, and 10.000 RSD more with a MID meter. Prices are final, with no VAT: the sole proprietor is not in the VAT system."
+    },
+    {
+     "p": [
+      "Pedestals, a distribution cabinet with load management, the cable route and documentation are priced per car park. You can get a rough figure for your car park in the ",
+      {
+       "a": "charger price calculator for garages and car parks",
+       "href": "/kalkulator-cene-punjaca?tip=garaza"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "The on-site assessment costs 2.990 RSD and is credited toward the installation price. During the assessment, we check the connection’s approved power, the cable route and the ground surface, and in the quote we also state how access and billing will work."
+    }
+   ]
+  },
+  {
+   "type": "sources",
+   "id": "izvori",
+   "h2": "Sources",
+   "items": [
+    {
+     "title": "Law on Value Added Tax (as amended up to Official Gazette of RS 80/2026), Arts. 4, 17, 23 and 28",
+     "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dodatu-vrednost.html"
+    },
+    {
+     "title": "Law on Fiscalization, Arts. 2, 3 and 4",
+     "url": "https://www.paragraf.rs/propisi/zakon-o-fiskalizaciji-republike-srbije.html"
+    },
+    {
+     "title": "Law on Electronic Invoicing, Arts. 2 and 3",
+     "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskom-fakturisanju.html"
+    },
+    {
+     "title": "Energy Law (as amended up to Official Gazette of RS 109/2025), Arts. 2, 16, 17 and 21",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_energetici.html"
+    },
+    {
+     "title": "Law on Metrology (Official Gazette of RS 15/2016), Arts. 3, 27 and 30",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_metrologiji.html"
+    },
+    {
+     "title": "Rulebook on Types of Measuring Instruments Subject to Legal Control (Official Gazette of RS 37/2021 and 84/2022), Arts. 3 and 5 and the verification interval table",
+     "url": "https://www.paragraf.rs/propisi_download/pravilnik-o-vrstama-merila-koja-podlezu-zakonskoj-kontroli.pdf"
+    },
+    {
+     "title": "Tax Administration: guide “Residents’ association as a taxpayer” (March 2025) — the 8.000.000 dinar VAT threshold and registration",
+     "url": "https://www.purs.gov.rs/upload/media/2025/3/14/759250/Stambena_zajednica_kao_poreski_obveznik_mart_2025.pdf"
+    },
+    {
+     "title": "Paragraf: Conditions for providing EV charging services (February 7, 2022)",
+     "url": "https://www.paragraf.rs/100pitanja/trgovina/uslovi-za-pruzanje-usluge-punjenja-vozila-elektricnom-energijom.html"
+    },
+    {
+     "title": "021.rs: Parking servis introduces new pricing — 500 dinars per hour at spaces for electric cars (January 28, 2026)",
+     "url": "https://www.021.rs/novi-sad/vesti/433543/parking-servis-uvodi-novu-naplatu-sat-vremena-500-dinara-na-parkinzima-za-elektricne-automobile"
+    },
+    {
+     "title": "021.rs: Parking fees for electric cars in Novi Sad (February 13, 2026)",
+     "url": "https://www.021.rs/story/Novi-Sad/Vesti/434091/Naplata-parkinga-za-elektricne-automobile-u-Novom-Sadu-Da-li-se-moglo-drugacije.html"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "cta",
+   "h2": "Evolako for guarded and long-term car parks",
+   "text": "A charger on a pedestal and a MID meter at every space, load management and a monthly statement per space with a subscription. We work all over Serbia and arrange the on-site assessment by message.",
+   "button": {
+    "label": "Chargers for car parks",
+    "href": "/punjaci-za-parkinge"
+   }
+  },
+  {
+   "type": "links",
+   "id": "srodni",
+   "h2": "Related guides",
+   "items": [
+    {
+     "title": "EV chargers at a guarded car park: pedestals, the cable route and the booth’s power supply",
+     "text": "Pedestals by the spaces, the cable route from the booth and load management when the connection is small.",
+     "href": "/punjaci-na-cuvanom-parkingu"
+    },
+    {
+     "title": "EV chargers in a company parking lot: how many spots for employees and who pays for the electricity",
+     "text": "How many spots for employees, power during working hours, MID meters and who pays for the electricity.",
+     "href": "/punjaci-na-parkingu-firme"
+    },
+    {
+     "title": "How much power a garage needs for 10, 20 or 50 chargers",
+     "text": "The overnight math, load management and when a power increase is needed.",
+     "href": "/koliko-snage-treba-garazi-za-punjace"
+    }
+   ]
+  }
+ ]
+}
