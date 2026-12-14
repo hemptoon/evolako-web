@@ -105,10 +105,6 @@
    "en": "Monthly statement, remote monitoring, priority service, a winter check-up, extended warranty and transfer if you move.",
    "sr": "Obračun sa izveštajem, nadzor, prioritetni servis, zimska provera, produžena garancija i prenos pri selidbi."
   },
-  "13vht6c": {
-   "en": "How a company meters electricity for a company car charged at an employee's home: a MID meter at the spot, a monthly statement in kWh and questions for the accountant.",
-   "sr": "Kako firma meri struju za službeni auto koji se puni kod zaposlenog: MID brojilo na mestu, mesečni obračun u kWh i pitanja za knjigovođu."
-  },
   "1orzrkm": {
    "en": "Shared infrastructure: 390.000–778.000 RSD",
    "sr": "Zajednička infrastruktura: 390.000–778.000 RSD"
@@ -985,10 +981,6 @@
    "en": "The examples are estimated prices from this calculator. Prices are final, with no VAT: the sole proprietor is not in the VAT system.",
    "sr": "Primeri su okvirne cene iz ovog kalkulatora. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
   },
-  "90goz5": {
-   "en": "A MID meter at the charging spot, a monthly statement in kWh, the electricity price at the employee's address and questions for the accountant before the first reimbursement.",
-   "sr": "MID brojilo na mestu za punjenje, mesečni obračun u kWh, cena struje na adresi zaposlenog i pitanja za knjigovođu pre prve naknade."
-  },
   "992z0s": {
    "en": "The Evolako team",
    "sr": "Tim Evolako"
@@ -1320,10 +1312,6 @@
   "otf0tw": {
    "en": "With a referral code you get 2 more months of subscription free — 4 months for 0 RSD in total. Check your garage in half a minute and leave your contact.",
    "sr": "Uz kod preporuke dobijaš još 2 meseca pretplate besplatno, ukupno 4 meseca za 0 RSD. Proveri svoju garažu za pola minuta i ostavi kontakt."
-  },
-  "ovp1t0": {
-   "en": "The charger goes on your meter, a MID meter measures consumption, and the tenant pays for electricity with the rent at the price on your bill. What to agree in writing and what to ask your accountant.",
-   "sr": "Punjač ide na vaše brojilo, MID brojilo meri potrošnju, a zakupac struju plaća uz kiriju po ceni sa vašeg računa. Šta dogovoriti pisano i šta pitati knjigovođu."
   },
   "owyml3": {
    "en": "final price, optional; first 2 months 0 RSD, no contract lock-in",
@@ -1956,6 +1944,182 @@
   "1je366d": {
    "sr": "obračunska snaga posle 2026",
    "en": "billed capacity after 2026"
+  },
+  "1okfw9m": {
+   "en": "How a company meters electricity for a company car charged at an employee’s home: a MID meter at the spot, a monthly statement in kWh and how the reimbursement is taxed.",
+   "sr": "Kako firma meri struju za službeni auto koji se puni kod zaposlenog: MID brojilo na mestu, mesečni obračun u kWh i porez na naknadu."
+  },
+  "11wabiv": {
+   "en": "A MID meter at the charging spot, a monthly statement in kWh, the electricity price at the employee’s address and the tax on the reimbursement.",
+   "sr": "MID brojilo na mestu za punjenje, mesečni obračun u kWh, cena struje na adresi zaposlenog i porez na naknadu."
+  },
+  "iawb6e": {
+   "en": "A company measures the electricity used by a company car with a dedicated MID meter at the charging spot and reimburses the cost from a monthly statement: the kWh used, at the electricity price for the employee’s address. The Ministry of Finance has published no opinion on this reimbursement, so the safest course is to pay it as salary, with income tax and social contributions.",
+   "sr": "Firma meri struju za službeni auto posebnim MID brojilom na mestu za punjenje i trošak vraća po mesečnom obračunu: kWh po ceni struje na adresi zaposlenog. Mišljenja Ministarstva finansija o toj naknadi nema, pa je najsigurnije da je firma isplaćuje kao zaradu, uz porez i doprinose."
+  },
+  "1umr7hr": {
+   "en": "That’s why the company sets out in advance, in an internal policy, which price per kWh it recognizes: the average price from the employee’s bill, including all charges, or the price for the zone and rate from the EPS price list. The statement always shows the kWh as well, so the amount can be checked either way.",
+   "sr": "Zato firma unapred, u internom aktu, određuje koju cenu kWh priznaje: prosečnu cenu sa računa zaposlenog, sa svim naknadama, ili cenu za zonu i tarifu iz cenovnika EPS-a. Obračun uvek daje i kWh, pa se iznos može proveriti na oba načina."
+  },
+  "175xzyp": {
+   "en": "Tax and documents before the first reimbursement",
+   "sr": "Porez i papiri pre prve naknade"
+  },
+  "lyeqsv": {
+   "en": "We haven’t found a published opinion from the Ministry of Finance on reimbursing electricity for a company car charged at an employee’s home. The Personal Income Tax Law does not list such a reimbursement among non-taxable receipts (Art. 18), so before the first payment the safest course is to settle the following:",
+   "sr": "Nismo našli objavljeno mišljenje Ministarstva finansija o naknadi troška struje za službeni auto koji se puni kod zaposlenog. Zakon o porezu na dohodak građana takvu naknadu ne navodi među neoporezivim primanjima (čl. 18), pa je pre prve isplate najsigurnije urediti ovo:"
+  },
+  "1fa96xz": {
+   "en": "pay the reimbursement as salary: the amount is grossed up, and the company pays 10% income tax (Art. 16 of the Personal Income Tax Law) and social contributions (Art. 13 of the Law on Mandatory Social Insurance Contributions);",
+   "sr": "naknadu isplaćujte kao zaradu: iznos se preračunava u bruto, a firma plaća porez od 10% (čl. 16 Zakona o porezu na dohodak građana) i doprinose (čl. 13 Zakona o doprinosima za obavezno socijalno osiguranje);"
+  },
+  "1k0ckdb": {
+   "en": "the basis for payment is two documents for the same month: the MID meter statement (kWh) and the employee’s electricity bill (price);",
+   "sr": "osnov za isplatu su dva dokumenta za isti mesec: obračun po MID brojilu (kWh) i račun za struju zaposlenog (cena);"
+  },
+  "6yeaap": {
+   "en": "write the kWh price and the calculation method into an internal policy, so anyone can check the amount;",
+   "sr": "cenu kWh i način obračuna upišite u interni akt, da bi svako mogao da proveri iznos;"
+  },
+  "1dv9wy7": {
+   "en": "sign a written agreement with the employee: who may charge at that spot, who owns the charger and the meter, and what happens to them if the employee leaves the company or moves;",
+   "sr": "sa zaposlenim potpišite pisani sporazum: ko sme da puni na tom mestu, čiji su punjač i brojilo i šta biva sa njima kad zaposleni napusti firmu ili se preseli;"
+  },
+  "198jyky": {
+   "en": "if the employee also uses the company car privately, that is taxed separately: 1% of the car’s market value per month (Art. 14a of the Personal Income Tax Law);",
+   "sr": "ako zaposleni službeni auto koristi i privatno, to se oporezuje posebno: 1% tržišne vrednosti vozila mesečno (čl. 14a Zakona o porezu na dohodak građana);"
+  },
+  "1qulrqg": {
+   "en": "VAT: Evolako is a sole proprietor outside the VAT system, so our invoice for the charger and installation carries no VAT.",
+   "sr": "PDV: preduzetnik Evolako nije u sistemu PDV-a, pa na našem računu za punjač i ugradnju PDV-a nema."
+  },
+  "xcisxy": {
+   "en": "If you’d rather not pay the reimbursement as salary, charge the company car in the company parking lot, where the company pays for the electricity itself, so there is no reimbursement to the employee. Metering and power in the parking lot are covered in the guide on ",
+   "sr": "Ako ne želite da naknadu isplaćujete kao zaradu, službeni auto punite na parkingu firme, gde struju plaća sama firma, pa naknade zaposlenom nema. Merenje i snaga na parkingu opisani su u vodiču o"
+  },
+  "3buhze": {
+   "en": "chargers in the company parking lot",
+   "sr": "punjačima na parkingu firme"
+  },
+  "2bvrun": {
+   "en": "We checked the regulations on December 12, 2026 (the Personal Income Tax Law and the Law on Contributions, as amended up to Official Gazette No. 80/2026).",
+   "sr": "Propise smo proverili 12. decembra 2026. (Zakon o porezu na dohodak građana i Zakon o doprinosima, zaključno sa „Sl. glasnik RS“, br. 80/2026)."
+  },
+  "1ckqito": {
+   "en": "Personal Income Tax Law (as amended up to Official Gazette No. 80/2026), Art. 14a, 16 and 18",
+   "sr": "Zakon o porezu na dohodak građana (zaključno sa „Sl. glasnik RS“, br. 80/2026), čl. 14a, 16 i 18"
+  },
+  "1c39iyj": {
+   "en": "Law on Mandatory Social Insurance Contributions, Art. 13",
+   "sr": "Zakon o doprinosima za obavezno socijalno osiguranje, čl. 13"
+  },
+  "xzlywz": {
+   "en": "Data for your books",
+   "sr": "Podaci za knjigovodstvo"
+  },
+  "yl4wz1": {
+   "en": "The PDF is a document for your accounting records, and the CSV imports into accounting software. The Ministry of Finance has published no opinion on this reimbursement, so the safest course is to pay it as salary, with income tax and social contributions.",
+   "sr": "PDF je dokument za knjigovodstvo, a CSV se uvozi u knjigovodstveni program. Mišljenja Ministarstva finansija o ovoj naknadi nema, pa je najsigurnije isplaćivati je kao zaradu, uz porez i doprinose."
+  },
+  "19uqhu7": {
+   "en": "The MID meter, monthly statements and the tax on the electricity reimbursement.",
+   "sr": "MID brojilo, mesečni obračun i porez na naknadu troška struje."
+  },
+  "p1wot8": {
+   "en": "The Ministry of Finance has published no opinion on reimbursing electricity for a company car, so the safest course is to pay it as salary, with 10% income tax and social contributions. We provide the data: a monthly per-spot statement with kWh and the amount at that address’s electricity rate.",
+   "sr": "Mišljenja Ministarstva finansija o naknadi troška struje za službeni auto nema, pa je najsigurnije isplaćivati je kao zaradu, uz porez od 10% i doprinose. Mi dajemo podatke: mesečni obračun po mestu sa kWh i iznosom po ceni struje na toj adresi."
+  },
+  "1rdpsus": {
+   "en": "If you are a VAT payer, 20% VAT is charged on the whole fee, whether charging counts as part of parking or as a separate supply of electricity (Art. 23 of the VAT Law). Every payment from an individual, including for a monthly pass, is recorded through an electronic fiscal device (Art. 3 and 4 of the Law on Fiscalization). Introduce separate billing by MID meter only once the Energy Agency (AERS) confirms in writing whether a license is needed for it.",
+   "sr": "Ako ste obveznik PDV-a, PDV od 20% obračunava se na ceo iznos naknade, bez obzira na to da li se punjenje smatra delom parkiranja ili posebnim prometom struje (čl. 23 Zakona o PDV). Svaka naplata fizičkom licu, i za mesečnu kartu, evidentira se preko elektronskog fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji). Posebnu naplatu po MID brojilu uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za nju potrebna licenca."
+  },
+  "1kquplg": {
+   "en": "Put who owns the charger and what happens to it when the employee leaves into a written agreement with the employee. The safest course is to pay the reimbursement for the electricity that charges the company car as salary, with income tax and social contributions, because the Personal Income Tax Law does not list it among non-taxable receipts (Art. 18).",
+   "sr": "Čiji je punjač i šta biva sa njim kad zaposleni ode, upišite u pisani sporazum sa zaposlenim. Naknadu za struju kojom se puni službeni auto najsigurnije je isplaćivati kao zaradu, uz porez i doprinose, jer je Zakon o porezu na dohodak građana ne navodi među neoporezivim primanjima (čl. 18)."
+  },
+  "1szstdx": {
+   "en": "At an employee’s home, charging is usually paid through that address’s electricity bill, so the company reimburses the cost at the price on that bill. How this works and how the reimbursement is taxed is covered in the guide on ",
+   "sr": "Kod kuće zaposlenog punjenje se obično plaća preko računa za struju te adrese, pa firma trošak vraća po ceni sa tog računa. Kako se to radi i kako se naknada oporezuje, opisano je u vodiču o"
+  },
+  "lwk63q": {
+   "en": "Operating leases are not mentioned in the published information about the program. Whether the subsidy also applies to them and whether it would affect the monthly price, ask the leasing company and the Ministry of Environmental Protection, which runs the program.",
+   "sr": "Operativni lizing se u objavljenim informacijama o programu ne pominje. Da li subvencija važi i za njega i da li bi se odrazila na mesečnu cenu, pitajte lizing kuću i Ministarstvo zaštite životne sredine, koje sprovodi program."
+  },
+  "7bl68q": {
+   "en": "A MID meter at the employee’s spot, a monthly statement in kWh and the tax on the reimbursement.",
+   "sr": "MID brojilo na mestu zaposlenog, mesečni obračun u kWh i porez na naknadu."
+  },
+  "1qkmn6f": {
+   "en": "Choosing a model is the hotel’s business decision. The safest options are charging at no charge or within the parking or room price: the Energy Law requires a license to sell electricity (Art. 2, 16 and 17), so introduce billing by metered kWh only once the Energy Agency (AERS) confirms in writing whether a license is needed for it. A hotel in the VAT system charges 20% VAT on paid charging (Art. 23 of the VAT Law) and issues the guest a fiscal receipt (Art. 3 and 4 of the Law on Fiscalization).",
+   "sr": "Izbor modela je poslovna odluka hotela. Najsigurnije je punjenje bez naplate ili u ceni parkinga ili noćenja: za prodaju struje Zakon o energetici traži licencu (čl. 2, 16 i 17), pa naplatu po izmerenim kWh uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za nju potrebna licenca. Hotel u sistemu PDV-a na naplaćeno punjenje obračunava PDV od 20% (čl. 23 Zakona o PDV), a gostu izdaje fiskalni račun (čl. 3 i 4 Zakona o fiskalizaciji)."
+  },
+  "1c6xdmm": {
+   "en": "The charger goes on your meter, a MID meter measures consumption, and the tenant pays for electricity with the rent at the price on your bill. What to agree in writing and how VAT and fiscal receipts work.",
+   "sr": "Punjač ide na vaše brojilo, MID brojilo meri potrošnju, a zakupac struju plaća uz kiriju po ceni sa vašeg računa. Šta dogovoriti pisano i kako se obračunavaju PDV i fiskalni račun."
+  },
+  "17c3pem": {
+   "en": "MID stands for the EU Measuring Instruments Directive 2014/32/EU, and in Serbia the same area is covered by the Rulebook on Measuring Instruments (Official Gazette of RS 3/2018), which is aligned with that directive. A meter by which you bill another party for electricity is subject to legal metrological control (Art. 3 of the Law on Metrology): a compliant meter with the markings required in Serbia needs no initial verification, and after that it is verified every 12 years (Rulebook on Types of Measuring Instruments Subject to Legal Control, Art. 3 and 5).",
+   "sr": "MID je oznaka evropske Direktive o mernim instrumentima 2014/32/EU, a u Srbiji istu oblast uređuje Pravilnik o merilima („Sl. glasnik RS“, br. 3/2018), usklađen sa tom direktivom. Brojilo po kome drugom licu naplaćujete struju podleže zakonskoj kontroli (čl. 3 Zakona o metrologiji): usaglašeno brojilo sa oznakama propisanim u Srbiji prvi put se ne overava, a posle se overava svakih 12 godina (Pravilnik o vrstama merila koja podležu zakonskoj kontroli, čl. 3 i 5)."
+  },
+  "iwvsva": {
+   "en": "Electronic invoices via SEF are mandatory between VAT payers and toward the public sector, and they are not issued to individuals. The rest depends on how you rent out the garage:",
+   "sr": "Elektronska faktura preko SEF-a obavezna je između obveznika PDV i prema javnom sektoru, a fizičkim licima se ne izdaje. Ostalo zavisi od toga kako garažu izdajete:"
+  },
+  "1sdl8nl": {
+   "en": "a company or sole proprietor in the VAT system includes the electricity charged with the rent in the tax base and charges 20% VAT (Art. 17(3)(2) and Art. 23 of the VAT Law);",
+   "sr": "firma ili preduzetnik u sistemu PDV-a struju uz kiriju uključuje u osnovicu i obračunava PDV od 20% (čl. 17 st. 3 tač. 2 i čl. 23 Zakona o PDV);"
+  },
+  "w67iq0": {
+   "en": "outside the VAT system no VAT is charged, but the electricity you collect counts toward turnover: you must register for VAT once turnover over the previous 12 months exceeds 8.000.000 dinars;",
+   "sr": "van sistema PDV-a PDV se ne obračunava, ali naplaćena struja ulazi u promet: obaveza evidentiranja za PDV nastaje kad promet u prethodnih 12 meseci pređe 8.000.000 dinara;"
+  },
+  "40p6b0": {
+   "en": "a company or sole proprietor records payments from a tenant who is an individual through an electronic fiscal device (Art. 3 and 4 of the Law on Fiscalization);",
+   "sr": "firma ili preduzetnik naplatu od zakupca koji je fizičko lice evidentira preko elektronskog fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji);"
+  },
+  "96lbum": {
+   "en": "if you rent out the garage as an individual, we found no regulation or opinion saying whether the electricity you collect counts as rental income, so the safest course is to declare it together with the rent;",
+   "sr": "ako garažu izdajete kao fizičko lice, propis ili mišljenje koje kaže da li se naplaćena struja računa u prihod od izdavanja nismo našli, pa je najsigurnije da je prijavite zajedno sa kirijom;"
+  },
+  "1qfzgkd": {
+   "en": "if the garage is on your apartment’s meter, the bill is in your name, and you charge the tenant for the metered kWh at the average price from the bill for the same month, because charging can push the bill into a more expensive zone.",
+   "sr": "ako je garaža na brojilu vašeg stana, račun glasi na vas, a zakupcu naplaćujete izmerene kWh po prosečnoj ceni sa računa za isti mesec, jer punjenje može da prebaci račun u skuplju zonu."
+  },
+  "1izr2v1": {
+   "en": "This is a list of topics, not a contract template: put them into the lease or into an addendum signed by both parties. Ask your insurer whether the garage policy also covers the charger.",
+   "sr": "Ovo je spisak tema, a ne šablon ugovora: upišite ih u ugovor o zakupu ili u aneks koji potpisuju obe strane. Osiguravača pitajte da li polisa za garažu obuhvata i punjač."
+  },
+  "19wrgdr": {
+   "en": "Law on Fiscalization, Art. 3 and 4",
+   "sr": "Zakon o fiskalizaciji, čl. 3 i 4"
+  },
+  "1jyt7rc": {
+   "en": "Law on Metrology (Official Gazette of RS 15/2016), Art. 3",
+   "sr": "Zakon o metrologiji („Sl. glasnik RS“, br. 15/2016), čl. 3"
+  },
+  "ae2kst": {
+   "en": "If EDS rejects the request, use the appeal within those 15 days; if the reason can be fixed, for example a missing document, you can also submit the request again. If the decision still doesn’t arrive after the reminder, submit another reminder and keep the receipts for the request and the reminders.",
+   "sr": "Ako EDS odbije zahtev, iskoristi žalbu u tom roku od 15 dana; ako je razlog otklonjiv, na primer nedostaje dokument, zahtev možeš i da podneseš ponovo. Ako rešenje ne stigne ni posle urgencije, predaj novu urgenciju i čuvaj potvrde o predaji zahteva i urgencija."
+  },
+  "1awxjd0": {
+   "en": "Installing a socket or charger with a MID meter, and the fee its user pays, need an ordinary majority of those present, with a quorum (Art. 42(1)(16), Art. 44(1) and Art. 45). If the decision also gives your neighbor exclusive use of a shared spot in the garage, that is disposing of a common part and takes 2/3 of all votes (Art. 44(2)). So the safest course is for the proposal to get 2/3 of all votes: such a decision holds in both cases.",
+   "sr": "Za postavljanje utičnice ili punjača sa MID brojilom i za naknadu koju plaća njegov korisnik dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16, čl. 44 st. 1 i čl. 45). Ako odluka komšiji daje i isključivo korišćenje zajedničkog mesta u garaži, to je raspolaganje zajedničkim delom i traži 2/3 ukupnog broja glasova (čl. 44 st. 2). Zato je najsigurnije da predlog dobije 2/3 svih glasova: takva odluka važi u oba slučaja."
+  },
+  "1dh3ajo": {
+   "en": "A decision cannot be guaranteed in advance, but a concrete proposal with metering has a better chance than a general debate. If the proposal doesn’t pass, don’t do anything on the shared installation yourself, because the assembly decides on items on common parts (Art. 42(1)(16)). Add answers to your neighbors’ objections to the proposal and bring it up again at the next meeting.",
+   "sr": "Odluka se ne može unapred garantovati, ali konkretan predlog sa merenjem ima više šanse od opšte rasprave. Ako predlog ne prođe, ne preduzimaj ništa sam na zajedničkoj instalaciji, jer o stvarima na zajedničkim delovima odlučuje skupština (čl. 42 st. 1 tač. 16). Predlog dopuni odgovorima na primedbe komšija i iznesi ga ponovo na sledećoj sednici."
+  },
+  "bliq6h": {
+   "en": "A template of the decision on the shared charging line that you fill in with your building’s details. Before the meeting, the draft decision should be reviewed by the building manager.",
+   "sr": "Šablon odluke o zajedničkoj liniji za punjače, koji popunjavate podacima svoje zgrade. Predlog odluke pre sednice treba da proveri upravnik."
+  },
+  "14lkbde": {
+   "en": "Installing a shared line and chargers, and the fee their owners pay, need an ordinary majority of the votes of those present, with a quorum (Law on Housing and Building Maintenance, Art. 42(1)(16) and Art. 44(1)). If the participants get spots for exclusive use in the shared garage, that is disposing of common parts and takes two-thirds of all votes (Art. 44(2)). A decision with two-thirds of all votes holds in both cases.",
+   "sr": "Za ugradnju zajedničke linije i punjača i za naknadu njihovih vlasnika dovoljna je obična većina glasova prisutnih, uz kvorum (Zakon o stanovanju i održavanju zgrada, čl. 42 st. 1 tač. 16 i čl. 44 st. 1). Ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, to je raspolaganje zajedničkim delovima i traži dve trećine ukupnog broja glasova (čl. 44 st. 2). Odluka sa dve trećine svih glasova važi u oba slučaja."
+  },
+  "1q41opp": {
+   "en": "The shared line and chargers need an ordinary majority of those present, with a quorum (Art. 42(1)(16) and Art. 44(1)); if the participants get spots for exclusive use in the shared garage, two-thirds of all votes are needed (Art. 44(2)). The building manager reviews the draft decision before the meeting, then puts the item on the agenda and signs the decision.",
+   "sr": "Za zajedničku liniju i punjače dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16 i čl. 44 st. 1); ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, potrebne su dve trećine ukupnog broja glasova (čl. 44 st. 2). Predlog odluke pre sednice proverava upravnik, a zatim stavlja pitanje na dnevni red i potpisuje odluku."
   }
  }
 }

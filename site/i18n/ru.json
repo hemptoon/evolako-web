@@ -97,10 +97,6 @@
    "ru": "Расчёт за электричество каждый месяц, мониторинг, сервис вне очереди, проверка перед зимой, продлённая гарантия и перенос комплекта при переезде.",
    "sr": "Obračun sa izveštajem, nadzor, prioritetni servis, zimska provera, produžena garancija i prenos pri selidbi."
   },
-  "13vht6c": {
-   "ru": "Как компании учитывать электричество для служебной машины, которая заряжается у сотрудника: MID-счётчик на месте, ежемесячный расчёт в кВт·ч и вопросы для бухгалтера.",
-   "sr": "Kako firma meri struju za službeni auto koji se puni kod zaposlenog: MID brojilo na mestu, mesečni obračun u kWh i pitanja za knjigovođu."
-  },
   "1orzrkm": {
    "ru": "Общая инфраструктура: 390.000–778.000 RSD",
    "sr": "Zajednička infrastruktura: 390.000–778.000 RSD"
@@ -614,7 +610,7 @@
    "sr": "Paket START sa pojačanom utičnicom košta 39.000 RSD, a WALLBOX 11 kW sa MID brojilom 104.000 RSD, oba sa osnovnom ugradnjom pored razvodne table; cene su konačne. Tačnu cenu, sa kablom do mesta ako je potreban, kupac dobija posle procene, pre ugradnje."
   },
   "1qoyk4z": {
-   "ru": "Служебная машина заряжается дома у сотрудника или на парковке компании. MID-счётчик учитывает расход, а компания получает ежемесячный расчёт по каждому месту для бухгалтерии.",
+   "ru": "Служебная машина заряжается дома у сотрудника или на парковке компании. MID-счётчик учитывает расход, а компания получает ежемесячный расчёт по каждому месту для учёта.",
    "sr": "Službeni auto se puni kod kuće zaposlenog ili na parkingu firme. MID brojilo meri potrošnju, a firma dobija mesečni obračun po mestu za knjigovodstvo."
   },
   "1qylix2": {
@@ -921,10 +917,6 @@
    "ru": "Цены в примерах посчитаны этим калькулятором. Цены итоговые, без НДС: предприниматель не плательщик НДС.",
    "sr": "Primeri su okvirne cene iz ovog kalkulatora. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
   },
-  "90goz5": {
-   "ru": "MID-счётчик на месте зарядки, ежемесячный расчёт в кВт·ч, цена электричества по адресу сотрудника и вопросы для бухгалтера до первой компенсации.",
-   "sr": "MID brojilo na mestu za punjenje, mesečni obračun u kWh, cena struje na adresi zaposlenog i pitanja za knjigovođu pre prve naknade."
-  },
   "992z0s": {
    "ru": "Команда Evolako",
    "sr": "Tim Evolako"
@@ -1228,10 +1220,6 @@
   "otf0tw": {
    "ru": "С кодом рекомендации ты получаешь ещё 2 месяца подписки бесплатно — всего 4 месяца за 0 RSD. Проверь свой гараж за полминуты и оставь контакт.",
    "sr": "Uz kod preporuke dobijaš još 2 meseca pretplate besplatno, ukupno 4 meseca za 0 RSD. Proveri svoju garažu za pola minuta i ostavi kontakt."
-  },
-  "ovp1t0": {
-   "ru": "Зарядка подключается к твоему счётчику, MID-счётчик учитывает расход, а арендатор платит за электричество вместе с арендой по цене из твоего счёта. Что закрепить письменно и что спросить у бухгалтера.",
-   "sr": "Punjač ide na vaše brojilo, MID brojilo meri potrošnju, a zakupac struju plaća uz kiriju po ceni sa vašeg računa. Šta dogovoriti pisano i šta pitati knjigovođu."
   },
   "owyml3": {
    "ru": "итоговая цена, по желанию; первые 2 месяца — 0 RSD, без обязательств",
@@ -1852,6 +1840,182 @@
   "1je366d": {
    "sr": "obračunska snaga posle 2026",
    "ru": "расчётная мощность после 2026 года"
+  },
+  "1okfw9m": {
+   "ru": "Как компания считает электричество для служебной машины, которая заряжается у сотрудника: MID-счётчик на месте, ежемесячный отчёт в кВт·ч и налог на компенсацию.",
+   "sr": "Kako firma meri struju za službeni auto koji se puni kod zaposlenog: MID brojilo na mestu, mesečni obračun u kWh i porez na naknadu."
+  },
+  "11wabiv": {
+   "ru": "MID-счётчик на месте зарядки, ежемесячный отчёт в кВт·ч, цена электричества по адресу сотрудника и налог на компенсацию.",
+   "sr": "MID brojilo na mestu za punjenje, mesečni obračun u kWh, cena struje na adresi zaposlenog i porez na naknadu."
+  },
+  "iawb6e": {
+   "ru": "Компания измеряет электричество для служебного автомобиля отдельным MID-счётчиком на месте зарядки и возмещает расходы по ежемесячному отчёту: кВт·ч по цене электричества на адресе сотрудника. Разъяснения Министерства финансов об этой компенсации нет, поэтому надёжнее всего выплачивать её как зарплату — с налогом и взносами.",
+   "sr": "Firma meri struju za službeni auto posebnim MID brojilom na mestu za punjenje i trošak vraća po mesečnom obračunu: kWh po ceni struje na adresi zaposlenog. Mišljenja Ministarstva finansija o toj naknadi nema, pa je najsigurnije da je firma isplaćuje kao zaradu, uz porez i doprinose."
+  },
+  "1umr7hr": {
+   "ru": "Поэтому компания заранее, во внутреннем акте, определяет, какую цену кВт·ч она признаёт: среднюю цену из счёта сотрудника со всеми сборами или цену для зоны и тарифа из прейскуранта EPS. В отчёте всегда есть и кВт·ч, поэтому сумму можно проверить обоими способами.",
+   "sr": "Zato firma unapred, u internom aktu, određuje koju cenu kWh priznaje: prosečnu cenu sa računa zaposlenog, sa svim naknadama, ili cenu za zonu i tarifu iz cenovnika EPS-a. Obračun uvek daje i kWh, pa se iznos može proveriti na oba načina."
+  },
+  "175xzyp": {
+   "ru": "Налоги и документы до первой компенсации",
+   "sr": "Porez i papiri pre prve naknade"
+  },
+  "lyeqsv": {
+   "ru": "Мы не нашли опубликованного разъяснения Министерства финансов о компенсации расходов на электричество для служебного автомобиля, который заряжается у сотрудника. Закон о налоге на доходы граждан не называет такую компенсацию среди необлагаемых выплат (ст. 18), поэтому до первой выплаты надёжнее всего решить следующее:",
+   "sr": "Nismo našli objavljeno mišljenje Ministarstva finansija o naknadi troška struje za službeni auto koji se puni kod zaposlenog. Zakon o porezu na dohodak građana takvu naknadu ne navodi među neoporezivim primanjima (čl. 18), pa je pre prve isplate najsigurnije urediti ovo:"
+  },
+  "1fa96xz": {
+   "ru": "выплачивайте компенсацию как зарплату: сумма пересчитывается в брутто, а компания платит налог 10% (ст. 16 Закона о налоге на доходы граждан) и взносы (ст. 13 Закона об обязательных взносах на социальное страхование);",
+   "sr": "naknadu isplaćujte kao zaradu: iznos se preračunava u bruto, a firma plaća porez od 10% (čl. 16 Zakona o porezu na dohodak građana) i doprinose (čl. 13 Zakona o doprinosima za obavezno socijalno osiguranje);"
+  },
+  "1k0ckdb": {
+   "ru": "основание для выплаты — два документа за один месяц: отчёт по MID-счётчику (кВт·ч) и счёт сотрудника за электричество (цена);",
+   "sr": "osnov za isplatu su dva dokumenta za isti mesec: obračun po MID brojilu (kWh) i račun za struju zaposlenog (cena);"
+  },
+  "6yeaap": {
+   "ru": "цену кВт·ч и способ расчёта запишите во внутренний акт, чтобы любой мог проверить сумму;",
+   "sr": "cenu kWh i način obračuna upišite u interni akt, da bi svako mogao da proveri iznos;"
+  },
+  "1dv9wy7": {
+   "ru": "подпишите с сотрудником письменное соглашение: кто может заряжаться на этом месте, кому принадлежат зарядка и счётчик и что с ними будет, если сотрудник уйдёт из компании или переедет;",
+   "sr": "sa zaposlenim potpišite pisani sporazum: ko sme da puni na tom mestu, čiji su punjač i brojilo i šta biva sa njima kad zaposleni napusti firmu ili se preseli;"
+  },
+  "198jyky": {
+   "ru": "если сотрудник пользуется служебной машиной и в личных целях, это облагается отдельно: 1% рыночной стоимости автомобиля в месяц (ст. 14a Закона о налоге на доходы граждан);",
+   "sr": "ako zaposleni službeni auto koristi i privatno, to se oporezuje posebno: 1% tržišne vrednosti vozila mesečno (čl. 14a Zakona o porezu na dohodak građana);"
+  },
+  "1qulrqg": {
+   "ru": "НДС: Evolako — предприниматель вне системы НДС, поэтому в нашем счёте за зарядку и установку НДС нет.",
+   "sr": "PDV: preduzetnik Evolako nije u sistemu PDV-a, pa na našem računu za punjač i ugradnju PDV-a nema."
+  },
+  "xcisxy": {
+   "ru": "Если не хотите выплачивать компенсацию как зарплату, заряжайте служебную машину на парковке компании: там электричество оплачивает сама компания, и компенсации сотруднику нет. Учёт и мощность на парковке описаны в гайде о ",
+   "sr": "Ako ne želite da naknadu isplaćujete kao zaradu, službeni auto punite na parkingu firme, gde struju plaća sama firma, pa naknade zaposlenom nema. Merenje i snaga na parkingu opisani su u vodiču o"
+  },
+  "3buhze": {
+   "ru": "зарядках на парковке компании",
+   "sr": "punjačima na parkingu firme"
+  },
+  "2bvrun": {
+   "ru": "Законы мы проверили 12 декабря 2026 года (Закон о налоге на доходы граждан и Закон о взносах, в редакции по «Службени гласник РС» № 80/2026).",
+   "sr": "Propise smo proverili 12. decembra 2026. (Zakon o porezu na dohodak građana i Zakon o doprinosima, zaključno sa „Sl. glasnik RS“, br. 80/2026)."
+  },
+  "1ckqito": {
+   "ru": "Закон о налоге на доходы граждан (в редакции по «Службени гласник РС» № 80/2026), ст. 14a, 16 и 18",
+   "sr": "Zakon o porezu na dohodak građana (zaključno sa „Sl. glasnik RS“, br. 80/2026), čl. 14a, 16 i 18"
+  },
+  "1c39iyj": {
+   "ru": "Закон об обязательных взносах на социальное страхование, ст. 13",
+   "sr": "Zakon o doprinosima za obavezno socijalno osiguranje, čl. 13"
+  },
+  "xzlywz": {
+   "ru": "Данные для учёта",
+   "sr": "Podaci za knjigovodstvo"
+  },
+  "yl4wz1": {
+   "ru": "PDF — документ для учёта, а CSV загружается в учётную программу. Разъяснения Министерства финансов об этой компенсации нет, поэтому надёжнее всего выплачивать её как зарплату — с налогом и взносами.",
+   "sr": "PDF je dokument za knjigovodstvo, a CSV se uvozi u knjigovodstveni program. Mišljenja Ministarstva finansija o ovoj naknadi nema, pa je najsigurnije isplaćivati je kao zaradu, uz porez i doprinose."
+  },
+  "19uqhu7": {
+   "ru": "MID-счётчик, ежемесячный отчёт и налог на компенсацию за электричество.",
+   "sr": "MID brojilo, mesečni obračun i porez na naknadu troška struje."
+  },
+  "p1wot8": {
+   "ru": "Разъяснения Министерства финансов о компенсации расходов на электричество для служебной машины нет, поэтому надёжнее всего выплачивать её как зарплату — с налогом 10% и взносами. Мы даём данные: ежемесячный отчёт по каждому месту с кВт·ч и суммой по цене электричества на этом адресе.",
+   "sr": "Mišljenja Ministarstva finansija o naknadi troška struje za službeni auto nema, pa je najsigurnije isplaćivati je kao zaradu, uz porez od 10% i doprinose. Mi dajemo podatke: mesečni obračun po mestu sa kWh i iznosom po ceni struje na toj adresi."
+  },
+  "1rdpsus": {
+   "ru": "Если вы плательщик НДС, НДС 20% начисляется на всю плату — независимо от того, считается ли зарядка частью парковки или отдельной поставкой электричества (ст. 23 Закона о НДС). Каждая оплата от физического лица, в том числе за месячный абонемент, проводится через электронный фискальный аппарат (ст. 3 и 4 Закона о фискализации). Отдельную оплату по MID-счётчику вводите только после того, как Агентство по энергетике (AERS) письменно ответит, нужна ли для неё лицензия.",
+   "sr": "Ako ste obveznik PDV-a, PDV od 20% obračunava se na ceo iznos naknade, bez obzira na to da li se punjenje smatra delom parkiranja ili posebnim prometom struje (čl. 23 Zakona o PDV). Svaka naplata fizičkom licu, i za mesečnu kartu, evidentira se preko elektronskog fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji). Posebnu naplatu po MID brojilu uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za nju potrebna licenca."
+  },
+  "1kquplg": {
+   "ru": "Кому принадлежит зарядка и что с ней будет, когда сотрудник уйдёт, запишите в письменное соглашение с сотрудником. Компенсацию за электричество для служебной машины надёжнее всего выплачивать как зарплату — с налогом и взносами, потому что Закон о налоге на доходы граждан не называет её среди необлагаемых выплат (ст. 18).",
+   "sr": "Čiji je punjač i šta biva sa njim kad zaposleni ode, upišite u pisani sporazum sa zaposlenim. Naknadu za struju kojom se puni službeni auto najsigurnije je isplaćivati kao zaradu, uz porez i doprinose, jer je Zakon o porezu na dohodak građana ne navodi među neoporezivim primanjima (čl. 18)."
+  },
+  "1szstdx": {
+   "ru": "Дома у сотрудника зарядка обычно оплачивается по счёту за электричество этого адреса, поэтому компания возмещает расходы по цене из этого счёта. Как это устроено и как облагается компенсация, описано в гайде о ",
+   "sr": "Kod kuće zaposlenog punjenje se obično plaća preko računa za struju te adrese, pa firma trošak vraća po ceni sa tog računa. Kako se to radi i kako se naknada oporezuje, opisano je u vodiču o"
+  },
+  "lwk63q": {
+   "ru": "Операционный лизинг в опубликованной информации о программе не упоминается. Распространяется ли на него субсидия и повлияет ли она на ежемесячную плату, спросите у лизинговой компании и в Министерстве охраны окружающей среды, которое проводит программу.",
+   "sr": "Operativni lizing se u objavljenim informacijama o programu ne pominje. Da li subvencija važi i za njega i da li bi se odrazila na mesečnu cenu, pitajte lizing kuću i Ministarstvo zaštite životne sredine, koje sprovodi program."
+  },
+  "7bl68q": {
+   "ru": "MID-счётчик на месте сотрудника, ежемесячный отчёт в кВт·ч и налог на компенсацию.",
+   "sr": "MID brojilo na mestu zaposlenog, mesečni obračun u kWh i porez na naknadu."
+  },
+  "1qkmn6f": {
+   "ru": "Выбор модели — бизнес-решение отеля. Надёжнее всего зарядка без оплаты или в цене парковки или номера: на продажу электричества Закон об энергетике требует лицензию (ст. 2, 16 и 17), поэтому оплату по измеренным кВт·ч вводите только после того, как Агентство по энергетике (AERS) письменно ответит, нужна ли для неё лицензия. Отель в системе НДС начисляет на платную зарядку НДС 20% (ст. 23 Закона о НДС) и выдаёт гостю фискальный чек (ст. 3 и 4 Закона о фискализации).",
+   "sr": "Izbor modela je poslovna odluka hotela. Najsigurnije je punjenje bez naplate ili u ceni parkinga ili noćenja: za prodaju struje Zakon o energetici traži licencu (čl. 2, 16 i 17), pa naplatu po izmerenim kWh uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za nju potrebna licenca. Hotel u sistemu PDV-a na naplaćeno punjenje obračunava PDV od 20% (čl. 23 Zakona o PDV), a gostu izdaje fiskalni račun (čl. 3 i 4 Zakona o fiskalizaciji)."
+  },
+  "1c6xdmm": {
+   "ru": "Зарядка подключается к вашему счётчику, MID-счётчик учитывает расход, а арендатор платит за электричество вместе с арендой по цене из вашего счёта. Что закрепить письменно и как начисляются НДС и фискальный чек.",
+   "sr": "Punjač ide na vaše brojilo, MID brojilo meri potrošnju, a zakupac struju plaća uz kiriju po ceni sa vašeg računa. Šta dogovoriti pisano i kako se obračunavaju PDV i fiskalni račun."
+  },
+  "17c3pem": {
+   "ru": "MID — обозначение европейской Директивы об измерительных приборах 2014/32/EU, а в Сербии эту же область регулируют Правила об измерительных приборах («Службени гласник РС» 3/2018), согласованные с этой директивой. Счётчик, по которому вы выставляете электричество другому лицу, подлежит законодательному метрологическому контролю (ст. 3 Закона о метрологии): соответствующий счётчик с маркировкой, предписанной в Сербии, первично не поверяется, а дальше поверяется каждые 12 лет (Правила о видах измерительных приборов, подлежащих законодательному контролю, ст. 3 и 5).",
+   "sr": "MID je oznaka evropske Direktive o mernim instrumentima 2014/32/EU, a u Srbiji istu oblast uređuje Pravilnik o merilima („Sl. glasnik RS“, br. 3/2018), usklađen sa tom direktivom. Brojilo po kome drugom licu naplaćujete struju podleže zakonskoj kontroli (čl. 3 Zakona o metrologiji): usaglašeno brojilo sa oznakama propisanim u Srbiji prvi put se ne overava, a posle se overava svakih 12 godina (Pravilnik o vrstama merila koja podležu zakonskoj kontroli, čl. 3 i 5)."
+  },
+  "iwvsva": {
+   "ru": "Электронный счёт через SEF обязателен между плательщиками НДС и в отношении государственного сектора, а физическим лицам он не выставляется. Остальное зависит от того, как вы сдаёте гараж:",
+   "sr": "Elektronska faktura preko SEF-a obavezna je između obveznika PDV i prema javnom sektoru, a fizičkim licima se ne izdaje. Ostalo zavisi od toga kako garažu izdajete:"
+  },
+  "1sdl8nl": {
+   "ru": "компания или предприниматель в системе НДС включает электричество, выставленное вместе с арендой, в базу и начисляет НДС 20% (ст. 17 п. 3 пп. 2 и ст. 23 Закона о НДС);",
+   "sr": "firma ili preduzetnik u sistemu PDV-a struju uz kiriju uključuje u osnovicu i obračunava PDV od 20% (čl. 17 st. 3 tač. 2 i čl. 23 Zakona o PDV);"
+  },
+  "w67iq0": {
+   "ru": "вне системы НДС налог не начисляется, но полученная плата за электричество входит в оборот: регистрироваться в НДС нужно, когда оборот за предыдущие 12 месяцев превысит 8.000.000 динаров;",
+   "sr": "van sistema PDV-a PDV se ne obračunava, ali naplaćena struja ulazi u promet: obaveza evidentiranja za PDV nastaje kad promet u prethodnih 12 meseci pređe 8.000.000 dinara;"
+  },
+  "40p6b0": {
+   "ru": "компания или предприниматель проводит оплату от арендатора — физического лица через электронный фискальный аппарат (ст. 3 и 4 Закона о фискализации);",
+   "sr": "firma ili preduzetnik naplatu od zakupca koji je fizičko lice evidentira preko elektronskog fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji);"
+  },
+  "96lbum": {
+   "ru": "если вы сдаёте гараж как физическое лицо: норму или разъяснение о том, входит ли полученная плата за электричество в доход от аренды, мы не нашли, поэтому надёжнее всего декларировать её вместе с арендной платой;",
+   "sr": "ako garažu izdajete kao fizičko lice, propis ili mišljenje koje kaže da li se naplaćena struja računa u prihod od izdavanja nismo našli, pa je najsigurnije da je prijavite zajedno sa kirijom;"
+  },
+  "1qfzgkd": {
+   "ru": "если гараж подключён к счётчику вашей квартиры, счёт приходит на вас, а арендатору вы выставляете измеренные кВт·ч по средней цене из счёта за тот же месяц, потому что зарядка может перевести счёт в более дорогую зону.",
+   "sr": "ako je garaža na brojilu vašeg stana, račun glasi na vas, a zakupcu naplaćujete izmerene kWh po prosečnoj ceni sa računa za isti mesec, jer punjenje može da prebaci račun u skuplju zonu."
+  },
+  "1izr2v1": {
+   "ru": "Это список тем, а не шаблон договора: внесите их в договор аренды или в дополнительное соглашение, которое подписывают обе стороны. У страховщика спросите, покрывает ли страховой полис гаража и зарядку.",
+   "sr": "Ovo je spisak tema, a ne šablon ugovora: upišite ih u ugovor o zakupu ili u aneks koji potpisuju obe strane. Osiguravača pitajte da li polisa za garažu obuhvata i punjač."
+  },
+  "19wrgdr": {
+   "ru": "Закон о фискализации, ст. 3 и 4",
+   "sr": "Zakon o fiskalizaciji, čl. 3 i 4"
+  },
+  "1jyt7rc": {
+   "ru": "Закон о метрологии («Службени гласник РС» 15/2016), ст. 3",
+   "sr": "Zakon o metrologiji („Sl. glasnik RS“, br. 15/2016), čl. 3"
+  },
+  "ae2kst": {
+   "ru": "Если EDS отклонил заявление, подай жалобу в эти 15 дней; если причину можно устранить, например не хватает документа, заявление можно подать и заново. Если решения нет и после напоминания, подай новое напоминание и сохрани подтверждения о подаче заявления и напоминаний.",
+   "sr": "Ako EDS odbije zahtev, iskoristi žalbu u tom roku od 15 dana; ako je razlog otklonjiv, na primer nedostaje dokument, zahtev možeš i da podneseš ponovo. Ako rešenje ne stigne ni posle urgencije, predaj novu urgenciju i čuvaj potvrde o predaji zahteva i urgencija."
+  },
+  "1awxjd0": {
+   "ru": "Для установки розетки или зарядки с MID-счётчиком и платы, которую вносит её пользователь, достаточно простого большинства присутствующих при кворуме (ст. 42 п. 1 пп. 16, ст. 44 п. 1 и ст. 45). Если решение даёт соседу ещё и исключительное пользование общим местом в гараже, это распоряжение общей частью, и нужно 2/3 от общего числа голосов (ст. 44 п. 2). Поэтому надёжнее всего, чтобы предложение получило 2/3 всех голосов: такое решение действует в обоих случаях.",
+   "sr": "Za postavljanje utičnice ili punjača sa MID brojilom i za naknadu koju plaća njegov korisnik dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16, čl. 44 st. 1 i čl. 45). Ako odluka komšiji daje i isključivo korišćenje zajedničkog mesta u garaži, to je raspolaganje zajedničkim delom i traži 2/3 ukupnog broja glasova (čl. 44 st. 2). Zato je najsigurnije da predlog dobije 2/3 svih glasova: takva odluka važi u oba slučaja."
+  },
+  "1dh3ajo": {
+   "ru": "Решение нельзя гарантировать заранее, но конкретное предложение с учётом имеет больше шансов, чем общий спор. Если предложение не прошло, ничего не делай с общей проводкой сам: о вещах на общих частях решает собрание (ст. 42 п. 1 пп. 16). Дополни предложение ответами на возражения соседей и вынеси его снова на следующем собрании.",
+   "sr": "Odluka se ne može unapred garantovati, ali konkretan predlog sa merenjem ima više šanse od opšte rasprave. Ako predlog ne prođe, ne preduzimaj ništa sam na zajedničkoj instalaciji, jer o stvarima na zajedničkim delovima odlučuje skupština (čl. 42 st. 1 tač. 16). Predlog dopuni odgovorima na primedbe komšija i iznesi ga ponovo na sledećoj sednici."
+  },
+  "bliq6h": {
+   "ru": "Шаблон решения об общей линии для зарядок — в него подставляете данные своего дома. До собрания проект решения должен проверить управляющий.",
+   "sr": "Šablon odluke o zajedničkoj liniji za punjače, koji popunjavate podacima svoje zgrade. Predlog odluke pre sednice treba da proveri upravnik."
+  },
+  "14lkbde": {
+   "ru": "Для установки общей линии и зарядок и платы их владельцев достаточно простого большинства голосов присутствующих при кворуме (Закон о жилье и содержании зданий, ст. 42 п. 1 пп. 16 и ст. 44 п. 1). Если участники получают места в общем гараже в исключительное пользование, это распоряжение общими частями, и нужны две трети от общего числа голосов (ст. 44 п. 2). Решение, принятое двумя третями всех голосов, действует в обоих случаях.",
+   "sr": "Za ugradnju zajedničke linije i punjača i za naknadu njihovih vlasnika dovoljna je obična većina glasova prisutnih, uz kvorum (Zakon o stanovanju i održavanju zgrada, čl. 42 st. 1 tač. 16 i čl. 44 st. 1). Ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, to je raspolaganje zajedničkim delovima i traži dve trećine ukupnog broja glasova (čl. 44 st. 2). Odluka sa dve trećine svih glasova važi u oba slučaja."
+  },
+  "1q41opp": {
+   "ru": "Для общей линии и зарядок достаточно простого большинства присутствующих при кворуме (ст. 42 п. 1 пп. 16 и ст. 44 п. 1); если участники получают места в общем гараже в исключительное пользование, нужны две трети от общего числа голосов (ст. 44 п. 2). Проект решения до собрания проверяет управляющий, затем включает вопрос в повестку и подписывает решение.",
+   "sr": "Za zajedničku liniju i punjače dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16 i čl. 44 st. 1); ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, potrebne su dve trećine ukupnog broja glasova (čl. 44 st. 2). Predlog odluke pre sednice proverava upravnik, a zatim stavlja pitanje na dnevni red i potpisuje odluku."
   }
  }
 }

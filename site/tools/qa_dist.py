@@ -96,6 +96,28 @@ TURNSTILE_API = 'challenges.cloudflare.com/turnstile/v0/api.js'
 TURNSTILE_STUB = (b"window.turnstile={render:function(el,o){setTimeout(function(){o&&o.callback&&o.callback('qa-stub')},"
                   b"5);return 'qa'},reset:function(){},remove:function(){},getResponse:function(){return 'qa-stub'}};")
 TEXT_MIN, TEXT_MAX = 0.5, 1.5           # dist innerText vs snapshot static text: outside = broken render
+# Feeds (14.12.2026): site/content.py adds a card or a news item to these pages with every publication, so their text
+# keeps growing past the snapshot (/novosti held 2 news on Webflow: the 5th gave 1.66-1.79). There the upper bound is
+# taken against the static text of the page as built now (new material included), the lower one stays the snapshot's,
+# and a longer render than the original (reference) page is expected, not an issue.
+FEED_PAGES = {'novosti', 'vodici', 'punjaci-za-firme'}
+
+
+def _feed_segments():
+    import importlib.util
+    out = set()
+    for kit in ('evb_vodic', 'evc'):
+        path = os.path.join(SITE_DIR, 'kits', kit + '.py')
+        try:
+            src = open(path, encoding='utf-8').read()
+        except OSError:
+            continue
+        m = re.search(r'^SEGMENTS = \{(.*?)\}\s*(?:#.*)?$', src, re.S | re.M)
+        out |= set(re.findall(r"'/([a-z0-9-]+)':", m.group(1))) if m else set()
+    return out
+
+
+FEED_PAGES |= _feed_segments()
 REF_TOLERANCE = 0.02                    # dist innerText vs reference innerText
 PIXEL_KEEP = 0.5                        # keep a screenshot pair above this changed %
 TYPES = {'.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'application/javascript',
@@ -741,6 +763,10 @@ def main():
                 r['text_ratio_static'] = round(r.get('text_len', 0) / max(1, r['text_static_snapshot']), 3)
                 if own_page:
                     r['content_page'] = True
+                elif slug in FEED_PAGES:
+                    r['feed_page'] = True
+                    r['text_static_build'] = static_text_len(os.path.join(dist, slug + '.html'))
+                    r['text_ratio_build'] = round(r.get('text_len', 0) / max(1, r['text_static_build']), 3)
             if not args.no_reference and slug != '404' and not own_page:
                 ref_shot = os.path.join(shots, tag + '__reference.png')
                 ref = load(browser, 'http://127.0.0.1:%d%s' % (ref_port, ref_path(slug, mode)), vp, ref_shot, ref_port,
@@ -1364,12 +1390,18 @@ def evaluate(r, dist):
     r['notes'] = []
     if r['page'] != '404':
         low = not TEXT_MIN <= r.get('text_ratio_static', 0) <= TEXT_MAX
+        if r.get('feed_page'):      # a feed: lower bound vs the snapshot, upper bound vs the page as built now
+            low = r.get('text_ratio_static', 0) < TEXT_MIN or r.get('text_ratio_build', 0) > TEXT_MAX
         if 'text_ratio_reference' in r:
-            if abs(1 - r['text_ratio_reference']) > REF_TOLERANCE:
+            ref_off = (1 - r['text_ratio_reference'] > REF_TOLERANCE if r.get('feed_page')
+                       else abs(1 - r['text_ratio_reference']) > REF_TOLERANCE)
+            if ref_off:
                 issues.append('text %.3f of the reference render' % r['text_ratio_reference'])
             elif low:
                 r['notes'].append('visible text %.2f of the static snapshot text, same as the original page '
                                   '(text hidden by the page itself)' % r['text_ratio_static'])
+        elif low and r.get('feed_page') and r.get('text_ratio_static', 0) >= TEXT_MIN:
+            issues.append('text %.2f of the built page text' % r.get('text_ratio_build', 0))
         elif low:
             issues.append('text %.2f of the snapshot text' % r.get('text_ratio_static', 0))
     bad_links = sorted({u for u in r.get('links', []) if u.startswith('/') and not u.startswith('//')
