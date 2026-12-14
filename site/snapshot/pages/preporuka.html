@@ -910,6 +910,8 @@ html body #rf-chip{display:none}
 html body #rf-chip.is-on{display:inline-flex}
 html body .rf-card-t{color:var(--volt-l)}
 @media (max-width:767px){html body .rf-grid{margin-top:32px}}
+/* 14.12.2026: tri kartice ispod kviza poravnate sa .v3-kv (780px, centrirano); mobilni ≤767px bez izmene */
+@media (min-width:768px){html body .rf-grid{max-width:780px;margin-left:auto;margin-right:auto}}
 </style>
 <script>
 /* Evolako 26.10.2026 SEO: EN/RU naslov stranice */
