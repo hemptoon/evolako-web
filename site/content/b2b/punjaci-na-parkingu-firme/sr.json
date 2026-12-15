@@ -7,12 +7,12 @@
   "title": "Punjači na parkingu firme za zaposlene | Evolako",
   "description": "Koliko mesta za punjenje opremiti na parkingu firme, koliko snage treba u radno vreme i ko snosi trošak struje: firma ili zaposleni po MID brojilu.",
   "og_title": "Punjači na parkingu firme: koliko mesta za zaposlene i ko plaća struju",
-  "og_description": "Za radni dan dovoljan je AC punjač od 11 kW, upravljanje snagom deli priključak objekta, a MID brojilo na svakom mestu pokazuje potrošnju. Firma bira besplatno punjenje ili naknadu po brojilu."
+  "og_description": "Za radni dan dovoljan je AC punjač od 11 kW, upravljanje snagom deli priključak objekta, a MID brojilo na svakom mestu pokazuje potrošnju. Firma bira: punjenje o svom trošku ili plaćanje po brojilu."
  },
  "hero": {
   "kicker": "Vodič za firme i zgrade",
   "h1": "Punjači na parkingu firme: koliko mesta za zaposlene i ko plaća struju",
-  "lead": "Mesta za punjenje opremite prema broju zaposlenih koji stvarno pune, a ne prema broju parking mesta; za radni dan dovoljan je AC punjač od 11 kW. Kada su punjači na priključku firme, firma plaća struju i unapred bira da li je punjenje za zaposlene besplatno ili oni vraćaju trošak po MID brojilu.",
+  "lead": "Mesta za punjenje opremite prema broju zaposlenih koji stvarno pune, a ne prema broju parking mesta; za radni dan dovoljan je AC punjač od 11 kW. Kada su punjači na priključku firme, firma plaća struju i unapred bira da li punjenje zaposlenih ide o njenom trošku ili oni plaćaju po MID brojilu.",
   "updated": "@auto"
  },
  "card": {
@@ -41,13 +41,13 @@
      "p": "Automobil zaposlenog stoji na parkingu firme ceo radni dan. Punjač od 11 kW za sat punjenja dodaje oko 60 km dometa, pa se dnevna vožnja do posla i nazad obično nadoknadi mnogo pre kraja radnog vremena."
     },
     {
-     "p": "Brzinu ograničava i sam automobil: on ne prima više snage nego što podržava njegov ugrađeni punjač. Punjač od 22 kW ima smisla tek tamo gde automobil stoji 1–3 sata i sam prima 22 kW. Brze DC punjače nudimo na upit, kao poseban projekat sa novim priključkom, ali parking zaposlenih ih obično ne traži."
+     "p": "Brzinu ograničava i sam automobil: on ne prima više snage nego što podržava njegov ugrađeni punjač. Punjač od 22 kW ima smisla tek tamo gde automobil stoji 1–3 sata i sam prima 22 kW. Brze DC punjače nudimo na upit, kao poseban projekat sa novim priključkom."
     },
     {
      "p": "Wallbox ima konektor Type 2, koji imaju gotovo svi električni automobili i plug-in hibridi na tržištu Srbije, pa mesto za punjenje ne zavisi od marke automobila."
     },
     {
-     "p": "Prema praksi u EU, za planiranje se računa oko 1,5 kW po automobilu: za 7 sati punjenja to je dovoljno za oko 50 km dnevne vožnje. Zato uz upravljanje snagom više automobila deli snagu koju objekat ima, umesto da svaki punjač traži punih 11 kW."
+     "p": "Prema praksi u EU, za planiranje se računa oko 1,5 kW po automobilu: za 7 sati punjenja to je dovoljno za oko 50 km dnevne vožnje."
     },
     {
      "p": "Za zaposlene koji dnevno voze malo dovoljna je i pojačana utičnica od 2,3–3,7 kW, na posebnom strujnom kolu sa sopstvenom FID zaštitom. Vozač koristi ispravan fabrički prenosni punjač, a produžne kablove i adaptere zabranite internim aktom."
@@ -63,9 +63,6 @@
     },
     {
      "p": "Jedno mesto može da služi većem broju zaposlenih koji se smenjuju, ako interni akt određuje termine punjenja i premeštanje napunjenog automobila na obično mesto."
-    },
-    {
-     "p": "Ako firma gradi novi poslovni objekat, broj mesta nije samo njena odluka. Po Zakonu o planiranju i izgradnji (čl. 31), planski dokument određuje broj parking mesta sa obaveznim minimalnim brojem mesta za punjenje. Tačan broj propisuju planski dokument i lokacijski uslovi."
     },
     {
      "h2": "Snaga u radno vreme i upravljanje snagom"
@@ -99,59 +96,68 @@
      "h2": "MID brojilo na svakom mestu: potrošnja po mestu i po nameni"
     },
     {
-     "p": "MID brojilo (usaglašeno sa evropskom Direktivom o mernim instrumentima) meri kWh mesta na kome je ugrađeno. Kod besplatnog punjenja pokazuje koliko punjenje košta firmu, a kod naknade daje kWh za mesečni obračun."
+     "p": "MID brojilo (usaglašeno sa evropskom Direktivom o mernim instrumentima) meri kWh mesta na kome je ugrađeno. Kada struju plaća firma, pokazuje koliko je punjenje košta, a kada plaća zaposleni, daje kWh za mesečni obračun."
     },
     {
-     "p": "Brojilo meri mesto, a ne vozača. Kada svako mesto ima svog korisnika, obračun po mestu je ujedno i obračun po zaposlenom, pa je naplata od zaposlenih jednostavna. Za zajednička mesta, na kojima puni više ljudi, namenjen je WALLBOX PLUS sa RFID karticama: punjenje počinje karticom koju firma daje zaposlenima."
+     "p": "Brojilo meri mesto, a ne vozača: kada svako mesto ima svog korisnika, obračun po mestu je i obračun po zaposlenom. Za zajednička mesta namenjen je WALLBOX PLUS sa RFID karticama: punjenje počinje karticom koju firma daje zaposlenima."
     },
     {
      "p": "Uz pretplatu firma svakog meseca dobija obračun po mestu u PDF i CSV formatu. Pretplata obuhvata i prioritetni servis i godišnju proveru instalacije i opreme. Komplet radi i bez pretplate, a garancija na opremu je 2 godine."
     },
     {
-     "h2": "Ko plaća struju: besplatno punjenje ili naknada po brojilu"
+     "h2": "Ko plaća struju: firma ili zaposleni po brojilu"
     },
     {
-     "p": "Kod besplatnog punjenja internim aktom odredite ko puni i kojim redosledom, a po potrebi i mesečnu granicu kWh po osobi. Prednost možete dati službenim vozilima."
+     "p": "Kada struju plaća firma, internim aktom odredite ko puni i kojim redosledom, a po potrebi i mesečno ograničenje kWh po zaposlenom. Prednost možete dati službenim vozilima. Za privatne automobile takvo punjenje ima poreske posledice, opisane u nastavku."
     },
     {
-     "p": "Kod naknade po brojilu zaposleni jednom mesečno vraća firmi trošak izmerenih kWh. Koju cenu kWh primenjujete — prosečnu sa računa, sa svim naknadama, ili samo cenu energije — dogovorite sa knjigovođom. Upišite je u interni akt, da bi svako mogao da proveri obračun."
+     "p": "Kada zaposleni plaća po brojilu, jednom mesečno plaća izmerene kWh po prosečnoj ceni sa računa za isti period, bez marže. Prosečna cena je iznos računa podeljen ukupnim brojem kWh sa tog računa; pravilo upišite u interni akt, da bi svako mogao da proveri obračun."
     },
     {
-     "p": "Moguć je i mešoviti model: službena vozila se pune bez naknade, a privatni automobili zaposlenih uz naknadu po brojilu. Tada su potrebna odvojena mesta, jer brojilo meri mesto, a ne automobil; knjigovođa tako iz obračuna vidi trošak po nameni."
+     "p": "Moguć je i mešoviti model: službena vozila se pune o trošku firme, a privatni automobili zaposlenih uz plaćanje po brojilu. Tada je najjednostavnije odvojiti mesta, jer brojilo meri mesto, a ne automobil."
     },
     {
-     "p": "Ako je poslovni prostor u zakupu, a parking na brojilu zakupodavca, struju za punjenje plaća zakupodavac. Sa njim dogovorite kako vam je prefakturiše po MID brojilu."
+     "p": "Ako se parking napaja sa brojila zakupodavca, struju za punjenje plaća on i naplaćuje vam je uz zakupninu. Ako je obveznik PDV-a, ta struja ulazi u osnovicu za PDV kao sporedni trošak (čl. 17 st. 3 tač. 2 Zakona o PDV). Ako ste i vi u sistemu PDV-a, taj PDV odbijate kao prethodni porez. Pre radova od zakupodavca pribavite pisanu saglasnost u kojoj piše i čiji su punjači i kablovi kada zakup prestane."
     },
     {
-     "h2": "Šta proveriti sa knjigovođom i pravnikom pre ugradnje"
-    },
-    {
-     "p": "Poreska pitanja zavise od statusa firme i ugovora sa zaposlenima, pa ih pre donošenja internog akta rešite sa knjigovođom:"
-    },
-    {
-     "ul": [
-      "da li besplatno punjenje privatnog automobila zaposlenog ima posledice po porez na zarade i doprinose;",
-      "ako je firma obveznik PDV-a, da li obračunava PDV na naknadu od zaposlenih i na besplatno punjenje privatnih automobila (čl. 4 i 23 Zakona o PDV-u);",
-      "da li se naplata od zaposlenih evidentira preko fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji) i kako se u knjigama razdvajaju službena i privatna vozila;",
-      "ako je parking na brojilu zakupodavca, kako se obračunava PDV na struju koju on prefakturiše."
-     ]
-    },
-    {
-     "p": "Sa pravnikom proverite ova pitanja:"
-    },
-    {
-     "ul": [
-      "da li se naknada može obustaviti od zarade i uz kakvu saglasnost zaposlenog;",
-      "kako se naplata po kWh tretira po propisima o energetici i da li brojilo kojim obračunavate struju zaposlenima podleže overavanju;",
-      "ako koristite RFID kartice, kako se obrađuju podaci o tome ko je i kada punio;",
-      "ako je objekat u zakupu, ko daje saglasnost za radove i čiji su punjači i kablovi kada zakup prestane."
-     ]
+     "h2": "Porez, PDV i propisi: šta rešiti pre radova i naplate"
     },
     {
      "p": "Za postavljanje punjača izdaje se rešenje o odobrenju za izvođenje radova po čl. 145 Zakona o planiranju i izgradnji. To propisuje čl. 4 st. 2 tač. 35 Pravilnika o posebnoj vrsti objekata i posebnoj vrsti radova („Sl. glasnik RS“, br. 87/2023, 16/2024 i 16/2026)."
     },
     {
      "p": "Na proceni proveravamo šta to znači za vaš objekat, a konačno odlučuje nadležni organ opštine ili grada. Dajemo tehnički opis radova i dokumentaciju o izvedenim radovima, a rešenje pribavlja vlasnik objekta."
+    },
+    {
+     "p": "Zakon o porezu na dohodak građana zaradom smatra i primanja u naturi, uključujući pružanje pogodnosti (čl. 14 st. 1). Punjenje vozila se ne pominje ni među neoporezivim primanjima iz čl. 18, pa ga ne tretirajte kao neoporezivo."
+    },
+    {
+     "p": "Zato je najsigurnije da punjenje privatnog automobila zaposlenog o trošku firme tretirate kao zaradu u naturi. Tržišnu cenu kWh i njen izvor upišite u interni akt (čl. 14 st. 4 i 5), a kWh meri MID brojilo. Vrednost se preračunava u bruto iznos, pa firma na nju plaća porez od 10% (čl. 16) i doprinose kao na zaradu (čl. 13 Zakona o doprinosima za obavezno socijalno osiguranje). Ako zaposleni plaća manje od te cene, najsigurnije je razliku tretirati na isti način."
+    },
+    {
+     "p": "Za službeno vozilo koje zaposleni koristi i privatno, zakon tu pogodnost vrednuje posebno: 1% tržišne vrednosti vozila mesečno (čl. 14a)."
+    },
+    {
+     "p": "Firma u sistemu PDV-a koja može da odbije PDV na struju obračunava PDV i na struju kojom o svom trošku puni privatne automobile zaposlenih, kao da ju je prodala (čl. 4 st. 4 i 5 Zakona o PDV). Osnovica je nabavna cena te struje (čl. 18 st. 1)."
+    },
+    {
+     "p": "Kada zaposleni plaća po brojilu, firma u sistemu PDV-a naplaćuje prosečnu cenu kWh bez PDV-a, uvećanu za PDV od 20% (čl. 23 i 28). Firma van sistema PDV-a PDV ne obračunava, a prosečnu cenu izračunava iz ukupnog iznosa računa sa PDV-om."
+    },
+    {
+     "p": "Naplata od zaposlenog je promet na malo fizičkom licu, pa se evidentira preko elektronskog fiskalnog uređaja, nezavisno od načina plaćanja (čl. 3 i 4 Zakona o fiskalizaciji). Firma koja do sada nije imala promet na malo za to po pravilu mora da uvede fiskalni uređaj. Za obustavu od zarade potreban je pristanak zaposlenog (čl. 123 Zakona o radu), pa ga pribavite u pisanom obliku."
+    },
+    {
+     "p": [
+      "Za prodaju struje Zakon o energetici traži licencu (čl. 2 tač. 143, čl. 16 i 17), a brojilo po kome zaposleni plaća podleže zakonskoj kontroli (čl. 3 Zakona o metrologiji). Zato je najjednostavnije punjenje o trošku firme, uz porez i doprinose kao na zaradu u naturi. Plaćanje po kWh uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za njega potrebna licenca; detalji su u vodiču o ",
+      {
+       "a": "naplati punjenja na parkingu",
+       "href": "/naplata-punjenja-na-parkingu"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "Ako koristite RFID kartice, u internom aktu navedite koje podatke o punjenju čuvate i koliko dugo i o tome obavestite zaposlene."
     },
     {
      "h2": "Cena mesta i šta se računa posle procene"
@@ -186,7 +192,7 @@
    "h2": "Izvori",
    "items": [
     {
-     "title": "Zakon o planiranju i izgradnji, čl. 31 i 145",
+     "title": "Zakon o planiranju i izgradnji, čl. 145",
      "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
     },
     {
@@ -194,12 +200,32 @@
      "url": "https://www.paragraf.rs/propisi/pravilnik-posebne-vrste-objekata-radova-za-koje-nije-potrebno-pribavljati-akt.html"
     },
     {
-     "title": "Zakon o porezu na dodatu vrednost, čl. 4 i 23",
+     "title": "Zakon o porezu na dohodak građana (zaključno sa „Sl. glasnik RS“, br. 80/2026), čl. 14, 14a, 16 i 18",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_porezu_na_dohodak_gradjana.html"
+    },
+    {
+     "title": "Zakon o doprinosima za obavezno socijalno osiguranje (zaključno sa „Sl. glasnik RS“, br. 80/2026), čl. 13",
+     "url": "https://www.paragraf.rs/propisi_download/zakon-o-doprinosima-za-obavezno-socijalno-osiguranje.pdf"
+    },
+    {
+     "title": "Zakon o porezu na dodatu vrednost (zaključno sa „Sl. glasnik RS“, br. 80/2026), čl. 4, 17, 18, 23 i 28",
      "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dodatu-vrednost.html"
     },
     {
      "title": "Zakon o fiskalizaciji, čl. 3 i 4",
      "url": "https://www.paragraf.rs/propisi/zakon-o-fiskalizaciji-republike-srbije.html"
+    },
+    {
+     "title": "Zakon o radu, čl. 123",
+     "url": "https://www.pio.rs/sites/default/files/ZAKON%20O%20RADU.pdf"
+    },
+    {
+     "title": "Zakon o energetici (zaključno sa „Sl. glasnik RS“, br. 109/2025), čl. 2, 16 i 17",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_energetici.html"
+    },
+    {
+     "title": "Zakon o metrologiji („Sl. glasnik RS“, br. 15/2016), čl. 3",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_metrologiji.html"
     },
     {
      "title": "Elektrodistribucija Srbije: postupak priključenja van objedinjene procedure (promena snage)",
@@ -208,14 +234,6 @@
     {
      "title": "Agencija za energetiku Republike Srbije (AERS): regulacija cena — pitanja i odgovori",
      "url": "https://www.aers.rs/regulacija-cena-pitanja-i-odgovori"
-    },
-    {
-     "title": "EPS: osnovni pojmovi (odobrena snaga)",
-     "url": "https://www.eps.rs/lat/snabdevanje/Stranice/osnovni-pojmovi.aspx"
-    },
-    {
-     "title": "EPS: komercijalno snabdevanje (prekomerna snaga)",
-     "url": "https://www.eps.rs/lat/snabdevanje/Stranice/komercijalno-snabdevanje.aspx"
     },
     {
      "title": "Electrical Installation Guide (Schneider Electric): instalacija za punjenje vozila po IEC 60364-7-722:2018",
@@ -240,7 +258,7 @@
    "items": [
     {
      "title": "Punjenje službenog automobila kod kuće: kako firma meri i vraća trošak struje",
-     "text": "MID brojilo na adresi zaposlenog, mesečni obračun i pitanja za knjigovođu.",
+     "text": "MID brojilo na adresi zaposlenog i mesečni obračun troška struje.",
      "href": "/punjenje-sluzbenog-automobila-kod-kuce"
     },
     {

@@ -1,0 +1,280 @@
+{
+ "page": "brojilo-za-garazu-eds",
+ "slug": "/brojilo-za-garazu-eds",
+ "tone": "vi",
+ "kind": "article",
+ "seo": {
+  "title": "Separate meter for a garage: EDS or MID | Evolako",
+  "description": "When a separate EDS meter for a garage makes sense, what the request takes and costs, and how a MID meter measures charging with no new connection.",
+  "og_title": "Separate EDS meter for a garage: when it makes sense and how charging is measured without one",
+  "og_description": "A separate garage meter is a new metering point: an EDS decision, a connection cost and fixed monthly costs. Without it, a MID meter on the existing connection measures charging."
+ },
+ "hero": {
+  "kicker": "Guide for companies and buildings",
+  "h1": "Separate EDS meter for a garage: when it makes sense and how charging is measured without one",
+  "lead": "A separate Elektrodistribucija meter for a garage is a new metering point: it comes with a decision, a connection cost and fixed monthly costs, and the request can also be rejected. That is why in existing buildings it is often simpler to measure charging with a MID meter on the existing connection and to split the cost every month with no markup.",
+  "updated": "@auto"
+ },
+ "card": {
+  "title": "Separate EDS meter for a garage",
+  "text": "When a new metering point for a garage makes sense, what it costs and how a MID meter measures charging without it."
+ },
+ "sections": [
+  {
+   "type": "article",
+   "id": "tekst",
+   "blocks": [
+    {
+     "p": [
+      "This guide is for building managers, owners of garages for rent, hotels, companies and developers. Solutions for several spots on one connection, with prices per spot, are on the page about ",
+      {
+       "a": "chargers for garages and parking lots",
+       "href": "/punjaci-za-parking-garaze"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "A separate meter is a new metering point, not an add-on to the existing one"
+    },
+    {
+     "p": "The parts of the grid in a building up to the meter, including the meter itself, are owned by the distribution system operator (Law on Housing and Building Maintenance, Art. 11, para. 3). Everything behind the meter belongs to the individual or common parts of the building. That is why an electrician cannot install a new EDS meter on request: it is a new billing metering point, with its own supply contract and its own bill."
+    },
+    {
+     "p": "The Decree on the Conditions of Electricity Delivery and Supply provides for one meter for each apartment or business premises. It provides for a second meter in the same premises only for a separate installation of certain appliances through which EDS can manage their consumption (Art. 40). So for a hotel or company that is a single customer in its building, a second EDS meter just for chargers is not provided for, except in that case."
+    },
+    {
+     "p": "In a building with several owners, a garage, a parking space and a garage box can be separate units (Art. 3, item 8 of the Housing Law). Their own metering point requires a connection approval, which is issued by a decision (Art. 2, para. 1 of the Decree). An approval is also issued when the technical conditions of an existing connection change (Art. 15, para. 1)."
+    },
+    {
+     "h2": "What EDS checks and what the decision says"
+    },
+    {
+     "p": "EDS decides on separating installations in an already connected building in an administrative procedure, outside the unified procedure. The request is filed on the prescribed form, with the documents listed in the form and the republic administrative fee. Proof of ownership or of the right to use the building is also required (Art. 15, para. 3 of the Decree)."
+    },
+    {
+     "p": "According to EDS, the deadline for deciding on the request is 15 days under the Energy Law; it is a deadline for the decision, not for the works. When the conditions for connection are not met, for example when a required power facility is missing from the grid or property rights are unresolved, the request is dismissed or rejected."
+    },
+    {
+     "p": "In one case of separating installations, EDS explained that the meter cabinet had no room for another meter and the supply line was not sufficient for another user. So that connection was not standard, and the cost is calculated from the actual quantities of materials, works and services (N1, October 8, 2021)."
+    },
+    {
+     "p": "The decision sets out the technical conditions, the deadline and the total connection cost. Once it is final, you sign a contract with EDS, and the works start when you pay the cost. After the connection, you also sign a supply contract for the new metering point."
+    },
+    {
+     "h2": "What it costs: one-time and monthly costs"
+    },
+    {
+     "p": "The connection cost covers equipment, devices and materials, the works, and a share of grid development costs that depends on the approved power, according to the Energy Agency (AERS). EDS sets the costs in an act under the AERS methodology, and for standard connections once a year, no later than November 30 for the following year."
+    },
+    {
+     "p": "The exact amount is stated in the decision; before you apply, ask the competent EDS branch whether a standard connection is possible for a new metering point in your building."
+    },
+    {
+     "p": "A new metering point also has fixed monthly costs. Billed power, the fixed part of the bill that depends on the approved power, is paid every month, even with no consumption (AERS). Under guaranteed supply, the guaranteed supplier’s fee is also paid, in the same amount for each meter. The garage owner pays these costs for the whole month, even when the car charges only a few nights."
+    },
+    {
+     "p": "For a garage owner who is a private individual, it is not certain in advance which customer group the new metering point will be assigned to, and the kWh price depends on the group. The AERS methodology for guaranteed supply mentions garages only in the Household group, and only for lighting, and no group mentions vehicle charging. So before you apply, ask the supplier in writing which group it will be assigned to."
+    },
+    {
+     "h2": "Metering without a new connection: a MID meter on the existing connection"
+    },
+    {
+     "p": "The charger can also be connected to a metering point that already exists: the meter of the garage owner’s apartment, the building’s common consumption meter, or the meter of a hotel, a company or a garage for rent. A MID meter (compliant with the EU Measuring Instruments Directive) is installed at each spot and measures that spot’s kWh, while EDS still meters the total consumption on its own meter."
+    },
+    {
+     "p": [
+      "Then there is no EDS decision and no new fixed costs toward EDS, unless the chargers need more power. Load management measures the total consumption on the connection and gives the chargers only the spare capacity. When even that is not enough, the next step is a request for a power increase, described in the guide on ",
+      {
+       "a": "a building’s approved power and chargers",
+       "href": "/odobrena-snaga-zgrade-i-punjaci"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "On an apartment meter, charging adds to the apartment’s consumption, so some kWh can move into a more expensive zone. Under guaranteed supply, the green zone goes up to 350 kWh a month, the blue zone up to 1.200 kWh, and the red zone is above that (AERS methodology). A separate garage meter has its own zones, but also its own fixed costs."
+    },
+    {
+     "p": "With both a separate meter and a MID meter, in a building with several owners the cable from the meter cabinet to the garage usually runs through the common parts. Works on them require an authorization (Art. 12, para. 1, item 3 of the Housing Law). The residents’ assembly decides on placing chargers, cables and meters on the common parts (Art. 42, para. 1, item 16), so even a separate EDS meter does not replace its decision."
+    },
+    {
+     "h2": "Who pays whom for electricity by the MID meter"
+    },
+    {
+     "p": "With a MID meter on the existing connection, the electricity bill still goes to the customer at that metering point: the apartment owner, the residents’ association, the hotel or the company. The monthly statement by MID meter is not an invoice: the invoice or fiscal receipt to the user is issued by the customer at that metering point."
+    },
+    {
+     "p": "When the meter reading determines how much someone pays, the meter is subject to legal control (Art. 3 of the Law on Metrology). A compliant meter with the prescribed markings is not verified the first time. A directly connected meter is then verified every 12 years from its conformity assessment (Rulebook on Types of Measuring Instruments Subject to Legal Control, Arts. 3 and 5). It is submitted for verification by its owner or user (Art. 27 of the Law on Metrology)."
+    },
+    {
+     "p": [
+      "If the chargers are on the common consumption meter, the owners who use them pay the residents’ association for the electricity under the assembly’s decision, according to the bill for the same month. The procedure is described in the guide ",
+      {
+       "a": "who pays for charging electricity in a building garage",
+       "href": "/ko-placa-struju-za-punjenje-u-zgradi"
+      },
+      "."
+     ]
+    },
+    {
+     "p": [
+      "The Energy Law requires a license for selling electricity to customers (Art. 2, item 143, Arts. 16 and 17). So the safest approach for a hotel, a company, a car park or the owner of a garage for rent is to include charging in the price of the service — the stay, the parking or the rent — rather than charge per kWh. Introduce per-kWh billing of third parties only once AERS answers in writing whether it requires a license. Every payment by a private individual is recorded with a fiscal receipt (Arts. 3 and 4 of the Law on Fiscalization), and the details are in the guide on ",
+      {
+       "a": "billing for charging at a car park",
+       "href": "/naplata-punjenja-na-parkingu"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "How to choose: the two options compared"
+    },
+    {
+     "table": {
+      "head": [
+       "Item",
+       "Separate EDS meter",
+       "MID meter on the existing connection"
+      ],
+      "rows": [
+       [
+        "Procedure",
+        "Request to EDS, decision and fee",
+        "No EDS procedure, except for a power increase"
+       ],
+       [
+        "One-time",
+        "Connection cost under the decision, charger and installation",
+        "Package with a MID meter and installation"
+       ],
+       [
+        "Monthly, even without charging",
+        "Billed power and the meter’s fixed costs",
+        "No new costs toward EDS; the subscription is optional"
+       ],
+       [
+        "Electricity bill",
+        "Goes to the garage owner",
+        "To the customer at the existing metering point; the cost is split by MID meter"
+       ],
+       [
+        "Cable through the building’s common parts",
+        "Authorization and assembly decision",
+        "Authorization and assembly decision"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "A separate meter makes sense when the garage’s owner has no apartment in the building, when the bill should go directly to them, or when the garage needs its own approved power. The condition is that EDS approves the connection."
+    },
+    {
+     "p": "If the existing connection has enough power, a MID meter on it is faster and usually cheaper, because there is no EDS decision and no new fixed costs. In a new build, metering in the garage is easiest to settle before the building is connected, while the meter cabinets and cable routes are being designed."
+    },
+    {
+     "h2": "What to prepare for the assessment and what a spot costs"
+    },
+    {
+     "p": "For the assessment, prepare your latest electricity bill, photos of the meter cabinet and the distribution board, and the number of spots you want to equip. During the assessment, we check the approved power, the cable route and the space for meters, and propose a solution for your building. If you choose a separate meter, you will need proof of ownership of the garage for the request to EDS."
+    },
+    {
+     "p": "A spot with an 11 kW wallbox and a MID meter costs 104.000 RSD, and a spot with a reinforced socket and a MID meter 39.000 RSD. The price includes basic installation next to the distribution board: up to 2 m of cable, RCD protection and a circuit breaker; the cable to the spot and other works are priced after the assessment. For buildings, the ZGRADA package costs from 96.000 RSD per spot. Prices are final, no VAT: the sole proprietor is not VAT-registered."
+    },
+    {
+     "p": [
+      "Behind a separate EDS meter, a MID meter is not needed for billing, so an 11 kW wallbox costs from 94.000 RSD. You then file the request with EDS yourself and pay the connection cost to EDS under the decision. The on-site assessment costs 2.990 RSD and is credited toward the installation price, and you get an estimate for several spots in the ",
+      {
+       "a": "charger price calculator for garages",
+       "href": "/kalkulator-cene-punjaca?tip=garaza"
+      },
+      "."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "sources",
+   "id": "izvori",
+   "h2": "Sources",
+   "items": [
+    {
+     "title": "Decree on the Conditions of Electricity Delivery and Supply (Official Gazette of RS, Nos. 84/2023, 58/2025, 67/2025, 48/2026 and 81/2026), Arts. 2, 15 and 40",
+     "url": "https://www.paragraf.rs/propisi/uredba_o_uslovima_isporuke_i_snabdevanja_elektricnom_energijom.html"
+    },
+    {
+     "title": "Law on Housing and Building Maintenance (Official Gazette of RS, Nos. 104/2016 and 9/2020 — other law), Arts. 3, 11, 12 and 42",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html"
+    },
+    {
+     "title": "Energy Law (as amended up to Official Gazette of RS, No. 109/2025), Arts. 2, 16 and 17",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_energetici.html"
+    },
+    {
+     "title": "Law on Fiscalization, Arts. 3 and 4",
+     "url": "https://www.paragraf.rs/propisi/zakon-o-fiskalizaciji-republike-srbije.html"
+    },
+    {
+     "title": "Law on Metrology (Official Gazette of RS, No. 15/2016), Arts. 3 and 27",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_metrologiji.html"
+    },
+    {
+     "title": "Rulebook on Types of Measuring Instruments Subject to Legal Control (Official Gazette of RS, Nos. 37/2021 and 84/2022), Arts. 3 and 5 and the table of verification intervals",
+     "url": "https://www.paragraf.rs/propisi_download/pravilnik-o-vrstama-merila-koja-podlezu-zakonskoj-kontroli.pdf"
+    },
+    {
+     "title": "Elektrodistribucija Srbije: connection procedure outside the unified procedure (change of power, separation of installations)",
+     "url": "https://elektrodistribucija.rs/usluge/postupak-prikljucenja-na-dsee/postupak-prikljucenja-van-objedinjenoj"
+    },
+    {
+     "title": "Energy Agency of the Republic of Serbia (AERS): connection costs",
+     "url": "https://www.aers.rs/troskovi-prikljucenja"
+    },
+    {
+     "title": "Energy Agency of the Republic of Serbia (AERS): price regulation — questions and answers",
+     "url": "https://www.aers.rs/regulacija-cena-pitanja-i-odgovori"
+    },
+    {
+     "title": "AERS: Methodology for Setting the Guaranteed Supply Electricity Price, consolidated text (October 2026), customer groups and consumption zones",
+     "url": "https://www.aers.rs/media/FILES/Metodologije/Preciscen/2026-10-08%20metodologija%20GS%20EE%20sg-84-14-109-15-106-16-79-17-99-18-150-20-75-22-141-22-101-24,28-25,74-25,40-26.pdf"
+    },
+    {
+     "title": "N1: Elektrodistribucija’s answer on separating installations and the cost of a non-standard connection (October 8, 2021)",
+     "url": "https://n1info.rs/biznis/odgovor-edb-a-na-slucaj-brojila-od-10-000-evra/"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "cta",
+   "h2": "Evolako for garages and parking lots",
+   "text": "A MID meter at every spot, load management and a monthly statement per spot with a subscription. We work all over Serbia and reply to inquiries within 48h.",
+   "button": {
+    "label": "Chargers for garages and parking lots",
+    "href": "/punjaci-za-parking-garaze"
+   }
+  },
+  {
+   "type": "links",
+   "id": "srodni",
+   "h2": "Related guides",
+   "items": [
+    {
+     "title": "Who pays for charging electricity in a building garage: MID metering and statements with no markup",
+     "text": "Monthly statements by MID meter, the kWh price from the building’s bill and the assembly decision.",
+     "href": "/ko-placa-struju-za-punjenje-u-zgradi"
+    },
+    {
+     "title": "How much power a garage needs for 10, 20 or 50 chargers",
+     "text": "Load management, the overnight math and when a power increase is needed.",
+     "href": "/koliko-snage-treba-garazi-za-punjace"
+    },
+    {
+     "title": "New builds: how to prepare a garage for chargers",
+     "text": "A cable route and a box at every spot, a sub-panel with spare capacity and a MID meter for every charger.",
+     "href": "/novogradnja-garaza-spremna-za-punjace"
+    }
+   ]
+  }
+ ]
+}

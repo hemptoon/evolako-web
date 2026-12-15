@@ -1,0 +1,280 @@
+{
+ "page": "brojilo-za-garazu-eds",
+ "slug": "/brojilo-za-garazu-eds",
+ "tone": "vi",
+ "kind": "article",
+ "seo": {
+  "title": "Posebno brojilo za garažu: EDS ili MID | Evolako",
+  "description": "Kada ima smisla posebno brojilo EDS-a za garažu, šta traži zahtev i šta košta, i kako se punjenje meri MID brojilom bez novog priključka.",
+  "og_title": "Posebno brojilo EDS-a za garažu: kada ima smisla i kako se punjenje meri bez njega",
+  "og_description": "Posebno brojilo za garažu je novo merno mesto: rešenje EDS-a, trošak priključenja i mesečni fiksni troškovi. Bez njega punjenje meri MID brojilo na postojećem priključku."
+ },
+ "hero": {
+  "kicker": "Vodič za firme i zgrade",
+  "h1": "Posebno brojilo EDS-a za garažu: kada ima smisla i kako se punjenje meri bez njega",
+  "lead": "Posebno brojilo Elektrodistribucije za garažu je novo merno mesto: dobija se rešenjem, uz trošak priključenja i mesečne fiksne troškove, a zahtev može biti i odbijen. Zato je u postojećim objektima često jednostavnije da punjenje meri MID brojilo na postojećem priključku, a da se trošak svakog meseca raspodeli bez marže.",
+  "updated": "@auto"
+ },
+ "card": {
+  "title": "Posebno brojilo EDS-a za garažu",
+  "text": "Kada ima smisla novo merno mesto za garažu, šta košta i kako MID brojilo meri punjenje bez njega."
+ },
+ "sections": [
+  {
+   "type": "article",
+   "id": "tekst",
+   "blocks": [
+    {
+     "p": [
+      "Vodič je namenjen upravnicima zgrada, vlasnicima garaža za izdavanje, hotelima, firmama i investitorima. Rešenja za više mesta na jednom priključku, sa cenama po mestu, opisana su na stranici o ",
+      {
+       "a": "punjačima za garaže i parkinge",
+       "href": "/punjaci-za-parking-garaze"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Posebno brojilo je novo merno mesto, a ne dodatak postojećem"
+    },
+    {
+     "p": "Delovi mreže u zgradi do brojila, uključujući i samo brojilo, u svojini su operatora distributivnog sistema (Zakon o stanovanju i održavanju zgrada, čl. 11 st. 3). Sve iza brojila pripada posebnim ili zajedničkim delovima zgrade. Zato novo EDS brojilo ne ugrađuje električar po narudžbini: to je novo obračunsko merno mesto, sa svojim ugovorom o snabdevanju i svojim računom."
+    },
+    {
+     "p": "Uredba o uslovima isporuke i snabdevanja električnom energijom predviđa jedno brojilo za svaki stan ili poslovni prostor. Drugo brojilo u istim prostorijama predviđa samo za posebnu instalaciju određenih uređaja preko koje EDS može da upravlja potrošnjom (čl. 40). Za hotel ili firmu, koji su jedan kupac u svom objektu, drugo EDS brojilo samo za punjače zato nije predviđeno, osim u tom izuzetku."
+    },
+    {
+     "p": "U zgradi sa više vlasnika garaža, garažno mesto i garažni boks mogu biti posebni delovi (čl. 3 tač. 8 Zakona o stanovanju). Za njihovo posebno merno mesto potrebno je odobrenje za priključenje, koje se izdaje rešenjem (čl. 2 st. 1 Uredbe). Odobrenje se izdaje i kada se menjaju tehnički uslovi na postojećem priključku (čl. 15 st. 1)."
+    },
+    {
+     "h2": "Šta EDS proverava i šta piše u rešenju"
+    },
+    {
+     "p": "O razdvajanju instalacija u objektu koji je već priključen EDS odlučuje u upravnom postupku, van objedinjene procedure. Zahtev se podnosi na propisanom obrascu, uz dokumentaciju navedenu u obrascu i republičku administrativnu taksu. Potreban je i dokaz o pravu svojine, odnosno korišćenja objekta (čl. 15 st. 3 Uredbe)."
+    },
+    {
+     "p": "Prema EDS-u, rok za odlučivanje o zahtevu je 15 dana po Zakonu o energetici; to je rok za rešenje, a ne za radove. Kada nema uslova za priključenje, na primer kada u mreži nedostaje potreban elektroenergetski objekat ili imovinsko-pravni odnosi nisu rešeni, zahtev se odbacuje ili odbija."
+    },
+    {
+     "p": "U jednom slučaju razdvajanja instalacija EDS je objasnio da u mernom ormanu nema mesta za još jedno brojilo i da napojni vod nije dovoljan za još jednog korisnika. Zato taj priključak nije tipski, a trošak se računa po stvarnim količinama materijala, radova i usluga (N1, 8. oktobra 2021.)."
+    },
+    {
+     "p": "Rešenje sadrži tehničke uslove, rok i ukupan trošak priključenja. Kada postane pravnosnažno, sa EDS-om zaključujete ugovor, a radovi počinju kada platite trošak. Posle priključenja za novo merno mesto zaključujete i ugovor o snabdevanju."
+    },
+    {
+     "h2": "Koliko košta: jednokratni i mesečni troškovi"
+    },
+    {
+     "p": "Trošak priključenja obuhvata opremu, uređaje i materijal, izvođenje radova i deo troškova razvoja mreže, koji zavisi od odobrene snage, navodi Agencija za energetiku (AERS). Visinu troškova EDS utvrđuje aktom po metodologiji AERS-a, a za tipske priključke jednom godišnje, najkasnije do 30. novembra za narednu godinu."
+    },
+    {
+     "p": "Tačan iznos piše u rešenju; pre zahteva pitajte nadležni ogranak EDS-a da li je za novo merno mesto u vašem objektu moguć tipski priključak."
+    },
+    {
+     "p": "Novo merno mesto ima i stalne mesečne troškove. Obračunska snaga, fiksni deo računa koji zavisi od odobrene snage, plaća se svakog meseca, i kada nema potrošnje (AERS). Kod garantovanog snabdevanja plaća se i trošak garantovanog snabdevača, u istom iznosu za svako brojilo. Vlasnik garaže te troškove plaća ceo mesec, i kada automobil puni samo nekoliko noći."
+    },
+    {
+     "p": "Za vlasnika garaže koji je fizičko lice nije unapred sigurno u koju će grupu kupaca biti razvrstano novo merno mesto, a od grupe zavisi cena kWh. Metodologija AERS-a za garantovano snabdevanje garaže pominje samo u grupi Domaćinstvo, i to za osvetljavanje, a punjenje vozila ne pominje ni u jednoj grupi. Zato pre zahteva pismeno pitajte snabdevača u koju grupu će ga razvrstati."
+    },
+    {
+     "h2": "Merenje bez novog priključka: MID brojilo na postojećem priključku"
+    },
+    {
+     "p": "Punjač može da se priključi i na merno mesto koje već postoji: brojilo stana vlasnika garaže, brojilo zajedničke potrošnje zgrade ili brojilo hotela, firme ili garaže za izdavanje. Na svako mesto ugrađuje se MID brojilo (usaglašeno sa evropskom Direktivom o mernim instrumentima), koje meri kWh tog mesta, dok EDS i dalje meri ukupnu potrošnju na svom brojilu."
+    },
+    {
+     "p": [
+      "Tada nema rešenja EDS-a ni novih stalnih troškova prema EDS-u, osim ako punjačima treba više snage. Upravljanje snagom meri ukupnu potrošnju na priključku i punjačima daje samo slobodnu snagu. Kada ni to nije dovoljno, sledi zahtev za povećanje snage, opisan u vodiču o ",
+      {
+       "a": "odobrenoj snazi zgrade i punjačima",
+       "href": "/odobrena-snaga-zgrade-i-punjaci"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "Na brojilu stana punjenje se sabira sa potrošnjom stana, pa deo kWh može da pređe u skuplju zonu. Na garantovanom snabdevanju zelena zona ide do 350 kWh mesečno, plava do 1.200 kWh, a crvena je iznad toga (metodologija AERS-a). Posebno brojilo garaže ima svoje zone, ali i svoje fiksne troškove."
+    },
+    {
+     "p": "I kod posebnog brojila i kod MID brojila u zgradi sa više vlasnika kabl od mernog ormana do garaže obično prolazi kroz zajedničke delove. Za radove na njima potrebno je ovlašćenje (čl. 12 st. 1 tač. 3 Zakona o stanovanju). O postavljanju punjača, kablova i brojila na zajedničkim delovima odlučuje skupština (čl. 42 st. 1 tač. 16), pa ni posebno EDS brojilo ne zamenjuje njenu odluku."
+    },
+    {
+     "h2": "Ko kome plaća struju po MID brojilu"
+    },
+    {
+     "p": "Kod MID brojila na postojećem priključku račun za struju i dalje stiže kupcu na tom mernom mestu: vlasniku stana, stambenoj zajednici, hotelu ili firmi. Mesečni obračun po MID brojilu nije račun: račun, odnosno fiskalni račun korisniku izdaje kupac na tom mernom mestu."
+    },
+    {
+     "p": "Kada stanje brojila određuje koliko neko plaća, brojilo podleže zakonskoj kontroli (čl. 3 Zakona o metrologiji). Usaglašeno brojilo sa propisanim oznakama prvi put se ne overava. Brojilo sa direktnim priključenjem zatim se overava svakih 12 godina od ocenjivanja usaglašenosti (Pravilnik o vrstama merila koja podležu zakonskoj kontroli, čl. 3 i 5). Na overavanje ga podnosi vlasnik, odnosno korisnik (čl. 27 Zakona o metrologiji)."
+    },
+    {
+     "p": [
+      "Ako su punjači na brojilu zajedničke potrošnje, vlasnici koji ih koriste plaćaju struju stambenoj zajednici po odluci skupštine, prema računu za isti mesec. Postupak je opisan u vodiču ",
+      {
+       "a": "ko plaća struju za punjače u garaži zgrade",
+       "href": "/ko-placa-struju-za-punjenje-u-zgradi"
+      },
+      "."
+     ]
+    },
+    {
+     "p": [
+      "Za prodaju struje kupcima Zakon o energetici traži licencu (čl. 2 tač. 143, čl. 16 i 17). Zato je najsigurnije da hotel, firma, parking ili vlasnik garaže za izdavanje punjenje naplaćuje u ceni usluge — boravka, parkinga ili zakupa — a ne po kWh. Naplatu po kWh trećim licima uvedite tek kada AERS pismeno odgovori da li je za nju potrebna licenca. Svaka naplata fizičkom licu evidentira se fiskalnim računom (čl. 3 i 4 Zakona o fiskalizaciji), a detalji su u vodiču o ",
+      {
+       "a": "naplati punjenja na parkingu",
+       "href": "/naplata-punjenja-na-parkingu"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Kako da izaberete: poređenje dva rešenja"
+    },
+    {
+     "table": {
+      "head": [
+       "Stavka",
+       "Posebno brojilo EDS-a",
+       "MID brojilo na postojećem priključku"
+      ],
+      "rows": [
+       [
+        "Postupak",
+        "Zahtev EDS-u, rešenje i taksa",
+        "Bez postupka kod EDS-a, osim za povećanje snage"
+       ],
+       [
+        "Jednokratno",
+        "Trošak priključenja iz rešenja, punjač i ugradnja",
+        "Paket sa MID brojilom i ugradnja"
+       ],
+       [
+        "Mesečno, i bez punjenja",
+        "Obračunska snaga i fiksni troškovi brojila",
+        "Nema novih troškova prema EDS-u; pretplata je opciona"
+       ],
+       [
+        "Račun za struju",
+        "Stiže vlasniku garaže",
+        "Kupcu na postojećem mernom mestu; trošak se deli po MID brojilu"
+       ],
+       [
+        "Kabl kroz zajedničke delove zgrade",
+        "Ovlašćenje i odluka skupštine",
+        "Ovlašćenje i odluka skupštine"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Posebno brojilo ima smisla kada garaža ima vlasnika bez stana u zgradi, kada račun treba da stiže direktno njemu ili kada garaža treba svoju odobrenu snagu. Uslov je da EDS odobri priključenje."
+    },
+    {
+     "p": "Ako postojeći priključak ima dovoljno snage, MID brojilo na njemu je brže i obično jeftinije, jer nema rešenja EDS-a ni novih stalnih troškova. U novogradnji način merenja u garaži najlakše je rešiti pre priključenja zgrade, dok se projektuju merni ormani i trase kablova."
+    },
+    {
+     "h2": "Šta pripremiti za procenu i koliko košta mesto"
+    },
+    {
+     "p": "Za procenu pripremite poslednji račun za struju, fotografije mernog ormana i razvodne table i broj mesta koja želite da opremite. Na proceni proveravamo odobrenu snagu, trasu kabla i prostor za brojila i predlažemo rešenje za vaš objekat. Ako izaberete posebno brojilo, za zahtev EDS-u trebaće vam dokaz o vlasništvu garaže."
+    },
+    {
+     "p": "Mesto sa wallboxom 11 kW i MID brojilom košta 104.000 RSD, a mesto sa pojačanom utičnicom i MID brojilom 39.000 RSD. U cenu ulazi osnovna ugradnja pored razvodne table: do 2 m kabla, FID zaštita i automat; kabl do mesta i ostali radovi računaju se posle procene. Za zgrade paket ZGRADA košta od 96.000 RSD po mestu. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
+    },
+    {
+     "p": [
+      "Iza posebnog brojila EDS-a MID brojilo nije potrebno za obračun, pa wallbox 11 kW košta od 94.000 RSD. Zahtev EDS-u tada podnosite vi, a trošak priključenja plaćate EDS-u po rešenju. Procena na licu mesta košta 2.990 RSD i uračunava se u cenu ugradnje, a okvirnu cenu za više mesta dobijate u ",
+      {
+       "a": "kalkulatoru cene punjača za garaže",
+       "href": "/kalkulator-cene-punjaca?tip=garaza"
+      },
+      "."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "sources",
+   "id": "izvori",
+   "h2": "Izvori",
+   "items": [
+    {
+     "title": "Uredba o uslovima isporuke i snabdevanja električnom energijom („Sl. glasnik RS“, br. 84/2023, 58/2025, 67/2025, 48/2026 i 81/2026), čl. 2, 15 i 40",
+     "url": "https://www.paragraf.rs/propisi/uredba_o_uslovima_isporuke_i_snabdevanja_elektricnom_energijom.html"
+    },
+    {
+     "title": "Zakon o stanovanju i održavanju zgrada („Sl. glasnik RS“, br. 104/2016 i 9/2020 — dr. zakon), čl. 3, 11, 12 i 42",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html"
+    },
+    {
+     "title": "Zakon o energetici (zaključno sa „Sl. glasnik RS“, br. 109/2025), čl. 2, 16 i 17",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_energetici.html"
+    },
+    {
+     "title": "Zakon o fiskalizaciji, čl. 3 i 4",
+     "url": "https://www.paragraf.rs/propisi/zakon-o-fiskalizaciji-republike-srbije.html"
+    },
+    {
+     "title": "Zakon o metrologiji („Sl. glasnik RS“, br. 15/2016), čl. 3 i 27",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_metrologiji.html"
+    },
+    {
+     "title": "Pravilnik o vrstama merila koja podležu zakonskoj kontroli („Sl. glasnik RS“, br. 37/2021 i 84/2022), čl. 3 i 5 i tabela intervala overavanja",
+     "url": "https://www.paragraf.rs/propisi_download/pravilnik-o-vrstama-merila-koja-podlezu-zakonskoj-kontroli.pdf"
+    },
+    {
+     "title": "Elektrodistribucija Srbije: postupak priključenja van objedinjene procedure (promena snage, razdvajanje instalacija)",
+     "url": "https://elektrodistribucija.rs/usluge/postupak-prikljucenja-na-dsee/postupak-prikljucenja-van-objedinjenoj"
+    },
+    {
+     "title": "Agencija za energetiku Republike Srbije (AERS): troškovi priključenja",
+     "url": "https://www.aers.rs/troskovi-prikljucenja"
+    },
+    {
+     "title": "Agencija za energetiku Republike Srbije (AERS): regulacija cena — pitanja i odgovori",
+     "url": "https://www.aers.rs/regulacija-cena-pitanja-i-odgovori"
+    },
+    {
+     "title": "AERS: Metodologija za određivanje cene električne energije za garantovano snabdevanje, prečišćen tekst (oktobar 2026.), grupe kupaca i zone potrošnje",
+     "url": "https://www.aers.rs/media/FILES/Metodologije/Preciscen/2026-10-08%20metodologija%20GS%20EE%20sg-84-14-109-15-106-16-79-17-99-18-150-20-75-22-141-22-101-24,28-25,74-25,40-26.pdf"
+    },
+    {
+     "title": "N1: odgovor Elektrodistribucije o razdvajanju instalacija i ceni priključka koji nije tipski (8. oktobra 2021.)",
+     "url": "https://n1info.rs/biznis/odgovor-edb-a-na-slucaj-brojila-od-10-000-evra/"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "cta",
+   "h2": "Evolako za garaže i parkinge",
+   "text": "MID brojilo na svakom mestu, upravljanje snagom i mesečni obračun po mestu uz pretplatu. Radimo u celoj Srbiji, a na upit odgovaramo u roku od 48h.",
+   "button": {
+    "label": "Punjači za garaže i parkinge",
+    "href": "/punjaci-za-parking-garaze"
+   }
+  },
+  {
+   "type": "links",
+   "id": "srodni",
+   "h2": "Srodni vodiči",
+   "items": [
+    {
+     "title": "Ko plaća struju za punjače u garaži zgrade: MID merenje i obračun bez marže",
+     "text": "Mesečni obračun po MID brojilu, cena kWh sa računa zgrade i odluka skupštine.",
+     "href": "/ko-placa-struju-za-punjenje-u-zgradi"
+    },
+    {
+     "title": "Koliko snage treba garaži za 10, 20 ili 50 punjača",
+     "text": "Upravljanje snagom, noćna računica i kada je potrebno povećanje snage.",
+     "href": "/koliko-snage-treba-garazi-za-punjace"
+    },
+    {
+     "title": "Novogradnja: kako pripremiti garažu za punjače",
+     "text": "Trasa i kutije do svakog mesta, podtabla sa rezervom i MID brojilo uz svaki punjač.",
+     "href": "/novogradnja-garaza-spremna-za-punjace"
+    }
+   ]
+  }
+ ]
+}
