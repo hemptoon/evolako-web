@@ -98,7 +98,7 @@
      "p": "Publicly accessible spots usually get wallboxes with a Type 2 socket, to give less chance for damage. If your garage is open, that speaks for the socket: you carry the cable with you or check whether the wallbox can lock it."
     },
     {
-     "p": "In a closed box or a garage with controlled entry, a fixed cable is the simpler choice. Before mounting it on a shared part of the building, ask a lawyer whether you need a decision of the residents' assembly and who is responsible for equipment in a shared area."
+     "p": "In a closed box or a garage with controlled entry, a fixed cable is the simpler choice. A device or a cable on a shared part of the building needs a decision of the residents' assembly (Article 42, paragraph 1, item 16 of the Law on Housing and Building Maintenance). Have the decision also state who maintains the equipment and who is liable for damage it causes."
     },
     {
      "h2": "How to decide"
@@ -162,6 +162,10 @@
     {
      "title": "DrivingElectric — tethered or untethered home charger, August 20, 2024",
      "url": "https://www.drivingelectric.com/your-questions-answered/915/tethered-or-untethered-home-charger"
+    },
+    {
+     "title": "Law on Housing and Building Maintenance (Official Gazette RS 104/2016 and 9/2020), Art. 42",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html"
     }
    ]
   },

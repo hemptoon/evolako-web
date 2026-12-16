@@ -98,7 +98,7 @@
      "p": "Na javno dostupnim mestima uglavnom se postavljaju wallboxi sa Type 2 utičnicom, da bi bilo manje prilike za oštećenje. Ako je tvoja garaža otvorena, to govori u korist utičnice: kabl nosiš sa sobom ili proveri da li ga wallbox može zaključati."
     },
     {
-     "p": "U zatvorenom boksu ili garaži sa kontrolisanim ulazom fiksni kabl je jednostavnije rešenje. Pre montaže na zajedničkom delu zgrade pitaj pravnika da li ti treba odluka skupštine stambene zajednice i ko odgovara za opremu na zajedničkom prostoru."
+     "p": "U zatvorenom boksu ili garaži sa kontrolisanim ulazom fiksni kabl je jednostavnije rešenje. Za uređaj ili kabl na zajedničkom delu zgrade treba ti odluka skupštine stambene zajednice (član 42, stav 1, tačka 16 Zakona o stanovanju i održavanju zgrada). U odluku upiši i ko održava opremu i ko odgovara za štetu od nje."
     },
     {
      "h2": "Kako da odlučiš"
@@ -162,6 +162,10 @@
     {
      "title": "DrivingElectric — kućni punjač sa kablom ili bez kabla, 20.08.2024.",
      "url": "https://www.drivingelectric.com/your-questions-answered/915/tethered-or-untethered-home-charger"
+    },
+    {
+     "title": "Zakon o stanovanju i održavanju zgrada („Sl. glasnik RS“, br. 104/2016 i 9/2020), čl. 42",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html"
     }
    ]
   },
