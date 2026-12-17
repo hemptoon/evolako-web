@@ -497,6 +497,8 @@ main{display:block;min-height:50vh}
 .choice .t b{font-weight:600}
 .choice .t span{font-size:14px;color:var(--ink-2)}
 .choice .p{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.choice.acc label{padding:11px 14px}
+.choice .acc-p{margin:-4px 0 2px;font-size:14px;color:var(--ink-2)}
 .buy-ctas{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
 .buy-ctas .btn{min-height:54px;font-size:17px}
 .reassure{display:grid;gap:12px;padding:18px;border-radius:16px;background:var(--mist)}

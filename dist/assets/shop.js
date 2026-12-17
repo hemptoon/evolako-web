@@ -41,10 +41,10 @@
     var n = cart().reduce(function (a, l) { return a + (l.q || 1); }, 0);
     $$('[data-cart-count]').forEach(function (el) { el.textContent = n; el.setAttribute('data-n', n); });
   }
-  function addToCart(id, inst, fast, g4) {
-    var c = cart(), found = null;
-    c.forEach(function (l) { if (l.id === id && !!l.i === !!inst && !!l.f === !!fast && !!l.g === !!g4) found = l; });
-    if (found) found.q = Math.min(20, (found.q || 1) + 1); else c.push({ id: id, q: 1, i: !!inst, f: !!fast, g: !!g4 });
+  function addToCart(id, inst, fast, g4, acc) {
+    var c = cart(), found = null, ak = (acc || []).join(',');
+    c.forEach(function (l) { if (l.id === id && !!l.i === !!inst && !!l.f === !!fast && !!l.g === !!g4 && (l.a || []).join(',') === ak) found = l; });
+    if (found) found.q = Math.min(20, (found.q || 1) + 1); else { var nl = { id: id, q: 1, i: !!inst, f: !!fast, g: !!g4 }; if (ak) nl.a = acc; c.push(nl); }
     setCart(c);
     showToast('<span>' + esc(T.toast_added) + '</span><a href="' + D.urls.cart + '">' + esc(T.toast_view) + '</a>');
   }
@@ -52,14 +52,15 @@
     var b = ev.target.closest('[data-add]');
     if (!b) return;
     ev.preventDefault();
-    var inst = false, fast = false, g4 = false;
-    var form = b.closest('[data-buy]');
+    var inst = false, fast = false, g4 = false, acc = [];
+    var form = b.closest('[data-buy]') || (b.closest('.sticky-buy') ? $('[data-buy]') : null);
     if (form) {
       var r = form.querySelector('input[name="opt"]:checked'); inst = !!(r && r.value === 'inst');
       var sr = form.querySelector('input[name="src"]:checked'); fast = !!(sr && sr.value === 'fast');
       var g = form.querySelector('input[name="g4"]'); g4 = !!(g && g.checked);
+      $$('input[name="acc"]:checked', form).forEach(function (x) { acc.push(x.value); });
     }
-    addToCart(b.getAttribute('data-add'), inst, fast, g4);
+    addToCart(b.getAttribute('data-add'), inst, fast, g4, acc);
   });
   renderCount();
 
@@ -449,11 +450,13 @@
       if (!out || !base) return;
       var sr = $('input[name="src"]:checked', buy), g = $('input[name="g4"]', buy), o = $('input[name="opt"]:checked', buy);
       var v = (sr && sr.value === 'fast' && fastP ? fastP : base) + (g && g.checked ? g4P : 0);
+      $$('input[name="acc"]:checked', buy).forEach(function (x) { v += +x.getAttribute('data-p') || 0; });
       var inst = o && o.value === 'inst';
       out.textContent = inst ? T.from + ' ' + fmt(v + 24000) : fmt(v);
       var bp = $('[data-boxp]', buy); if (bp) bp.textContent = fmt(v);
+      var spp = $('.sticky-buy .price'); if (spp && !$('small', spp)) spp.textContent = inst ? T.from + ' ' + fmt(v + 24000) : fmt(v);
     }
-    $$('input[name="opt"], input[name="src"], input[name="g4"]', buy).forEach(function (r) { r.addEventListener('change', updTotal); });
+    $$('input[name="opt"], input[name="src"], input[name="g4"], input[name="acc"]', buy).forEach(function (r) { r.addEventListener('change', updTotal); });
     var sticky = $('.sticky-buy');
     if (sticky && 'IntersectionObserver' in window) {
       new IntersectionObserver(function (es) { es.forEach(function (e) { sticky.classList.toggle('show', !e.isIntersecting); }); }, { threshold: 0 }).observe($('.buy-ctas', buy));
@@ -494,7 +497,7 @@
       var data = {}; new FormData(f).forEach(function (v, k) { data[k] = v; });
       data.page = location.pathname; data.lang = LANG;
       if (f.getAttribute('data-form') === 'cart') {
-        data.stavke = cart().map(function (l) { var p = BY[l.id]; return (p ? p.name : l.id) + ' × ' + (l.q || 1) + (l.f ? ' + brža isporuka' : '') + (l.g ? ' + 4G modem' : '') + (l.i ? ' + ugradnja' : ''); }).join('; ');
+        data.stavke = cart().map(function (l) { var p = BY[l.id]; return (p ? p.name : l.id) + ' × ' + (l.q || 1) + (l.f ? ' + brža isporuka' : '') + (l.g ? ' + 4G modem' : '') + (l.a || []).map(function (k) { return ' + ' + (p && p.acc && p.acc[k] ? p.acc[k].n : k); }).join('') + (l.i ? ' + ugradnja' : ''); }).join('; ');
       }
       function done() {
         f.hidden = true;
@@ -521,8 +524,11 @@
     lines.innerHTML = c.map(function (l, i) {
       var p = BY[l.id], q = l.q || 1;
       var unit = p.price ? ((l.f && p.fast ? p.fast : p.price) + (l.g && p.g4 ? p.g4 : 0)) : 0;
+      var accs = (l.a || []).filter(function (k) { return p.acc && p.acc[k]; });
+      accs.forEach(function (k) { unit += p.acc[k].p; });
       if (p.price) goods += unit * q; else unknown = true;
-      var extra = (l.f && p.fast ? '<p class="meta">+ ' + esc(T.line_fast) + '</p>' : '') + (l.g && p.g4 ? '<p class="meta">+ ' + esc(T.line_g4) + '</p>' : '');
+      var extra = (l.f && p.fast ? '<p class="meta">+ ' + esc(T.line_fast) + '</p>' : '') + (l.g && p.g4 ? '<p class="meta">+ ' + esc(T.line_g4) + '</p>' : '') +
+        accs.map(function (k) { return '<p class="meta">+ ' + esc(p.acc[k].n) + '</p>'; }).join('');
       if (l.i) inst += 24000 * q;
       var instRow = p.cat === 'kucni' ? '<label class="inst"><input type="checkbox" data-li="' + i + '"' + (l.i ? ' checked' : '') + '> ' + esc(T.line_inst) + '</label>' : '';
       return '<div class="line"><a class="stage" href="' + p.url + '" tabindex="-1" aria-hidden="true">' + ill(p) + '</a><div><h3><a href="' + p.url + '">' + esc(p.name) + '</a></h3><p class="meta">' + esc(l.f && p.fast ? '' : p.lead) + '</p>' + extra +
