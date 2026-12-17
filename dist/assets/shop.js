@@ -397,15 +397,15 @@
     strip.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); go(i + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(i - 1); } });
 
     // full-screen view: arrows, Esc, click to zoom 2x and move the mouse to look around
-    var lb = null, lbImg, lbCnt, zoomed = false;
+    var lb = null, lbImg, lbCnt, lbTag, zoomed = false;
     function openLb() {
       if (!lb) {
         lb = document.createElement('div'); lb.className = 'lightbox'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true');
-        lb.innerHTML = '<div class="lb-stage"><img alt=""></div>' +
+        lb.innerHTML = '<div class="lb-stage"><img alt=""></div><span class="lb-tag" hidden></span>' +
           '<button class="lb-btn lb-close" type="button" aria-label="' + esc(pg.getAttribute('data-lb-close')) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>' +
           (n > 1 ? '<button class="lb-btn lb-prev" type="button" aria-label="' + esc(pg.getAttribute('data-lb-prev')) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="lb-btn lb-next" type="button" aria-label="' + esc(pg.getAttribute('data-lb-next')) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="lb-count"></span>' : '');
         document.body.appendChild(lb);
-        lbImg = $('img', lb); lbCnt = $('.lb-count', lb);
+        lbImg = $('img', lb); lbCnt = $('.lb-count', lb); lbTag = $('.lb-tag', lb);
         lb.addEventListener('click', function (e) {
           if (e.target.closest('.lb-close')) return closeLb();
           if (e.target.closest('.lb-prev')) return lbGo(i - 1);
@@ -422,7 +422,12 @@
       document.addEventListener('keydown', lbKey); $('.lb-close', lb).focus();
     }
     function pan(e) { var r = lbImg.getBoundingClientRect(); lbImg.style.transformOrigin = ((e.clientX - r.left) / r.width * 100) + '% ' + ((e.clientY - r.top) / r.height * 100) + '%'; }
-    function lbShow() { var im = $('img', slides[i]); lbImg.src = im.getAttribute('data-full') || im.src; lbImg.alt = im.alt; zoomed = false; lb.classList.remove('zoomed'); if (lbCnt) lbCnt.textContent = (i + 1) + ' / ' + n; }
+    function lbShow() {
+      var im = $('img', slides[i]), tag = slides[i].getAttribute('data-tag') || '';   // «Ilustracija» on our own pictures of the product in a setting
+      lbImg.src = im.getAttribute('data-full') || im.src; lbImg.alt = im.alt; zoomed = false; lb.classList.remove('zoomed');
+      lbTag.textContent = tag; lbTag.hidden = !tag;
+      if (lbCnt) lbCnt.textContent = (i + 1) + ' / ' + n;
+    }
     function lbGo(k) { i = (k + n) % n; lbShow(); go(i, false); }
     function lbKey(e) { if (e.key === 'Escape') closeLb(); else if (e.key === 'ArrowRight') lbGo(i + 1); else if (e.key === 'ArrowLeft') lbGo(i - 1); }
     function closeLb() { lb.classList.remove('open'); document.documentElement.style.overflow = ''; document.removeEventListener('keydown', lbKey); var z = $('[data-zoom]', pg); if (z) z.focus(); }
