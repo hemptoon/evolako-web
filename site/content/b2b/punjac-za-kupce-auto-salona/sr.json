@@ -1,0 +1,277 @@
+{
+ "page": "punjac-za-kupce-auto-salona",
+ "slug": "/punjac-za-kupce-auto-salona",
+ "tone": "vi",
+ "kind": "article",
+ "seo": {
+  "title": "Kućni punjač za kupce auto salona | Evolako",
+  "description": "Šta prodavac pita kupca iz zgrade, koje cene punjača može da kaže, šta zavisi od kupca i EDS-a i zašto subvencija za auto ne pokriva punjač.",
+  "og_title": "Kupci električnih automobila i kućni punjač: šta auto salon može da odgovori",
+  "og_description": "Pet pitanja za kupca koji živi u stanu, javne cene paketa, zahtev Elektrodistribuciji, odluka skupštine i prosleđivanje kontakta uz pristanak kupca."
+ },
+ "hero": {
+  "kicker": "Vodič za firme i zgrade",
+  "h1": "Kupci električnih automobila i kućni punjač: šta auto salon može da odgovori",
+  "lead": "Kada kupac pita gde će puniti auto, salon ne mora da izvodi radove: dovoljno je pet pitanja, javne cene paketa i kontakt instalatera za procenu, ponudu i ugradnju. Kupcu iz stambene zgrade treba reći i šta zavisi od njega i od zgrade: zahtev Elektrodistribuciji i odluka skupštine.",
+  "updated": "@auto"
+ },
+ "card": {
+  "title": "Kupci električnih automobila i kućni punjač",
+  "text": "Pet pitanja za kupca iz zgrade, javne cene punjača i šta zavisi od kupca, zgrade i Elektrodistribucije."
+ },
+ "sections": [
+  {
+   "type": "article",
+   "id": "tekst",
+   "blocks": [
+    {
+     "p": [
+      "Vodič je za prodavce i menadžere auto salona koji prodaju električne automobile. Kako izgleda saradnja salona i instalatera i koje su cene za kupca, opisano je na stranici o ",
+      {
+       "a": "punjačima za auto salone",
+       "href": "/punjaci-za-auto-salone"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Pet pitanja koja prodavac postavlja kupcu"
+    },
+    {
+     "p": "Odgovori pokazuju da li je ugradnja posao od jednog radnog dana ili su potrebni i saglasnost vlasnika ili odluka skupštine."
+    },
+    {
+     "ul": [
+      "Gde auto stoji noću i čije je to mesto: kuća, garaža ili boks kupca, iznajmljeno mesto, mesto u zajedničkoj garaži zgrade ili otvoreni parking.",
+      "Sa kog brojila bi punjač dobijao struju: stana kupca ili zajedničke potrošnje zgrade.",
+      "Kolika je odobrena snaga: piše u odobrenju za priključenje i na računu za struju.",
+      "Ko upravlja zgradom: da li postoji upravnik i da li skupština stambene zajednice redovno zaseda.",
+      "Koji auto kupac uzima i koliko vozi dnevno: od punjača u vozilu i dnevne vožnje zavisi da li je dovoljna utičnica ili treba wallbox."
+     ]
+    },
+    {
+     "p": "Odgovore zabeležite uz upit, a fotografije poslednjeg računa za struju i razvodne table neka kupac pošalje direktno nama, jer su na računu njegovi lični podaci."
+    },
+    {
+     "h2": "Cene i rokovi koje kupac može da čuje već u salonu"
+    },
+    {
+     "p": "Paket START, pojačana utičnica sa MID brojilom, daje 2,3–3,7 kW, do oko 180 km dometa preko noći. To je nova industrijska utičnica sa sopstvenim automatom i FID zaštitom, a auto se puni kablom-punjačem koji ide uz njega, bez produžnog kabla."
+    },
+    {
+     "p": "Wallbox 11 kW traži trofazni priključak. Auto koji prima 11 kW na njemu preko noći napuni i praznu bateriju, a auto sa slabijim punjačem u vozilu puni se sporije."
+    },
+    {
+     "table": {
+      "head": [
+       "Odakle punjač dobija struju",
+       "Cena",
+       "Paket"
+      ],
+      "rows": [
+       [
+        "Brojilo stana kupca",
+        "39.000 RSD ili od 94.000 RSD",
+        "START ili WALLBOX 11 kW; MID brojilo uz wallbox nije obavezno"
+       ],
+       [
+        "Brojilo zajedničke potrošnje ili tuđe brojilo",
+        "39.000 RSD ili 104.000 RSD",
+        "START ili WALLBOX 11 kW sa MID brojilom"
+       ],
+       [
+        "Više stanara u istoj garaži",
+        "od 96.000 RSD po mestu",
+        "ZGRADA: zajednička linija i MID brojilo na svakom mestu"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "U cenu ulazi osnovna ugradnja pored razvodne table: do 2 m kabla, FID zaštita i automat. Kabl do mesta, kanalice, prolaz kroz zid ili novu tablu računamo na proceni, pre početka radova, pa je u garaži zgrade cena često viša od cene paketa. Procena na licu mesta košta 2.990 RSD i uračunava se u cenu ugradnje. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
+    },
+    {
+     "p": "Na otvorenom parkingu punjač ide na stub, a kabl po zidu, ogradi ili kroz kanal; iskop i vraćanje asfalta nisu u ceni. Ako kupac mesto iznajmljuje, potrebna je pisana saglasnost vlasnika: šablon dajemo mi, a ceo postupak obično traje 1–2 nedelje."
+    },
+    {
+     "p": "Ugradnju jednog mesta licencirani električar završava za jedan radni dan, a garancija na opremu je 2 godine. Ako kabl prolazi kroz zajedničke delove zgrade, postupak sa odlukom skupštine obično traje 4–10 nedelja, a povećanje snage ide posebno, kod Elektrodistribucije. Zato je dobro da kupac krene pre isporuke automobila."
+    },
+    {
+     "h2": "Snaga stana i zahtev Elektrodistribuciji: to rešava kupac"
+    },
+    {
+     "p": "Kada podatka o odobrenoj snazi nema, za trofazni priključak sa direktnim merenjem smatra se da je odobreno 17,25 kW (čl. 18 Uredbe o uslovima isporuke i snabdevanja električnom energijom). Najmanja odobrena snaga trofaznog priključka može da bude 11,04 kW (čl. 19). Na takvom priključku wallbox na punoj snazi uzima gotovo svu snagu stana."
+    },
+    {
+     "p": "Na proceni merimo opterećenje i struju wallboxa podešavamo prema snazi priključka na koji ide, da ne izbija osigurače. Dinamičko upravljanje snagom, koje prati ostalu potrošnju, ima WALLBOX PREMIUM sa PowerBoost brojilom, za 195.000 RSD."
+    },
+    {
+     "p": "Ako snage nema dovoljno, zahtev za povećanje odobrene snage podnosi kupac: ne podnosimo ga mi, a ni salon. Prema AERS-u, zahtev podnosi onaj na čije ime glasi odobrenje za priključenje, a kod domaćinstva je to lice na čije ime glasi račun."
+    },
+    {
+     "p": "Za brojilo zajedničke potrošnje to je po pravilu stambena zajednica. Zastupa je upravnik, koji izvršava odluke skupštine (čl. 50 tač. 1 i 7 Zakona o stanovanju i održavanju zgrada), pa zahtev ide tek posle odluke."
+    },
+    {
+     "p": "Zahtev se podnosi nadležnom ogranku Elektrodistribucije Srbije na obrascu „Zahtev za izdavanje odobrenja za priključenje za promenu snage“, uz republičku administrativnu taksu. Prema EDS-u, rok za odlučivanje o zahtevu je 15 dana po Zakonu o energetici, ali to je rok za odluku, a ne za radove."
+    },
+    {
+     "p": "Trošak povećanja kupac plaća Elektrodistribuciji; u ponudi ga navodimo posebnom stavkom, bez naše marže. Veća odobrena snaga znači i veću obračunsku snagu, koja se plaća i u mesecima bez potrošnje."
+    },
+    {
+     "p": [
+      "Posebno brojilo samo za garažu je novo merno mesto, sa rešenjem i stalnim mesečnim troškovima, što objašnjava vodič o ",
+      {
+       "a": "posebnom brojilu EDS-a za garažu",
+       "href": "/brojilo-za-garazu-eds"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Garaža zgrade: odluku donosi skupština, a šablone dajemo mi"
+    },
+    {
+     "p": "Garažno mesto ili boks može biti poseban deo zgrade (čl. 3 tač. 8 Zakona o stanovanju i održavanju zgrada). Na njemu vlasnik isključivo vrši svojinska ovlašćenja (čl. 12 st. 1 tač. 1). U zajedničke delove, kroz koje obično ide kabl od brojila, ne sme da zadire bez dobijenog ovlašćenja (čl. 12 st. 1 tač. 3)."
+    },
+    {
+     "p": "Ako kupac samo koristi mesto u garaži koja je u suvlasništvu, za poslove preko redovnog upravljanja potrebna je saglasnost svih suvlasnika (čl. 15 Zakona o osnovama svojinskopravnih odnosa). Propis ne kaže gde spada punjač, pa je najsigurnije pribaviti pisanu saglasnost svih suvlasnika garaže."
+    },
+    {
+     "p": "O postavljanju stvari na zajedničkim delovima i o naknadi koju plaćaju vlasnici tih stvari odlučuje skupština (čl. 42 st. 1 tač. 16). Dovoljna je obična većina glasova prisutnih, uz kvorum od većine ukupnog broja glasova (čl. 44 st. 1 i čl. 45 st. 1). Na ponovljenoj sednici kvorum je trećina (čl. 45 st. 3)."
+    },
+    {
+     "p": "Ako predlog kupcu daje i isključivo korišćenje mesta u zajedničkoj garaži, računajte na 2/3 ukupnog broja glasova, kao za raspolaganje zajedničkim delovima (čl. 44 st. 2). Odluka doneta sa 2/3 ukupnog broja glasova važi u oba slučaja."
+    },
+    {
+     "p": [
+      "Sednicu zakazuje upravnik (čl. 41), a odluku donosi skupština. Mi dajemo šablone za skupštinu, ali ne pregovaramo sa upravnikom ni sa komšijama i ne podnosimo zahteve Elektrodistribuciji. Kupac ih može preuzeti na stranici sa ",
+      {
+       "a": "šablonima za skupštinu",
+       "href": "/sabloni-za-skupstinu"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "Za postavljanje punjača izdaje se i rešenje o odobrenju za izvođenje radova po čl. 145 Zakona o planiranju i izgradnji. Tako propisuje Pravilnik o posebnoj vrsti objekata i posebnoj vrsti radova (čl. 4 st. 2 tač. 35). Zahtev podnosi investitor (čl. 4 st. 1), za kućni punjač po pravilu kupac, a tehnički opis radova i dokumentaciju o izvedenim radovima dajemo mi."
+    },
+    {
+     "h2": "Subvencija je samo za vozilo, a prijem zahteva za 2026. je završen"
+    },
+    {
+     "p": "Državna subvencija odnosi se na kupovinu novih vozila sa isključivo električnim pogonom (čl. 1 Uredbe o subvencionisanoj kupovini električnih vozila). Punjač, oprema za punjenje i ugradnja u uredbi se ne pominju."
+    },
+    {
+     "p": "Zahtevi za 2026. godinu primani su zaključno sa 1. decembrom 2026. (čl. 9 st. 1). Uslove za 2027. tek treba da propiše Vlada, pa salon do objavljivanja novih pravila ne treba da najavljuje ni iznos ni rok. Ponudu i račun za punjač držite odvojeno od predračuna i računa za vozilo, i kod kupovine na lizing ili za firmu."
+    },
+    {
+     "h2": "Kako salon prosleđuje kupca i šta ne treba da obećava"
+    },
+    {
+     "p": "Najjednostavnije je da prodavac kupcu prosledi naš kontakt, a da kupac sam pošalje poruku: javljamo se u roku od 48h. Ako prodavac umesto kupca šalje njegov broj telefona, potreban je pristanak kupca (čl. 12 st. 1 tač. 1 Zakona o zaštiti podataka o ličnosti)."
+    },
+    {
+     "p": "Salon mora da može da pokaže da je pristanak dat, a kupac ga može opozvati u svakom trenutku (čl. 15 st. 1 i 3). Zato ga zabeležite, na primer porukom kupca u kojoj piše kome se broj prosleđuje i zbog čega."
+    },
+    {
+     "p": "U ovom modelu kupac ugovor, račun i garanciju za punjač i ugradnju dobija od nas, a na našu cenu PDV se ne obračunava. Ako salon kao obveznik PDV-a sam prodaje punjač uz automobil, na deo cene za punjač obračunava PDV od 20% (čl. 17 st. 1 i čl. 23 Zakona o PDV). Prethodnog poreza za odbitak tada nema, jer odbitak traži račun drugog obveznika PDV-a sa iskazanim PDV-om (čl. 28 st. 2)."
+    },
+    {
+     "p": "Salon ne treba da obećava rok Elektrodistribucije, ishod skupštine ni subvenciju za 2027. godinu. Ne treba ni da daje savete o razvodnoj tabli ili instalaciji u stanu: to proverava licencirani električar na proceni."
+    },
+    {
+     "h2": "Punjači u salonu i servisu"
+    },
+    {
+     "p": [
+      "Punjače postavljamo i za vozila za probne vožnje i na servisu, sa MID brojilom na svakom mestu. Za četiri wallboxa i razvodnu tablu na 10–30 m okvirna cena je 640.000–842.000 RSD, a brzo DC punjenje je na upit, kao poseban projekat sa novim priključkom. Okvirnu cenu za svoj raspored mesta dobijate u ",
+      {
+       "a": "kalkulatoru cene punjača za salone",
+       "href": "/kalkulator-cene-punjaca?tip=salon"
+      },
+      "."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "sources",
+   "id": "izvori",
+   "h2": "Izvori",
+   "items": [
+    {
+     "title": "Uredba o uslovima i načinu sprovođenja subvencionisane kupovine novih vozila koja imaju isključivo električni pogon („Sl. glasnik RS“, br. 12/2026 i 86/2026), čl. 1 i 9",
+     "url": "https://www.paragraf.rs/propisi/uredba-o-uslovima-subvencionisane-kupovine-elektricnih-hibridnih-vozila.html"
+    },
+    {
+     "title": "Zakon o stanovanju i održavanju zgrada („Sl. glasnik RS“, br. 104/2016 i 9/2020 — dr. zakon), čl. 3, 12, 41, 42, 44, 45 i 50",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html"
+    },
+    {
+     "title": "Zakon o osnovama svojinskopravnih odnosa („Sl. glasnik RS“, br. 115/2005 — dr. zakon), čl. 15",
+     "url": "https://mgsi.gov.rs/sites/default/files/ZAKON%20O%20OSNOVAMA%20SVOJINSKO%20PRAVNIH%20ODNOSA.pdf"
+    },
+    {
+     "title": "Uredba o uslovima isporuke i snabdevanja električnom energijom („Sl. glasnik RS“, br. 84/2023, 58/2025, 67/2025, 48/2026 i 81/2026), čl. 18 i 19",
+     "url": "https://www.paragraf.rs/propisi/uredba_o_uslovima_isporuke_i_snabdevanja_elektricnom_energijom.html"
+    },
+    {
+     "title": "Zakon o zaštiti podataka o ličnosti („Sl. glasnik RS“, br. 87/2018), čl. 12 i 15",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html"
+    },
+    {
+     "title": "Zakon o porezu na dodatu vrednost (zaključno sa „Sl. glasnik RS“, br. 80/2026), čl. 17, 23 i 28",
+     "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dodatu-vrednost.html"
+    },
+    {
+     "title": "Zakon o planiranju i izgradnji (zaključno sa „Sl. glasnik RS“, br. 80/2026), čl. 145",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
+    },
+    {
+     "title": "Pravilnik o posebnoj vrsti objekata i posebnoj vrsti radova („Sl. glasnik RS“, br. 87/2023, 16/2024 i 16/2026), čl. 4",
+     "url": "https://www.paragraf.rs/propisi/pravilnik-posebne-vrste-objekata-radova-za-koje-nije-potrebno-pribavljati-akt.html"
+    },
+    {
+     "title": "Elektrodistribucija Srbije: postupak priključenja van objedinjene procedure (promena snage)",
+     "url": "https://elektrodistribucija.rs/usluge/postupak-prikljucenja-na-dsee/postupak-prikljucenja-van-objedinjenoj"
+    },
+    {
+     "title": "Agencija za energetiku Republike Srbije (AERS): regulacija cena — pitanja i odgovori",
+     "url": "https://www.aers.rs/regulacija-cena-pitanja-i-odgovori"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "cta",
+   "h2": "Evolako za auto salone",
+   "text": "Procena, tačna ponuda i ugradnja za kupce koje uputite, kao i punjači za vaš salon i servis. Uslove saradnje dogovaramo pojedinačno, a radimo u celoj Srbiji.",
+   "button": {
+    "label": "Punjači za firme i zgrade",
+    "href": "/punjaci-za-firme"
+   }
+  },
+  {
+   "type": "links",
+   "id": "srodni",
+   "h2": "Srodni vodiči",
+   "items": [
+    {
+     "title": "Posebno brojilo EDS-a za garažu: kada ima smisla i kako se punjenje meri bez njega",
+     "text": "Kada ima smisla novo merno mesto za garažu, šta košta i kako MID brojilo meri punjenje bez njega.",
+     "href": "/brojilo-za-garazu-eds"
+    },
+    {
+     "title": "Ko plaća struju za punjače u garaži zgrade: MID merenje i obračun bez marže",
+     "text": "Mesečni obračun po MID brojilu, cena kWh sa računa zgrade i odluka skupštine.",
+     "href": "/ko-placa-struju-za-punjenje-u-zgradi"
+    },
+    {
+     "title": "Punjači u garaži stambene zgrade: plan u 5 koraka za upravnike",
+     "text": "Od prijava stanara do odluke skupštine, ugradnje i obračuna.",
+     "href": "/punjaci-u-garazi-zgrade-plan-za-upravnike"
+    }
+   ]
+  }
+ ]
+}

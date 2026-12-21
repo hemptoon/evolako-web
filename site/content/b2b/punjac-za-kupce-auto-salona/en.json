@@ -1,0 +1,277 @@
+{
+ "page": "punjac-za-kupce-auto-salona",
+ "slug": "/punjac-za-kupce-auto-salona",
+ "tone": "vi",
+ "kind": "article",
+ "seo": {
+  "title": "Home charger for car dealership buyers | Evolako",
+  "description": "What to ask a buyer who lives in an apartment, which charger prices to quote, what depends on the buyer and EDS, and why the car subsidy excludes chargers.",
+  "og_title": "Electric car buyers and home chargers: what a car dealership can tell them",
+  "og_description": "Five questions for a buyer who lives in an apartment, public package prices, the request to EDS, the residents’ assembly decision and passing on the contact with the buyer’s consent."
+ },
+ "hero": {
+  "kicker": "Guide for businesses and buildings",
+  "h1": "Electric car buyers and home chargers: what a car dealership can tell them",
+  "lead": "When a buyer asks where they will charge the car, the dealership does not have to do any work: five questions, the public package prices and an installer’s contact for the site assessment, quote and installation are enough. A buyer in an apartment building should also hear what depends on them and on the building: the request to EDS and the residents’ assembly decision.",
+  "updated": "@auto"
+ },
+ "card": {
+  "title": "Electric car buyers and home chargers",
+  "text": "Five questions for a buyer in an apartment building, public charger prices, and what depends on the buyer, the building and EDS."
+ },
+ "sections": [
+  {
+   "type": "article",
+   "id": "tekst",
+   "blocks": [
+    {
+     "p": [
+      "This guide is for salespeople and managers at dealerships that sell electric cars. How cooperation between a dealership and the installer works, and the prices for the buyer, are described on the page about ",
+      {
+       "a": "chargers for car dealerships",
+       "href": "/punjaci-za-auto-salone"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Five questions a salesperson asks the buyer"
+    },
+    {
+     "p": "The answers show whether the installation is a one-day job or also needs the owner’s consent or a residents’ assembly decision."
+    },
+    {
+     "ul": [
+      "Where the car stays overnight and whose spot it is: a house, the buyer’s own garage or box, a rented spot, a spot in the building’s shared garage, or an open-air car park.",
+      "Which meter the charger would draw power from: the buyer’s apartment meter or the building’s common-consumption meter.",
+      "What the approved power is: it is stated in the connection approval and on the electricity bill.",
+      "Who manages the building: whether there is a building manager and whether the residents’ assembly meets regularly.",
+      "Which car the buyer is getting and how far they drive each day: the car’s on-board charger and daily mileage decide whether a socket is enough or a wallbox is needed."
+     ]
+    },
+    {
+     "p": "Note the answers with the inquiry, and have the buyer send photos of the latest electricity bill and the distribution board directly to us, since the bill carries their personal data."
+    },
+    {
+     "h2": "Prices and timelines the buyer can hear at the dealership"
+    },
+    {
+     "p": "The START package, a reinforced socket with a MID meter, delivers 2.3–3.7 kW, up to about 180 km of range overnight. It is a new industrial socket with its own circuit breaker and RCD protection, and the car charges with the portable charging cable that comes with it, without an extension cord."
+    },
+    {
+     "p": "An 11 kW wallbox needs a three-phase connection. A car that accepts 11 kW fills even an empty battery overnight on it, while a car with a weaker on-board charger charges more slowly."
+    },
+    {
+     "table": {
+      "head": [
+       "Where the charger gets power",
+       "Price",
+       "Package"
+      ],
+      "rows": [
+       [
+        "The buyer’s apartment meter",
+        "39.000 RSD or from 94.000 RSD",
+        "START or WALLBOX 11 kW; a MID meter with the wallbox is optional"
+       ],
+       [
+        "The common-consumption meter or someone else’s meter",
+        "39.000 RSD or 104.000 RSD",
+        "START or WALLBOX 11 kW with a MID meter"
+       ],
+       [
+        "Several residents in the same garage",
+        "from 96.000 RSD per spot",
+        "ZGRADA: a shared line and a MID meter at every spot"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "The price includes basic installation next to the distribution board: up to 2 m of cable, RCD protection and a circuit breaker. Cable to the spot, trunking, a wall passage or a new board are priced at the assessment, before work starts, so in a building garage the price is often higher than the package price. The on-site assessment costs 2.990 RSD and is credited toward the installation price. Prices are final, with no VAT: the sole proprietor is not in the VAT system."
+    },
+    {
+     "p": "In an open-air car park, the charger goes on a pedestal and the cable runs along a wall or fence or through a trench; digging and restoring the asphalt are not included. If the buyer rents the spot, the owner’s written consent is needed: we provide the template, and the whole process usually takes 1–2 weeks."
+    },
+    {
+     "p": "A licensed electrician installs one spot in one working day, and the equipment has a 2-year warranty. If the cable runs through the building’s common parts, the process with the assembly decision usually takes 4–10 weeks, and a power increase is handled separately with EDS. So it is best for the buyer to start before the car is delivered."
+    },
+    {
+     "h2": "Apartment power and the request to EDS: the buyer handles it"
+    },
+    {
+     "p": "Where there is no record of approved power, a three-phase connection with direct metering is deemed to have 17.25 kW approved (Decree on the Conditions of Electricity Delivery and Supply, Art. 18). The minimum approved power of a three-phase connection can be 11.04 kW (Art. 19). On such a connection, a wallbox at full power takes almost all of the apartment’s power."
+    },
+    {
+     "p": "At the assessment, we measure the load and set the wallbox current to the power of the connection it goes on, so it does not trip the fuses. Dynamic load management, which follows the rest of the consumption, comes with the WALLBOX PREMIUM with a PowerBoost meter, for 195.000 RSD."
+    },
+    {
+     "p": "If there is not enough power, the buyer files the request for higher approved power: we do not file it, and neither does the dealership. According to AERS, the request is filed by the person named in the connection approval, and for a household that is the person named on the bill."
+    },
+    {
+     "p": "For the common-consumption meter, that is, as a rule, the residents’ association. It is represented by the building manager, who carries out the assembly’s decisions (Law on Housing and Building Maintenance, Art. 50, items 1 and 7), so the request goes in only after the decision."
+    },
+    {
+     "p": "The request is filed with the competent EDS branch on the form “Zahtev za izdavanje odobrenja za priključenje za promenu snage”, with the republic administrative fee. According to EDS, the deadline for deciding on the request is 15 days under the Energy Law, but that is a deadline for the decision, not for the works."
+    },
+    {
+     "p": "The buyer pays EDS for the power increase; we list it in the quote as a separate item, without our markup. Higher approved power also means higher billed power, which is paid even in months without consumption."
+    },
+    {
+     "p": [
+      "A separate meter just for the garage is a new metering point, with an EDS decision and fixed monthly costs, as explained in the guide on a ",
+      {
+       "a": "separate EDS meter for a garage",
+       "href": "/brojilo-za-garazu-eds"
+      },
+      "."
+     ]
+    },
+    {
+     "h2": "Building garage: the assembly decides, and we provide the templates"
+    },
+    {
+     "p": "A garage spot or box can be an individual part of a building (Law on Housing and Building Maintenance, Art. 3, item 8). On it, the owner exclusively exercises ownership rights (Art. 12, para. 1, item 1). The owner may not encroach on the common parts, through which the cable from the meter usually runs, without authorization (Art. 12, para. 1, item 3)."
+    },
+    {
+     "p": "If the buyer only uses a spot in a co-owned garage, actions beyond ordinary management need the consent of all co-owners (Law on the Basics of Property Relations, Art. 15). The law does not say where a charger falls, so the safest course is to get written consent from all co-owners of the garage."
+    },
+    {
+     "p": "The assembly decides on placing items on common parts and on the fee paid by the owners of those items (Art. 42, para. 1, item 16). A simple majority of the votes present is enough, with a quorum of a majority of all votes (Art. 44, para. 1 and Art. 45, para. 1). At a repeated session, the quorum is one third (Art. 45, para. 3)."
+    },
+    {
+     "p": "If the proposal also gives the buyer exclusive use of a spot in the shared garage, count on 2/3 of all votes, as for disposing of common parts (Art. 44, para. 2). A decision passed with 2/3 of all votes is valid in both cases."
+    },
+    {
+     "p": [
+      "The building manager schedules the session (Art. 41), and the assembly makes the decision. We provide templates for the assembly, but we do not negotiate with the manager or the neighbors and do not file requests with EDS. The buyer can download them from the page with ",
+      {
+       "a": "templates for the residents’ assembly",
+       "href": "/sabloni-za-skupstinu"
+      },
+      "."
+     ]
+    },
+    {
+     "p": "Installing a charger also requires a decision approving the works under Art. 145 of the Law on Planning and Construction. This is set out in the Rulebook on Special Types of Structures and Special Types of Works (Art. 4, para. 2, item 35). The request is filed by the investor (Art. 4, para. 1), for a home charger usually the buyer, and we provide the technical description of the works and the as-built documentation."
+    },
+    {
+     "h2": "The subsidy covers only the car, and applications for 2026 are closed"
+    },
+    {
+     "p": "The state subsidy applies to the purchase of new vehicles with fully electric drive (Art. 1 of the Decree on subsidized purchase of electric vehicles). The decree does not mention chargers, charging equipment or installation."
+    },
+    {
+     "p": "Applications for 2026 were accepted up to and including December 1, 2026 (Art. 9, para. 1). The Government has yet to set the terms for 2027, so until the new rules are published, the dealership should not announce any amount or deadline. Keep the charger quote and invoice separate from the car’s pro forma invoice and invoice, also for leasing and company purchases."
+    },
+    {
+     "h2": "How the dealership refers the buyer and what it should not promise"
+    },
+    {
+     "p": "The simplest way is for the salesperson to pass our contact to the buyer and for the buyer to message us: we reply within 48h. If the salesperson sends the buyer’s phone number on their behalf, the buyer’s consent is required (Law on Personal Data Protection, Art. 12, para. 1, item 1)."
+    },
+    {
+     "p": "The dealership must be able to show that consent was given, and the buyer can withdraw it at any time (Art. 15, paras. 1 and 3). So record it, for example with a message from the buyer stating to whom the number is passed and why."
+    },
+    {
+     "p": "In this model, the buyer gets the contract, invoice and warranty for the charger and installation from us, and no VAT is charged on our price. If the dealership, as a VAT payer, sells the charger with the car itself, it charges 20% VAT on the part of the price for the charger (Law on Value Added Tax, Art. 17, para. 1 and Art. 23). There is then no input VAT to deduct, because deduction requires an invoice from another VAT payer showing VAT (Art. 28, para. 2)."
+    },
+    {
+     "p": "The dealership should not promise an EDS deadline, the outcome of the assembly or a subsidy for 2027. Nor should it give advice on the distribution board or wiring in the apartment: a licensed electrician checks that at the assessment."
+    },
+    {
+     "h2": "Chargers at the dealership and the service center"
+    },
+    {
+     "p": [
+      "We also install chargers for test-drive cars and at the service center, with a MID meter at every spot. For four wallboxes and a distribution board 10–30 m away, the rough price is 640.000–842.000 RSD, and fast DC charging is on request, as a separate project with a new grid connection. Get a rough price for your layout in the ",
+      {
+       "a": "charger price calculator for dealerships",
+       "href": "/kalkulator-cene-punjaca?tip=salon"
+      },
+      "."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "sources",
+   "id": "izvori",
+   "h2": "Sources",
+   "items": [
+    {
+     "title": "Decree on the Conditions and Method of Subsidized Purchase of New Vehicles with Fully Electric Drive (Official Gazette of RS, Nos. 12/2026 and 86/2026), Arts. 1 and 9",
+     "url": "https://www.paragraf.rs/propisi/uredba-o-uslovima-subvencionisane-kupovine-elektricnih-hibridnih-vozila.html"
+    },
+    {
+     "title": "Law on Housing and Building Maintenance (Official Gazette of RS, Nos. 104/2016 and 9/2020 — other law), Arts. 3, 12, 41, 42, 44, 45 and 50",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html"
+    },
+    {
+     "title": "Law on the Basics of Property Relations (Official Gazette of RS, No. 115/2005 — other law), Art. 15",
+     "url": "https://mgsi.gov.rs/sites/default/files/ZAKON%20O%20OSNOVAMA%20SVOJINSKO%20PRAVNIH%20ODNOSA.pdf"
+    },
+    {
+     "title": "Decree on the Conditions of Electricity Delivery and Supply (Official Gazette of RS, Nos. 84/2023, 58/2025, 67/2025, 48/2026 and 81/2026), Arts. 18 and 19",
+     "url": "https://www.paragraf.rs/propisi/uredba_o_uslovima_isporuke_i_snabdevanja_elektricnom_energijom.html"
+    },
+    {
+     "title": "Law on Personal Data Protection (Official Gazette of RS, No. 87/2018), Arts. 12 and 15",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html"
+    },
+    {
+     "title": "Law on Value Added Tax (as amended up to Official Gazette of RS, No. 80/2026), Arts. 17, 23 and 28",
+     "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dodatu-vrednost.html"
+    },
+    {
+     "title": "Law on Planning and Construction (as amended up to Official Gazette of RS, No. 80/2026), Art. 145",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
+    },
+    {
+     "title": "Rulebook on Special Types of Structures and Special Types of Works (Official Gazette of RS, Nos. 87/2023, 16/2024 and 16/2026), Art. 4",
+     "url": "https://www.paragraf.rs/propisi/pravilnik-posebne-vrste-objekata-radova-za-koje-nije-potrebno-pribavljati-akt.html"
+    },
+    {
+     "title": "Elektrodistribucija Srbije: connection procedure outside the unified procedure (change of power)",
+     "url": "https://elektrodistribucija.rs/usluge/postupak-prikljucenja-na-dsee/postupak-prikljucenja-van-objedinjenoj"
+    },
+    {
+     "title": "Energy Agency of the Republic of Serbia (AERS): price regulation — questions and answers",
+     "url": "https://www.aers.rs/regulacija-cena-pitanja-i-odgovori"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "id": "cta",
+   "h2": "Evolako for car dealerships",
+   "text": "Site assessment, an exact quote and installation for the buyers you refer, plus chargers for your showroom and service center. We agree on cooperation terms individually and work all over Serbia.",
+   "button": {
+    "label": "Chargers for businesses and buildings",
+    "href": "/punjaci-za-firme"
+   }
+  },
+  {
+   "type": "links",
+   "id": "srodni",
+   "h2": "Related guides",
+   "items": [
+    {
+     "title": "Separate EDS meter for a garage: when it makes sense and how charging is measured without one",
+     "text": "When a new metering point for a garage makes sense, what it costs and how a MID meter measures charging without it.",
+     "href": "/brojilo-za-garazu-eds"
+    },
+    {
+     "title": "Who pays for charging electricity in a building garage: MID metering and statements with no markup",
+     "text": "Monthly statements by MID meter, the kWh price from the building’s bill and the assembly decision.",
+     "href": "/ko-placa-struju-za-punjenje-u-zgradi"
+    },
+    {
+     "title": "Chargers in an apartment building garage: a 5-step plan for building managers",
+     "text": "From residents’ sign-ups to the assembly decision, installation and statements.",
+     "href": "/punjaci-u-garazi-zgrade-plan-za-upravnike"
+    }
+   ]
+  }
+ ]
+}
