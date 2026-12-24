@@ -53,33 +53,15 @@
      "h2": "Koliko energije troši jedno jutro"
     },
     {
-     "p": "ADAC je u komori za hladnoću merio sedam električnih auta. Auta su oko 16 sati stajala na −10 °C, a zatim je kabina zagrejana na 20 °C."
+     "p": "ADAC je u komori za hladnoću merio sedam električnih auta. Auta su oko 16 sati stajala na −10 °C, a zatim je kabina zagrejana na 20 °C. Za to je trebalo ovoliko energije:"
     },
     {
-     "table": {
-      "head": [
-       "Model",
-       "Energija za zagrevanje kabine"
-      ],
-      "rows": [
-       [
-        "Hyundai Kona i Fiat 500e",
-        "po 1,5 kWh"
-       ],
-       [
-        "Tesla Model Y i Renault Zoe",
-        "1,6 i 1,8 kWh"
-       ],
-       [
-        "VW e-Up i BMW iX",
-        "po 2,0 kWh"
-       ],
-       [
-        "VW ID.3",
-        "2,3 kWh"
-       ]
-      ]
-     }
+     "ul": [
+      "Hyundai Kona i Fiat 500e: po 1,5 kWh;",
+      "Tesla Model Y i Renault Zoe: 1,6 i 1,8 kWh;",
+      "VW e-Up i BMW iX: po 2,0 kWh;",
+      "VW ID.3: 2,3 kWh."
+     ]
     },
     {
      "note": "Merenje ADAC-a iz decembra 2022, na −10 °C. Tvoj auto i tvoja garaža mogu da daju drugačiji rezultat."

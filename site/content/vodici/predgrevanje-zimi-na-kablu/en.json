@@ -53,33 +53,15 @@
      "h2": "How much energy one morning takes"
     },
     {
-     "p": "ADAC tested seven electric cars in a cold chamber. The cars stood at −10 °C for about 16 hours, and then the cabin was heated to 20 °C."
+     "p": "ADAC tested seven electric cars in a cold chamber. The cars stood at −10 °C for about 16 hours, and then the cabin was heated to 20 °C. This is the energy it took:"
     },
     {
-     "table": {
-      "head": [
-       "Car",
-       "Energy to warm the cabin"
-      ],
-      "rows": [
-       [
-        "Hyundai Kona and Fiat 500e",
-        "1.5 kWh each"
-       ],
-       [
-        "Tesla Model Y and Renault Zoe",
-        "1.6 and 1.8 kWh"
-       ],
-       [
-        "VW e-Up and BMW iX",
-        "2.0 kWh each"
-       ],
-       [
-        "VW ID.3",
-        "2.3 kWh"
-       ]
-      ]
-     }
+     "ul": [
+      "Hyundai Kona and Fiat 500e: 1.5 kWh each;",
+      "Tesla Model Y and Renault Zoe: 1.6 and 1.8 kWh;",
+      "VW e-Up and BMW iX: 2.0 kWh each;",
+      "VW ID.3: 2.3 kWh."
+     ]
     },
     {
      "note": "ADAC measurement from December 2022, at −10 °C. Your car and your garage may give a different result."
