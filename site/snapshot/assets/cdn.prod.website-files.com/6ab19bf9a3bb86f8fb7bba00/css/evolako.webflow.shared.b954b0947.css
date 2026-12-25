@@ -5480,6 +5480,13 @@ textarea.w-input, textarea.w-select {
   line-height: 1.4;
 }
 
+.evb-tr2 {
+  border-top: 1px solid #0b122014;
+  grid-template-rows: auto;
+  grid-template-columns: 1fr 1fr;
+  display: grid;
+}
+
 .evb-tr3 {
   border-top: 1px solid #0b122014;
   grid-template-rows: auto;
@@ -5501,6 +5508,13 @@ textarea.w-input, textarea.w-select {
   padding-top: 18px;
   font-size: 13px;
   line-height: 1.55;
+}
+
+.evb-trh2 {
+  background-color: #f1f4f9;
+  grid-template-rows: auto;
+  grid-template-columns: 1fr 1fr;
+  display: grid;
 }
 
 .evb-trh3 {

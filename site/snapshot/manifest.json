@@ -14821,9 +14821,9 @@
    "url": "https://cdn.prod.website-files.com/6ab19bf9a3bb86f8fb7bba00/css/evolako.webflow.shared.b954b0947.css",
    "file": "assets/cdn.prod.website-files.com/6ab19bf9a3bb86f8fb7bba00/css/evolako.webflow.shared.b954b0947.css",
    "status": 200,
-   "bytes": 130140,
+   "bytes": 130391,
    "type": "text/css",
-   "sha256": "3012e2996dafc356ea8b0c559b0e0db9213d0991b400fcd3544abd19a217128d",
+   "sha256": "81af5eb968d7a6dc225b98d6c160f68caf1eee358acf9e4f7eb5897fff21221d",
    "kinds": [
     "link[stylesheet]"
    ],

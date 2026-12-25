@@ -2016,6 +2016,10 @@
   "1q41opp": {
    "ru": "Для общей линии и зарядок достаточно простого большинства присутствующих при кворуме (ст. 42 п. 1 пп. 16 и ст. 44 п. 1); если участники получают места в общем гараже в исключительное пользование, нужны две трети от общего числа голосов (ст. 44 п. 2). Проект решения до собрания проверяет управляющий, затем включает вопрос в повестку и подписывает решение.",
    "sr": "Za zajedničku liniju i punjače dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16 i čl. 44 st. 1); ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, potrebne su dve trećine ukupnog broja glasova (čl. 44 st. 2). Predlog odluke pre sednice proverava upravnik, a zatim stavlja pitanje na dnevni red i potpisuje odluku."
+  },
+  "rwo48e": {
+   "ru": "Во время оценки на объекте мы проверяем разрешённую мощность, распределительный щит и маршрут кабеля и говорим, нужно ли тебе вообще увеличение. Оценка стоит 2.990 RSD и засчитывается в цену установки. Ток wallbox настраиваем под мощность, которая у тебя уже есть; динамическое управление есть у WALLBOX PREMIUM со счётчиком PowerBoost.",
+   "sr": "Na proceni na licu mesta proveravamo odobrenu snagu, razvodnu tablu i put kabla i kažemo da li ti povećanje uopšte treba. Procena košta 2.990 RSD i uračunava se u cenu ugradnje. Struju wallboxa podešavamo prema snazi koju već imaš; dinamičko upravljanje ima WALLBOX PREMIUM sa PowerBoost brojilom."
   }
  }
 }
