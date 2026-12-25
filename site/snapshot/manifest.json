@@ -87,8 +87,8 @@
    "path": "/koliko-elektricni-auto-podize-racun-za-struju",
    "file": "pages/koliko-elektricni-auto-podize-racun-za-struju.html",
    "status": 200,
-   "bytes": 172953,
-   "sha256": "d68040d8fec580c3e918ff3940c3040a9b414343fdc02fa5a286bb8c01e484e2",
+   "bytes": 173473,
+   "sha256": "36edd86bf683d05b912366d33db1e6c64c8280ed22c36b8fc4cec50dfda45ec4",
    "title": "Koliko električni auto podiže račun za struju | Evolako",
    "final_url": "https://www.evolako.rs/koliko-elektricni-auto-podize-racun-za-struju"
   },
@@ -195,8 +195,8 @@
    "path": "/povecanje-snage-struje-eds",
    "file": "pages/povecanje-snage-struje-eds.html",
    "status": 200,
-   "bytes": 196772,
-   "sha256": "6b298646018f93dc4e0287391a1030da2a19bee50ea2a2019d1eecc3936aba89",
+   "bytes": 196485,
+   "sha256": "2ae315eb396a016c41aaf34858915c013ef9e41c91dabffd332b67b339dceec0",
    "title": "Povećanje snage struje kod EDS-a — korak po korak | Evolako",
    "final_url": "https://www.evolako.rs/povecanje-snage-struje-eds"
   },

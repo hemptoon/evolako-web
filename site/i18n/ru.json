@@ -1833,9 +1833,9 @@
    "sr": "Cene u tabeli su naša računica na osnovu cenovnika EPS-a i navedenih naknada, zaokružene. Obračunska snaga, trošak snabdevača i TV taksa uglavnom ne rastu zbog punjenja. Izuzetak su trofazna domaćinstva sa 11,04–17,25 kW dok važi prelazno pravilo AERS-a: kada punjenje podigne mesec preko 350 kWh, obračunava se 11,04 umesto 6,90 kW.",
    "ru": "Цены в таблице — наш расчёт по ценам EPS с учётом этих сборов, с округлением. Расчётная мощность, плата поставщику и ТВ-сбор обычно не растут из-за зарядки. Исключение — трёхфазные домохозяйства с 11,04–17,25 кВт, пока действует переходное правило AERS: если зарядка поднимает месяц выше 350 кВт·ч, считается 11,04 вместо 6,90 кВт."
   },
-  "1u1psv5": {
-   "sr": "Šta se menja posle 31. decembra 2026, piše u vodiču",
-   "ru": "Что изменится после 31 декабря 2026 года, читай в гайде"
+  "1fkxtka": {
+   "sr": "Do kada pravilo važi, piše u vodiču",
+   "ru": "До какого срока действует правило, читай в гайде"
   },
   "1je366d": {
    "sr": "obračunska snaga posle 2026",
@@ -2020,6 +2020,18 @@
   "rwo48e": {
    "ru": "Во время оценки на объекте мы проверяем разрешённую мощность, распределительный щит и маршрут кабеля и говорим, нужно ли тебе вообще увеличение. Оценка стоит 2.990 RSD и засчитывается в цену установки. Ток wallbox настраиваем под мощность, которая у тебя уже есть; динамическое управление есть у WALLBOX PREMIUM со счётчиком PowerBoost.",
    "sr": "Na proceni na licu mesta proveravamo odobrenu snagu, razvodnu tablu i put kabla i kažemo da li ti povećanje uopšte treba. Procena košta 2.990 RSD i uračunava se u cenu ugradnje. Struju wallboxa podešavamo prema snazi koju već imaš; dinamičko upravljanje ima WALLBOX PREMIUM sa PowerBoost brojilom."
+  },
+  "rdlm4e": {
+   "ru": "Каждый месяц в счёте EPS ты платишь и за расчётную мощность — это сумма за каждый кВт, помимо самого потребления. До 31 декабря 2028 г. действует переходное правило для трёхфазных домохозяйств с разрешённой мощностью выше 11,04 и не больше 17,25 кВт. Им начисляют 11,04 кВт, а в месяц с потреблением до 350 кВт·ч — 6,90 кВт.",
+   "sr": "Svakog meseca na računu EPS-a plaćaš i obračunsku snagu — iznos po kW, pored same potrošnje. Do 31. decembra 2028. važi prelazno pravilo za trofazna domaćinstva sa odobrenom snagom iznad 11,04, a najviše 17,25 kW. Njima se obračunava 11,04 kW, a u mesecu sa potrošnjom do 350 kWh — 6,90 kW."
+  },
+  "kl9zbn": {
+   "ru": "Пока действует переходное правило, переход с 11,04 на 17,25 кВт не повышает расчётную мощность в счёте. 24 декабря 2026 г. AERS продлил это правило до 31 декабря 2028 г.",
+   "sr": "Prelazak sa 11,04 na 17,25 kW, dok važi prelazno pravilo, ne podiže obračunsku snagu na računu. AERS je 24. decembra 2026. produžio ovo pravilo do 31. decembra 2028."
+  },
+  "qm96l2": {
+   "ru": "AERS: переходное правило для расчётной мощности продлено до 31 декабря 2028 г. (24 декабря 2026 г.)",
+   "sr": "AERS: prelazno pravilo za obračunsku snagu produženo do 31. decembra 2028. (24. decembra 2026.)"
   }
  }
 }

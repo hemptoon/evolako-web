@@ -1937,9 +1937,9 @@
    "sr": "Cene u tabeli su naša računica na osnovu cenovnika EPS-a i navedenih naknada, zaokružene. Obračunska snaga, trošak snabdevača i TV taksa uglavnom ne rastu zbog punjenja. Izuzetak su trofazna domaćinstva sa 11,04–17,25 kW dok važi prelazno pravilo AERS-a: kada punjenje podigne mesec preko 350 kWh, obračunava se 11,04 umesto 6,90 kW.",
    "en": "The prices in the table are our own calculation based on the EPS price list and the fees listed, rounded. Billed capacity, the supplier cost and the TV fee mostly do not grow with charging. The exception is three-phase households with 11.04–17.25 kW while the AERS transitional rule applies: when charging pushes a month over 350 kWh, 11.04 kW is billed instead of 6.90 kW."
   },
-  "1u1psv5": {
-   "sr": "Šta se menja posle 31. decembra 2026, piše u vodiču",
-   "en": "What changes after December 31, 2026 is explained in the guide"
+  "1fkxtka": {
+   "sr": "Do kada pravilo važi, piše u vodiču",
+   "en": "How long the rule applies is explained in the guide"
   },
   "1je366d": {
    "sr": "obračunska snaga posle 2026",
@@ -2124,6 +2124,18 @@
   "rwo48e": {
    "en": "During the on-site assessment we check your approved power, distribution board and cable route, and tell you whether you need an increase at all. The assessment costs 2.990 RSD and counts toward the installation price. We set the wallbox current to match the power you already have; dynamic load management comes with WALLBOX PREMIUM with the PowerBoost meter.",
    "sr": "Na proceni na licu mesta proveravamo odobrenu snagu, razvodnu tablu i put kabla i kažemo da li ti povećanje uopšte treba. Procena košta 2.990 RSD i uračunava se u cenu ugradnje. Struju wallboxa podešavamo prema snazi koju već imaš; dinamičko upravljanje ima WALLBOX PREMIUM sa PowerBoost brojilom."
+  },
+  "rdlm4e": {
+   "en": "Every month your EPS bill also includes billed power — an amount per kW, on top of the electricity you use. Until December 31, 2028, a transitional rule applies to three-phase households with approved power above 11.04 kW and up to 17.25 kW. They are billed for 11.04 kW, and in a month with consumption up to 350 kWh, for 6.90 kW.",
+   "sr": "Svakog meseca na računu EPS-a plaćaš i obračunsku snagu — iznos po kW, pored same potrošnje. Do 31. decembra 2028. važi prelazno pravilo za trofazna domaćinstva sa odobrenom snagom iznad 11,04, a najviše 17,25 kW. Njima se obračunava 11,04 kW, a u mesecu sa potrošnjom do 350 kWh — 6,90 kW."
+  },
+  "kl9zbn": {
+   "en": "While the transitional rule applies, going from 11.04 to 17.25 kW does not raise the billed power on your bill. On December 24, 2026, AERS extended this rule until December 31, 2028.",
+   "sr": "Prelazak sa 11,04 na 17,25 kW, dok važi prelazno pravilo, ne podiže obračunsku snagu na računu. AERS je 24. decembra 2026. produžio ovo pravilo do 31. decembra 2028."
+  },
+  "qm96l2": {
+   "en": "AERS: transitional billed-power rule extended until December 31, 2028 (December 24, 2026)",
+   "sr": "AERS: prelazno pravilo za obračunsku snagu produženo do 31. decembra 2028. (24. decembra 2026.)"
   }
  }
 }
