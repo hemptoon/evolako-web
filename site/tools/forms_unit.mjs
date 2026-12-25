@@ -7,7 +7,7 @@ import path from 'node:path';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const fn = await import(path.join(here, '..', 'functions', 'f', '[site].js'));
-const { handleForm, parseWebflowBody, FORM_NAMES, HONEYPOT, SITE_ID, resetRateLimit, rateLimited } = fn;
+const { handleForm, parseWebflowBody, visitSource, FORM_NAMES, HONEYPOT, SITE_ID, resetRateLimit, rateLimited } = fn;
 
 const HOOK = 'local-test-hook-not-a-secret';   // fake, only for this test
 const PROD = 'https://www.evolako.rs';
@@ -17,10 +17,10 @@ const PROD = 'https://www.evolako.rs';
 const enc = (s) => encodeURIComponent(s).replace(/%20/g, '+');
 function webflowBody(name, fields, extra = {}) {
   const parts = [['name', name], ['pageId', '6ab19bf9a3bb86f8fb7bb9f2'], ['elementId', 'bcc2069f'], ['domain', ''],
-    ['source', PROD + '/kontakt'], ['test', 'false']];
+    ['source', extra.source || PROD + '/kontakt'], ['test', 'false']];
   for (const [k, v] of Object.entries(fields)) parts.push(['fields[' + encodeURIComponent(k) + ']', v]);
   parts.push(['dolphin', 'false']);
-  for (const [k, v] of Object.entries(extra)) parts.push([k, v]);
+  for (const [k, v] of Object.entries(extra)) if (k !== 'source') parts.push([k, v]);
   return parts.map(([k, v]) => enc(k) + '=' + enc(v == null ? '' : String(v))).join('&');
 }
 
@@ -171,6 +171,35 @@ await check('size limits', async () => {
   const ok = webflowBody('Kontakt', { ...KONTAKT, Poruka: 'ž'.repeat(5000) });
   assert.equal((await handleForm(req(ok, { ip: '198.51.100.23' }), env, SITE_ID)).status, 200);
   assert.equal(bot.calls.length, 1);
+});
+
+await check('the link a visitor came through: the campaign tag of the form page goes into the lead (IZVOR)', async () => {
+  const send = async (source, fields = KONTAKT) => {
+    const bot = fakeBot();
+    const r = await handleForm(req(webflowBody('Kontakt', fields, { source })), { HOOK, BOT: bot }, SITE_ID);
+    assert.equal(r.status, 200);
+    return JSON.parse(bot.calls[0].body).payload.data;
+  };
+  let d = await send(PROD + '/kontakt?paket=wallbox&utm_source=chatgpt.com');
+  assert.equal(d.Izvor, 'chatgpt.com');
+  assert.ok(!('Izvor tip' in d) && !('Izvor kampanja' in d));
+  for (const [k, v] of Object.entries(KONTAKT)) if (k !== HONEYPOT) assert.equal(d[k], v);   // the form's own fields are untouched
+  d = await send(PROD + '/en/kontakt?utm_source=BlokVolt&utm_medium=mapa&utm_campaign=atribucija');
+  assert.deepEqual([d.Izvor, d['Izvor tip'], d['Izvor kampanja']], ['blokvolt', 'mapa', 'atribucija']);
+  d = await send(PROD + '/kontakt');                                              // no tag: no field
+  assert.ok(!('Izvor' in d));
+  d = await send('https://evil.example/kontakt?utm_source=chatgpt.com');          // not a page of the site
+  assert.ok(!('Izvor' in d));
+  d = await send(PROD + '/kontakt?utm_source=%3Cscript%3E&utm_medium=' + 'a'.repeat(61) + '&utm_campaign=ok_1');
+  assert.ok(!('Izvor' in d) && !('Izvor tip' in d));                              // not a tag: dropped
+  assert.equal(d['Izvor kampanja'], 'ok_1');
+  d = await send(PROD + '/kontakt?utm_source=chatgpt.com', { ...KONTAKT, Izvor: 'preporuka komšije' });
+  assert.equal(d.Izvor, 'preporuka komšije');                                     // a field of the form is never overwritten
+  d = await send('not a url');
+  assert.ok(!('Izvor' in d));
+  assert.deepEqual(visitSource('https://evolako.rs/?utm_source=google'), { Izvor: 'google' });
+  assert.deepEqual(visitSource(''), {});
+  assert.deepEqual(parseWebflowBody(webflowBody('Kontakt', { Ime: 'A' }, { source: PROD + '/x?utm_source=y' })).source, PROD + '/x?utm_source=y');
 });
 
 await check('honeypot: success answer, nothing forwarded', async () => {

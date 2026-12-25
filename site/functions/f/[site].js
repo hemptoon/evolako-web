@@ -11,6 +11,12 @@
 //    "name":"<data-name>","data":{"<field>":"<value>",...},"submittedAt":"<ISO time>","source":"evolako.rs"}}
 // The answer {"code":200} makes webflow.js show the success block; any other answer shows the failure block.
 //
+// The link a visitor came through (IZVOR, 25.12.2026): webflow.js posts the address of the page with the form as
+// `source`. When that address carries a campaign tag (?utm_source=chatgpt.com, ?utm_source=blokvolt&utm_medium=…), the
+// tag goes into the lead as the fields "Izvor", "Izvor tip" and "Izvor kampanja" — nothing is read from or stored in the
+// visitor's browser for it, and a field the form already has is never overwritten. It covers a form sent from the page
+// the visitor landed on; the first page of a longer visit is known only to the visit counter (the bot's side).
+//
 // Pages project settings (Production): service binding BOT -> the bot worker (evolako-bot); secret HOOK = the same
 // value the bot has (at least 16 characters, URL-safe). Never written here, never logged.
 // Optional variable FORMS_ALLOW_PREVIEW=1: also accept forms sent from this project's *.pages.dev hosts and from
@@ -95,11 +101,16 @@ export function resetRateLimit() {
 export function parseWebflowBody(text) {
   const params = new URLSearchParams(text);
   let name = null;
+  let source = '';
   const data = {};
   let count = 0;
   for (const [key, value] of params) {
     if (key === 'name') {
       name = value;
+      continue;
+    }
+    if (key === 'source') {
+      source = value.slice(0, 2000);
       continue;
     }
     const m = /^fields\[(.*)\]$/s.exec(key);
@@ -116,7 +127,26 @@ export function parseWebflowBody(text) {
     if (count > MAX_FIELDS) return { error: 'too many fields' };
     data[field] = value;
   }
-  return { name, data };
+  return { name, data, source };
+}
+
+// The campaign tag of the page a form was sent from, as lead fields; {} when the address is not a page of the site or has
+// no tag. Values are lower-cased and kept only when they look like a tag (letters, digits, dot, dash, underscore).
+export const SOURCE_FIELDS = { utm_source: 'Izvor', utm_medium: 'Izvor tip', utm_campaign: 'Izvor kampanja' };
+export function visitSource(pageUrl, origins = PROD_ORIGINS) {
+  let u;
+  try {
+    u = new URL(String(pageUrl || ''));
+  } catch (e) {
+    return {};
+  }
+  if (!origins.has(u.origin)) return {};
+  const out = {};
+  for (const [param, field] of Object.entries(SOURCE_FIELDS)) {
+    const v = (u.searchParams.get(param) || '').trim().toLowerCase();
+    if (/^[a-z0-9][a-z0-9._-]{0,59}$/.test(v)) out[field] = v;
+  }
+  return out;
 }
 
 export function newId(now = Date.now()) {
@@ -170,6 +200,9 @@ export async function handleForm(request, env, site) {
   if (trap.trim()) {
     log('honeypot', { form: name });
     return reply(200, 'ok'); // looks like success, nothing is forwarded
+  }
+  for (const [field, value] of Object.entries(visitSource(parsed.source))) {
+    if (!Object.prototype.hasOwnProperty.call(data, field) && Object.keys(data).length < MAX_FIELDS) data[field] = value;
   }
   const hook = env && env.HOOK ? String(env.HOOK) : '';
   if (hook.length < 16 || !env.BOT || typeof env.BOT.fetch !== 'function') {
