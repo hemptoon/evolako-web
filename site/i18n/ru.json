@@ -1,6 +1,14 @@
 {
  "_about": "Русский для сербских текстов, которые живые словари www.evolako.rs не переводят. Ключ = ключ i18n-движка для сербского текста: FNV-1a 32 бит (base36) от текста с нормализованными пробелами, Evolako хешируется как BlokVolt (site/prerender.py key_of; сборка сверяет каждый ключ с полем \"sr\"). Запись используется только там, где живых переводов нет (title, meta и JSON-LD страниц /ru/, оставшиеся сербские тексты), и все записи уходят в движок страниц /ru/ как его последний словарь. Неформальное «ты»; цены и числа как в сербском тексте. Никогда: атест, скидка, 24/7, Plug&Charge, «сразу» как обещание, проценты экономии, суммы доплат, формулировки, будто Evolako оформляет документы (Evolako даёт шаблоны).",
  "entries": {
+  "100e2pv": {
+   "ru": "от 24.000 RSD",
+   "sr": "od 24.000 RSD"
+  },
+  "101ocml": {
+   "ru": "Многоквартирные дома и управляющие",
+   "sr": "Stambene zgrade i upravnici"
+  },
   "10234ey": {
    "ru": "Контакты — Evolako | Вся Сербия",
    "sr": "Kontakt — Evolako | Cela Srbija"
@@ -13,10 +21,6 @@
    "ru": "Если вы сдаёте гараж, арендатору с электромобилем достаточно комплекта START: усиленная розетка с MID-счётчиком и базовым монтажом рядом с распределительным щитом, 39.000 RSD (итоговая цена). Мощность — 2,3–3,7 кВт, это примерно до 180 км за ночь.",
    "sr": "Ako izdajete garažu, zakupcu sa električnim autom dovoljan je paket START: pojačana utičnica sa MID brojilom i osnovnom ugradnjom pored razvodne table, 39.000 RSD (konačna cena). Snaga je 2,3–3,7 kW, što daje do oko 180 km preko noći."
   },
-  "1nfxscm": {
-   "ru": "Wallbox 11 кВт: 160.000–216.000 RSD",
-   "sr": "Wallbox 11 kW: 160.000–216.000 RSD"
-  },
   "10hcjbn": {
    "ru": "итоговая цена; 2,3–3,7 кВт, примерно до 180 км за ночь",
    "sr": "konačna cena; 2,3–3,7 kW, do oko 180 km preko noći"
@@ -24,10 +28,6 @@
   "10k9h76": {
    "ru": "Стоимость подготовки и общей инфраструктуры делится на все места в паркинге, а зарядки первого этапа считаются по цене пакета. Примеры рассчитаны на электрощит в 10–30 м от мест. Цены итоговые, без НДС: предприниматель не плательщик НДС.",
    "sr": "Priprema mesta i zajednička infrastruktura dele se na sva mesta u garaži, a punjači u prvoj fazi idu po ceni paketa. Primeri važe za razvodnu tablu na 10–30 m. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
-  },
-  "17ea1gb": {
-   "ru": "Около 174.000–217.000 RSD за место",
-   "sr": "Po mestu oko 174.000–217.000 RSD"
   },
   "10s6iox": {
    "ru": "Зарядка для служебных машин дома и в компании",
@@ -37,9 +37,17 @@
    "ru": "Общественный гараж",
    "sr": "Javna garaža"
   },
+  "10wdg8i": {
+   "ru": "Каждый платит за электричество по своему счётчику",
+   "sr": "Svaki korisnik plaća struju po svom brojilu"
+  },
   "110ed1u": {
    "ru": "итоговая цена; Type 2, подходит почти ко всем электромобилям",
    "sr": "konačna cena; Type 2, za gotovo sve električne automobile"
+  },
+  "110hs6m": {
+   "ru": "ANDREI SMEKHOV PR NOVI SAD (Evolako) · Katolička porta 6/3, 21000 Novi Sad, Сербия · регистрационный номер 68853834 · налоговый номер (PIB) 116047038",
+   "sr": "ANDREI SMEKHOV PR NOVI SAD (Evolako) · Katolička porta 6/3, 21000 Novi Sad · matični broj 68853834 · PIB 116047038"
   },
   "116oovw": {
    "ru": "за парковочное место",
@@ -61,21 +69,45 @@
    "ru": "Оценка на месте — в течение 72 ч, точное время согласуем в переписке. Она стоит 2.990 RSD и полностью засчитывается в стоимость установки.",
    "sr": "Procena na licu mesta: u roku od 72 h, a tačan termin dogovaramo u poruci. Košta 2.990 RSD i u celosti se uračunava u cenu ugradnje."
   },
+  "11wabiv": {
+   "ru": "MID-счётчик на месте зарядки, ежемесячный отчёт в кВт·ч, цена электричества по адресу сотрудника и налог на компенсацию.",
+   "sr": "MID brojilo na mestu za punjenje, mesečni obračun u kWh, cena struje na adresi zaposlenog i porez na naknadu."
+  },
   "12067bi": {
    "ru": "Работаем по всей Сербии",
    "sr": "Radimo u celoj Srbiji"
+  },
+  "125dc7l": {
+   "ru": "Сколько мощности нужно на самом деле",
+   "sr": "Koliko snage ti zaista treba"
+  },
+  "12cr31s": {
+   "ru": "Около 160.000–211.000 RSD за место",
+   "sr": "Po mestu oko 160.000–211.000 RSD"
   },
   "12f1nik": {
    "ru": "Твой комплект: WALLBOX 11 кВт — от 94.000 RSD, итоговая цена.",
    "sr": "Tvoj komplet: WALLBOX 11 kW — od 94.000 RSD, konačna cena."
   },
+  "12pcy32": {
+   "ru": "Итого около 990.000–1.335.000 RSD, без земляных работ",
+   "sr": "Ukupno oko 990.000–1.335.000 RSD, bez iskopa"
+  },
   "12qsal5": {
    "ru": "Гость приезжает вечером, а утром машина заряжена: wallbox 11 кВт с MID-счётчиком на каждом месте, по открытым итоговым ценам.",
    "sr": "Gost stiže uveče, a ujutru ima pun auto: wallbox 11 kW sa MID brojilom na svakom mestu, po javnim i konačnim cenama."
   },
+  "12y8eu6": {
+   "ru": "Усиленная розетка: 96.000–120.000 RSD на участника",
+   "sr": "Pojačana utičnica: 96.000–120.000 RSD po učesniku"
+  },
   "12zslep": {
    "ru": "Три основных пакета и три варианта для особых случаев. Цены итоговые, базовая установка рядом с электрощитом уже входит, а шаблоны документов бесплатны для всех. Итоговую сумму со всеми дополнительными работами называем на осмотре, до того как ты что-то подпишешь.",
    "sr": "Tri glavna paketa i tri dodatne opcije — konačne cene sa osnovnom ugradnjom pored razvodne table; šabloni papira su besplatni za sve. Cenu sa svim dodacima znaš pre početka radova: tačan iznos potvrđujemo na proceni, pre bilo kakvog potpisa. Bez sitnih slova."
+  },
+  "131wajb": {
+   "ru": "Зарядка дома у сотрудника или на парковке компании",
+   "sr": "Punjenje kod kuće zaposlenog ili na parkingu firme"
   },
   "1367beu": {
    "ru": "Сколько кВт нужно гаражу на 10, 20 или 50 зарядок с управлением мощностью: ночной расчёт, правила из практики ЕС и когда нужно увеличение мощности.",
@@ -85,21 +117,33 @@
    "ru": "wallbox 11 кВт — 104.000 RSD, итоговая цена: трёхфазная зарядка, которая за ночь заряжает пустую машину;",
    "sr": "wallbox 11 kW — 104.000 RSD, konačna cena: trofazni punjač koji prazan auto napuni preko noći;"
   },
-  "icsd4b": {
-   "ru": "около 160.000–211.000 RSD",
-   "sr": "oko 160.000–211.000 RSD"
+  "13crc54": {
+   "ru": "Общая часть растёт медленнее числа участников: для 5 участников она составляет около 280.000–557.000 RSD, а для 20 — около 623.000–1.055.000 RSD. При делении на участников на каждого приходится всё меньшая доля. Но место в пакете ZGRADA не стоит меньше 96.000 RSD: в этом примере столько стоит усиленная розетка уже при 10 участниках.",
+   "sr": "Zajednički deo raste sporije od broja učesnika: za 5 učesnika iznosi oko 280.000–557.000 RSD, a za 20 učesnika oko 623.000–1.055.000 RSD. Kad se podeli na učesnike, na svakog pada sve manji deo. Cena mesta u paketu ZGRADA ipak ne pada ispod 96.000 RSD: u ovom primeru toliko košta pojačana utičnica već sa 10 učesnika."
   },
   "13d4w5i": {
    "ru": "Короткий опрос: узнай, какой комплект подходит твоему гаражу или парковочному месту и сколько ты экономишь.",
    "sr": "Kratki upitnik: saznaj koji komplet odgovara tvojoj garaži ili parking mestu i koliko štediš."
   },
+  "13hbc2p": {
+   "ru": "около 18.000–28.000 RSD",
+   "sr": "oko 18.000–28.000 RSD"
+  },
+  "13ms9mb": {
+   "ru": "Можно. В магазине есть домашние и переносные зарядки, кабели и аксессуары, доставка по Сербии бесплатная. К заказу можно добавить установку — от 24.000 RSD.",
+   "sr": "Možeš. U prodavnici su kućni i prenosni punjači, kablovi i oprema, a dostava po Srbiji je besplatna. Ugradnju možeš dodati uz porudžbinu — od 24.000 RSD."
+  },
+  "13rdfwm": {
+   "ru": "Дом, отель, гараж или компания?",
+   "sr": "Zgrada, hotel, garaža ili firma?"
+  },
   "13sgm1x": {
    "ru": "Расчёт за электричество каждый месяц, мониторинг, сервис вне очереди, проверка перед зимой, продлённая гарантия и перенос комплекта при переезде.",
    "sr": "Obračun sa izveštajem, nadzor, prioritetni servis, zimska provera, produžena garancija i prenos pri selidbi."
   },
-  "1orzrkm": {
-   "ru": "Общая инфраструктура: 390.000–778.000 RSD",
-   "sr": "Zajednička infrastruktura: 390.000–778.000 RSD"
+  "13yr8bp": {
+   "ru": "Усиленная розетка или wallbox 11 кВт с базовым монтажом рядом с электрощитом. Цена итоговая.",
+   "sr": "Pojačana utičnica ili wallbox 11 kW sa osnovnom ugradnjom pored razvodne table. Cena je konačna."
   },
   "14b8bxb": {
    "ru": "Усиленная линия или смарт-wallbox 11 кВт с сертифицированным MID-счётчиком, техническим описанием монтажа и шаблонами документов для собрания жильцов — монтаж за 1 день.",
@@ -109,9 +153,13 @@
    "ru": "Зарядка с MID-счётчиком там, где служебная машина стоит ночью, — у сотрудника дома или на парковке компании, по всей Сербии. Оценка на месте стоит 2.990 RSD (итоговая цена) и засчитывается в стоимость установки; отвечаем в течение 48 часов.",
    "sr": "Punjač sa MID brojilom na mestu gde službeni auto stoji noću — kod zaposlenog ili na parkingu firme, u celoj Srbiji. Procena na licu mesta košta 2.990 RSD (konačna cena) i uračunava se u cenu ugradnje; javljamo se u roku od 48h."
   },
-  "tup9pu": {
-   "ru": "Усиленная розетка: 96.000–151.000 RSD",
-   "sr": "Pojačana utičnica: 96.000–151.000 RSD"
+  "14e6p99": {
+   "ru": "Зарядка на 11 или 22 кВт дома",
+   "sr": "Punjač od 11 ili 22 kW kod kuće"
+  },
+  "14lkbde": {
+   "ru": "Для установки общей линии и зарядок и платы их владельцев достаточно простого большинства голосов присутствующих при кворуме (Закон о жилье и содержании зданий, ст. 42 п. 1 пп. 16 и ст. 44 п. 1). Если участники получают места в общем гараже в исключительное пользование, это распоряжение общими частями, и нужны две трети от общего числа голосов (ст. 44 п. 2). Решение, принятое двумя третями всех голосов, действует в обоих случаях.",
+   "sr": "Za ugradnju zajedničke linije i punjača i za naknadu njihovih vlasnika dovoljna je obična većina glasova prisutnih, uz kvorum (Zakon o stanovanju i održavanju zgrada, čl. 42 st. 1 tač. 16 i čl. 44 st. 1). Ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, to je raspolaganje zajedničkim delovima i traži dve trećine ukupnog broja glasova (čl. 44 st. 2). Odluka sa dve trećine svih glasova važi u oba slučaja."
   },
   "14oqkq2": {
    "ru": "Вместе со сметой получишь техническое описание установки. Шаблоны для владельца гаража или собрания жильцов — согласие, проект решения и пункт повестки дня — бесплатны для всех. Заполняешь и передаёшь их ты или управляющий домом. От имени дома мы не выступаем, но даём всё, что нужно для этого разговора.",
@@ -125,6 +173,10 @@
    "ru": "Место у сотрудника дома стоит столько же, сколько пакет. Если на парковке компании несколько мест, к цене добавляется общая инфраструктура. Цены итоговые, без НДС: предприниматель не плательщик НДС.",
    "sr": "Kod kuće zaposlenog mesto košta kao paket. Za više mesta na parkingu firme dodaje se zajednička infrastruktura. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
   },
+  "14wxqhw": {
+   "ru": "Пример: отель с 6 местами на открытой парковке, со стойками и распределительным щитом в 10–30 м, обходится примерно в 1.048.000–1.302.000 RSD без земляных и асфальтовых работ.",
+   "sr": "Primer: hotel sa 6 mesta na otvorenom parkingu, sa stubićima i razvodnom tablom na 10–30 m, košta oko 1.048.000–1.302.000 RSD, bez iskopa i asfalta."
+  },
   "14xauk1": {
    "ru": "990 RSD в месяц, первые 2 месяца 0 RSD, без договорных обязательств: расчёт, мониторинг, сервис вне очереди, проверка перед зимой и продлённая гарантия. Комплект работает и без подписки.",
    "sr": "990 RSD mesečno, prva 2 meseca 0 RSD, bez ugovorne obaveze: obračun, nadzor, prioritetni servis, zimska provera i produžena garancija. Komplet radi i bez pretplate."
@@ -133,13 +185,17 @@
    "ru": "Примеры из калькулятора для wallbox на 11 кВт, итоговые цены:",
    "sr": "Primeri iz kalkulatora za wallbox od 11 kW, konačne cene:"
   },
+  "1563iob": {
+   "ru": "Домашняя зарядка с установкой или только зарядка из магазина. MID-счётчик и точный отчёт каждый месяц — легально и до 10 раз дешевле публичных зарядок.",
+   "sr": "Kućni punjač sa ugradnjom ili samo punjač iz prodavnice. MID brojilo i mesečni obračun do dinara — legalno i do 10× jeftinije od javnog punjenja."
+  },
+  "1589akj": {
+   "ru": "Открыть магазин",
+   "sr": "Otvori prodavnicu"
+  },
   "15e1lfi": {
    "ru": "Комплект для места, общая инфраструктура и увеличение мощности: примеры цен для отеля, гаража, компании, новостройки и многоквартирного дома, с НДС.",
    "sr": "Paket za mesto, zajednička infrastruktura i povećanje snage: primeri cena za hotel, garažu, firmu, novogradnju i stambenu zgradu, sa PDV-om."
-  },
-  "ecn58z": {
-   "ru": "Четыре места в гараже, распределительный щит в 10–30 м: около 640.000–842.000 RSD, то есть около 160.000–211.000 RSD за место.",
-   "sr": "Četiri mesta u garaži, sa razvodnom tablom udaljenom 10–30 m: oko 640.000–842.000 RSD, odnosno oko 160.000–211.000 RSD po mestu."
   },
   "15tz5mi": {
    "ru": "Wallbox Pulsar Max с базовым монтажом рядом с электрощитом: 155.000 RSD; со счётчиком PowerBoost (динамическое управление мощностью и зарядка от солнечных панелей) — 195.000 RSD. MID-счётчик +10.000 RSD. Цены итоговые.",
@@ -149,9 +205,9 @@
    "ru": "На участника, итоговая цена",
    "sr": "Po učesniku, konačna cena"
   },
-  "1b9heic": {
-   "ru": "Общая инфраструктура: 224.000–426.000 RSD",
-   "sr": "Zajednička infrastruktura: 224.000–426.000 RSD"
+  "15wnkrf": {
+   "ru": "Установка",
+   "sr": "Ugradnja"
   },
   "16hmcu2": {
    "ru": "Evolako ставит зарядку с MID-счётчиком дома у сотрудника или на парковке компании — по всей Сербии. По подписке компания каждый месяц получает расчёт по каждому месту в PDF и CSV.",
@@ -173,17 +229,21 @@
    "ru": "3 вопроса, полминуты: узнай, какой комплект подходит твоему гаражу или парковочному месту и сколько ты экономишь. Рекомендация на экране, без обязательств.",
    "sr": "3 pitanja, pola minuta: saznaj koji komplet odgovara tvojoj garaži ili parking mestu i koliko štediš. Preporuka na ekranu, bez obaveza."
   },
+  "175xzyp": {
+   "ru": "Налоги и документы до первой компенсации",
+   "sr": "Porez i papiri pre prve naknade"
+  },
+  "17c3pem": {
+   "ru": "MID — обозначение европейской Директивы об измерительных приборах 2014/32/EU, а в Сербии эту же область регулируют Правила об измерительных приборах («Службени гласник РС» 3/2018), согласованные с этой директивой. Счётчик, по которому вы выставляете электричество другому лицу, подлежит законодательному метрологическому контролю (ст. 3 Закона о метрологии): соответствующий счётчик с маркировкой, предписанной в Сербии, первично не поверяется, а дальше поверяется каждые 12 лет (Правила о видах измерительных приборов, подлежащих законодательному контролю, ст. 3 и 5).",
+   "sr": "MID je oznaka evropske Direktive o mernim instrumentima 2014/32/EU, a u Srbiji istu oblast uređuje Pravilnik o merilima („Sl. glasnik RS“, br. 3/2018), usklađen sa tom direktivom. Brojilo po kome drugom licu naplaćujete struju podleže zakonskoj kontroli (čl. 3 Zakona o metrologiji): usaglašeno brojilo sa oznakama propisanim u Srbiji prvi put se ne overava, a posle se overava svakih 12 godina (Pravilnik o vrstama merila koja podležu zakonskoj kontroli, čl. 3 i 5)."
+  },
   "17cuk0i": {
    "ru": "Цена пакета итоговая и включает базовую установку: зарядка на стене рядом с электрощитом, до 2 м кабеля, УЗО и автомат. Если твоё место дальше от щита, кабель, кабель-каналы, проход через стену или новый щит считаем отдельно — на осмотре, до начала работ, так что сумму знаешь заранее. Шаблоны документов бесплатны для всех:",
    "sr": "Cena paketa je konačna i uključuje osnovnu ugradnju: punjač na zidu pored razvodne table, do 2 m kabla, FID zaštitu i automat. Ako je tvoje mesto dalje od table, kabl, kanalice, prolaz kroz zid ili novu tablu računamo posebno — na proceni, pre početka radova, pa iznos znaš unapred. Šabloni papira su besplatni za sve:"
   },
-  "ghrv90": {
-   "ru": "Подготовка мест и общая инфраструктура: 1.509.000–2.240.000 RSD",
-   "sr": "Priprema mesta i zajednička infrastruktura: 1.509.000–2.240.000 RSD"
-  },
-  "1kp1r3y": {
-   "ru": "Два места рядом с распределительным щитом: около 219.000–242.000 RSD.",
-   "sr": "Dva mesta pored razvodne table: oko 219.000–242.000 RSD."
+  "17ea1gb": {
+   "ru": "Около 174.000–217.000 RSD за место",
+   "sr": "Po mestu oko 174.000–217.000 RSD"
   },
   "17rov58": {
    "ru": "Монтаж зарядки, которая у тебя уже есть (маркировка CE и защита от постоянного тока утечки 6 мА), рядом с электрощитом: до 2 м кабеля, УЗО и автомат — 24.000 RSD. Цены итоговые.",
@@ -193,6 +253,10 @@
    "ru": "Факты, готовые тексты на трёх языках, логотипы и цвета — и как нам сотрудничать.",
    "sr": "Činjenice, gotovi tekstovi na tri jezika, logotipi i boje — i kako da sarađujemo."
   },
+  "17ziwrb": {
+   "ru": "Сайт evolako.rs ведёт предприниматель ANDREI SMEKHOV PR NOVI SAD, Katolička porta 6/3, 21000 Novi Sad, Сербия, регистрационный номер 68853834, налоговый номер (PIB) 116047038, работающий под обозначением Evolako («Evolako»). Пользуясь сайтом, ты принимаешь эти условия.",
+   "sr": "Sajt evolako.rs vodi preduzetnik ANDREI SMEKHOV PR NOVI SAD, Katolička porta 6/3, 21000 Novi Sad, matični broj 68853834, PIB 116047038, koji posluje pod oznakom Evolako („Evolako“). Korišćenjem sajta prihvataš ove uslove."
+  },
   "187x08a": {
    "ru": "Контакты — Evolako",
    "sr": "Kontakt — Evolako"
@@ -201,13 +265,13 @@
    "ru": "Пример из калькулятора: гараж до 30 мест, электрощит в 10–30 м, итоговая цена на одного участника:",
    "sr": "Primer iz kalkulatora za garažu do 30 mesta, sa razvodnom tablom udaljenom 10–30 m, konačna cena po učesniku:"
   },
-  "1rtgnqq": {
-   "ru": "Итого около 640.000–842.000 RSD",
-   "sr": "Ukupno oko 640.000–842.000 RSD"
+  "18hqhug": {
+   "ru": "Подписка по желанию",
+   "sr": "Pretplata po izboru"
   },
-  "1oeg01b": {
-   "ru": "Wallbox 11 кВт: 142.000–185.000 RSD на участника",
-   "sr": "Wallbox 11 kW: 142.000–185.000 RSD po učesniku"
+  "18rnv0v": {
+   "ru": "Зарядка с установкой",
+   "sr": "Punjač sa ugradnjom"
   },
   "18uwyw1": {
    "ru": "Провести электричество в гараж — самая большая часть работы, и платить за неё ради одного места нет смысла. Поэтому есть пакет ZGRADA: от 2 до 6 мест за один раз, от 96.000 RSD за место. Шаблоны документов для собрания жильцов (скупштины) бесплатны для всех, а дому это ничего не стоит. Если желающий пока только ты, на осмотре посчитаем и вариант для одного места.",
@@ -221,25 +285,45 @@
    "ru": "Смарт-wallbox Iocharger 11 кВт (OCPP, Type 2, кабель 5 м) с базовым монтажом рядом с электрощитом (до 2 м кабеля, УЗО и автомат): 94.000 RSD; 104.000 RSD с MID-счётчиком для расчёта. Шаблоны документов в комплекте. Все цены с НДС.",
    "sr": "Iocharger 11 kW smart wallbox (OCPP, Type 2, kabl 5 m) sa osnovnom ugradnjom pored razvodne table (do 2 m kabla, FID zaštita i automat): 94.000 RSD; 104.000 RSD uz MID brojilo za obračun. Šabloni papira su uz to. Sve sa PDV-om."
   },
+  "198jyky": {
+   "ru": "если сотрудник пользуется служебной машиной и в личных целях, это облагается отдельно: 1% рыночной стоимости автомобиля в месяц (ст. 14a Закона о налоге на доходы граждан);",
+   "sr": "ako zaposleni službeni auto koristi i privatno, to se oporezuje posebno: 1% tržišne vrednosti vozila mesečno (čl. 14a Zakona o porezu na dohodak građana);"
+  },
+  "19d8o0p": {
+   "ru": "Бесплатная доставка",
+   "sr": "Besplatna dostava"
+  },
   "19fy39l": {
    "ru": "Сервисный слой домашней зарядки электромобилей в многоквартирных домах Сербии: сертифицированный учёт MID, шаблоны для собрания жильцов и подписка с мониторингом, сервисом и расширенной гарантией.",
    "sr": "Servisni sloj kućnog punjenja električnih automobila u stambenim zgradama u Srbiji: sertifikovano MID merenje, šabloni za skupštinu i pretplata sa monitoringom, servisom i produženom garancijom."
+  },
+  "19jhblb": {
+   "ru": "Tesla, BYD, VW, Renault и другие модели",
+   "sr": "Tesla, BYD, VW, Renault i drugi modeli"
   },
   "19olyf7": {
    "ru": "Только монтаж — от 24.000 RSD · START — 39.000 RSD · WALLBOX 11 кВт — от 94.000 RSD · ZGRADA — от 96.000 RSD за место. Цены итоговые, в них входит базовый монтаж рядом с электрощитом; шаблоны документов бесплатны для всех.",
    "sr": "Samo ugradnja od 24.000 RSD · START 39.000 RSD · WALLBOX 11 kW od 94.000 RSD · ZGRADA od 96.000 RSD po mestu. Cene su konačne i uključuju osnovnu ugradnju pored razvodne table; šabloni papira su besplatni za sve."
   },
-  "1hyhsq6": {
-   "ru": "Около 18.000–28.000 RSD за подготовленное место",
-   "sr": "Po pripremljenom mestu oko 18.000–28.000 RSD"
+  "19uqhu7": {
+   "ru": "MID-счётчик, ежемесячный отчёт и налог на компенсацию за электричество.",
+   "sr": "MID brojilo, mesečni obračun i porez na naknadu troška struje."
   },
   "19w7vgm": {
    "ru": "Городской пляж, Чачак",
    "sr": "Gradska plaža Čačak"
   },
+  "19wrgdr": {
+   "ru": "Закон о фискализации, ст. 3 и 4",
+   "sr": "Zakon o fiskalizaciji, čl. 3 i 4"
+  },
   "1a279sb": {
    "ru": "Заявка по рекомендации",
    "sr": "Preporuka prijava"
+  },
+  "1a5fu18": {
+   "ru": "Публичные зарядки в Сербии, с ценами",
+   "sr": "Javni punjači u Srbiji, sa cenama"
   },
   "1aebgll": {
    "ru": "Wallbox Pulsar Max с базовым монтажом рядом с электрощитом: 155.000 RSD; со счётчиком PowerBoost (динамическое управление мощностью и зарядка от солнечных панелей) — 195.000 RSD. MID-счётчик +10.000 RSD. Все цены с НДС.",
@@ -249,10 +333,6 @@
    "ru": "Итого 520.000 RSD",
    "sr": "Ukupno 520.000 RSD"
   },
-  "1vnhmvm": {
-   "ru": "Когда часть автомобилей заряжается на парковке компании, там тоже у каждого места свой MID-счётчик, а управление мощностью делит мощность существующего подключения между зарядками. Пример: 3 места на парковке с распределительным щитом в 10–30 м и 5 сотрудников, которые заряжаются дома, обойдутся примерно в 1.050.000–1.230.000 RSD. Для другого числа мест ориентировочную цену покажет ",
-   "sr": "Kad se deo automobila puni na parkingu firme, i tamo svako mesto dobija svoje MID brojilo, a upravljanje snagom deli snagu postojećeg priključka između punjača. Primer: 3 mesta na parkingu, sa razvodnom tablom udaljenom 10–30 m, i 5 zaposlenih koji pune kod kuće koštaju oko 1.050.000–1.230.000 RSD. Za drugi broj mesta okvirnu cenu daje"
-  },
   "1arlvy4": {
    "ru": "Владелец парковочного места заказывает зарядку, когда покупает электромобиль. Для своего места он выбирает комплект (цены итоговые): усиленную розетку с MID-счётчиком за 39.000 RSD или wallbox 11 кВт с MID-счётчиком за 104.000 RSD. Это базовый монтаж от коробки у его места, он занимает один рабочий день. При продаже квартир и парковочных мест это конкретный ответ на вопрос, где покупатель будет заряжать машину: место подготовлено, а цена зарядки известна заранее.",
    "sr": "Vlasnik parking mesta punjač naručuje kad kupi električni auto. Za svoje mesto bira paket po konačnoj ceni: pojačanu utičnicu sa MID brojilom za 39.000 RSD ili wallbox 11 kW sa MID brojilom za 104.000 RSD. Ugradnja ide od kutije kod njegovog mesta, osnovnom ugradnjom, i traje jedan radni dan. U prodaji stanova i garažnih mesta to je konkretan odgovor na pitanje gde će kupac puniti auto: mesto je pripremljeno, a cena punjača poznata unapred."
@@ -260,6 +340,10 @@
   "1awl531": {
    "ru": "место с wallbox и MID-счётчиком, итоговая цена",
    "sr": "mesto sa wallboxom i MID brojilom, konačna cena"
+  },
+  "1awxjd0": {
+   "ru": "Для установки розетки или зарядки с MID-счётчиком и платы, которую вносит её пользователь, достаточно простого большинства присутствующих при кворуме (ст. 42 п. 1 пп. 16, ст. 44 п. 1 и ст. 45). Если решение даёт соседу ещё и исключительное пользование общим местом в гараже, это распоряжение общей частью, и нужно 2/3 от общего числа голосов (ст. 44 п. 2). Поэтому надёжнее всего, чтобы предложение получило 2/3 всех голосов: такое решение действует в обоих случаях.",
+   "sr": "Za postavljanje utičnice ili punjača sa MID brojilom i za naknadu koju plaća njegov korisnik dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16, čl. 44 st. 1 i čl. 45). Ako odluka komšiji daje i isključivo korišćenje zajedničkog mesta u garaži, to je raspolaganje zajedničkim delom i traži 2/3 ukupnog broja glasova (čl. 44 st. 2). Zato je najsigurnije da predlog dobije 2/3 svih glasova: takva odluka važi u oba slučaja."
   },
   "1b5ound": {
    "ru": "Общая розетка подключена к счётчику дома, поэтому за зарядку соседа платят все. Что может собрание жильцов, почему основа договорённости — MID-счётчик и как дому договориться за пять шагов.",
@@ -269,6 +353,10 @@
    "ru": "В гараже жилого дома общую линию оплачивают только жильцы, которые подключаются, — дому она ничего не стоит. Каждый участник платит за свой пакет и свою долю общей линии. Пример для гаража до 30 мест с электрощитом в 10–30 м, итоговая цена на одного участника:",
    "sr": "U garaži stambene zgrade zajedničku liniju plaćaju samo stanari koji se priključe, pa zgradu to ne košta ništa. Svaki učesnik snosi cenu svog paketa i svoj deo zajedničke linije. Primer za garažu do 30 mesta i razvodnu tablu na 10–30 m, konačna cena po učesniku:"
   },
+  "1b9heic": {
+   "ru": "Общая инфраструктура: 224.000–426.000 RSD",
+   "sr": "Zajednička infrastruktura: 224.000–426.000 RSD"
+  },
   "1bjse2t": {
    "ru": "Цена за одного жильца, итоговая — дом ничего не платит",
    "sr": "Po učesniku, konačna cena — zgrada ne plaća ništa"
@@ -277,9 +365,9 @@
    "ru": "Цены итоговые, без НДС: предприниматель не плательщик НДС. Цена комплекта включает базовый монтаж рядом с распределительным щитом: до 2 м кабеля, УЗО и автомат. Если место дальше от щита, кабель, кабель-каналы, проход через стену или новый щит считаем при оценке на объекте, до начала работ.",
    "sr": "Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a. Cena paketa uključuje osnovnu ugradnju pored razvodne table: do 2 m kabla, FID zaštitu i automat. Ako je mesto dalje od table, kabl, kanalice, prolaz kroz zid ili novu tablu računamo na proceni, pre početka radova."
   },
-  "14wxqhw": {
-   "ru": "Пример: отель с 6 местами на открытой парковке, со стойками и распределительным щитом в 10–30 м, обходится примерно в 1.048.000–1.302.000 RSD без земляных и асфальтовых работ.",
-   "sr": "Primer: hotel sa 6 mesta na otvorenom parkingu, sa stubićima i razvodnom tablom na 10–30 m, košta oko 1.048.000–1.302.000 RSD, bez iskopa i asfalta."
+  "1c39iyj": {
+   "ru": "Закон об обязательных взносах на социальное страхование, ст. 13",
+   "sr": "Zakon o doprinosima za obavezno socijalno osiguranje, čl. 13"
   },
   "1c3lpzm": {
    "ru": "По состоянию на 29.10.2026",
@@ -289,6 +377,14 @@
    "ru": "Цены итоговые?",
    "sr": "Da li su cene konačne?"
   },
+  "1c6xdmm": {
+   "ru": "Зарядка подключается к вашему счётчику, MID-счётчик учитывает расход, а арендатор платит за электричество вместе с арендой по цене из вашего счёта. Что закрепить письменно и как начисляются НДС и фискальный чек.",
+   "sr": "Punjač ide na vaše brojilo, MID brojilo meri potrošnju, a zakupac struju plaća uz kiriju po ceni sa vašeg računa. Šta dogovoriti pisano i kako se obračunavaju PDV i fiskalni račun."
+  },
+  "1c9fwq4": {
+   "ru": "Нужна только зарядка?",
+   "sr": "Treba ti samo punjač?"
+  },
   "1c9ptan": {
    "ru": "Усиленная розетка на отдельной линии, УЗО (тип A + DC), сертифицированный MID-счётчик и базовый монтаж рядом с электрощитом (до 2 м кабеля); шаблоны документов бесплатны для всех. Кабель до более удалённого места и прочие работы — по оценке, до начала работ. Цены итоговые.",
    "sr": "Pojačana utičnica na namenskoj liniji, FID zaštita (tip A + DC), sertifikovano MID brojilo i osnovna ugradnja pored razvodne table (do 2 m kabla); šabloni papira su besplatni za sve. Kabl do udaljenijeg mesta i ostali radovi — po proceni, pre početka radova. Cene su konačne."
@@ -297,21 +393,29 @@
    "ru": "Заявка от дома",
    "sr": "Prijava zgrade"
   },
+  "1cfrnvd": {
+   "ru": "от 39.000 RSD",
+   "sr": "od 39.000 RSD"
+  },
+  "1ckqito": {
+   "ru": "Закон о налоге на доходы граждан (в редакции по «Службени гласник РС» № 80/2026), ст. 14a, 16 и 18",
+   "sr": "Zakon o porezu na dohodak građana (zaključno sa „Sl. glasnik RS“, br. 80/2026), čl. 14a, 16 i 18"
+  },
+  "1cmqlab": {
+   "ru": "Чем больше участников, тем меньше доля линии на одно место. Например, при 10 участниках общая линия в гараже до 30 мест стоит около 387.000–805.000 RSD и делится на всех десятерых. Ориентировочную цену для своего гаража рассчитайте в ",
+   "sr": "Kad je učesnika više, deo linije po mestu je manji. Sa 10 učesnika, na primer, zajednička linija u garaži do 30 mesta košta oko 387.000–805.000 RSD i deli se na svih deset. Za svoju garažu izračunajte okvirnu cenu u"
+  },
   "1cqrcm": {
    "ru": "за место, с долей общей линии, итоговая цена",
    "sr": "po mestu, sa delom zajedničke linije, konačna cena"
   },
-  "1j3yxad": {
-   "ru": "Итого около 1.048.000–1.302.000 RSD",
-   "sr": "Ukupno oko 1.048.000–1.302.000 RSD"
+  "1d15sbe": {
+   "ru": "Кабели и аксессуары",
+   "sr": "Kablovi i oprema"
   },
-  "svx15h": {
-   "ru": "Общая инфраструктура на парковке, до электрощита 10–30 м: 218.000–398.000 RSD",
-   "sr": "Zajednička infrastruktura na parkingu, razvodna tabla na 10–30 m: 218.000–398.000 RSD"
-  },
-  "jl7ciz": {
-   "ru": "Итого около 1.164.000–1.516.000 RSD",
-   "sr": "Ukupno oko 1.164.000–1.516.000 RSD"
+  "1d42gjx": {
+   "ru": "Если вместе с 10 зарядками подготовить в гараже ещё 20 мест на будущее, с трассой и коробкой, цена — около 1.794.000–2.153.000 RSD. На любое из этих 20 мест зарядку потом ставят базовым монтажом по цене комплекта.",
+   "sr": "Ako se uz 10 punjača u garaži pripremi još 20 mesta za kasnije, sa trasom i kutijom, cena je oko 1.794.000–2.153.000 RSD. Na svako od tih 20 mesta punjač se kasnije postavlja osnovnom ugradnjom, po ceni paketa."
   },
   "1d86mbz": {
    "ru": "План для управляющих: заявки жильцов, оценка гаража, шаблоны и решение собрания, монтаж и расчёт по MID-счётчику. Расходы несут участники, а не дом.",
@@ -329,21 +433,29 @@
    "ru": "От нас: техническое описание монтажа (что ставим, трасса, мощность и учёт), договор на монтаж и расчёт и, после монтажа, исполнительная документация. Шаблоны бесплатны для всех, даже если ставим не мы, а заполняешь их ты: для собрания — проект решения, пункт повестки и ответы на вопросы жильцов, с чек-листом; для владельца арендованного гаража — согласие. Проект решения перед собранием проверь с управляющим. Все шаблоны здесь:",
    "sr": "Od nas: tehnički opis ugradnje (šta se ugrađuje, trasa, snaga i merenje), ugovor o ugradnji i obračunu i, posle ugradnje, dokumentaciju o izvedenim radovima. Šabloni su besplatni za sve, i bez ugradnje kod nas, a popunjavaš ih ti: za skupštinu — predlog odluke, tačka dnevnog reda i odgovori na pitanja stanara, uz čeklistu; za vlasnika iznajmljene garaže — saglasnost. Predlog odluke pre sednice proveri sa upravnikom. Svi šabloni su ovde:"
   },
+  "1dh3ajo": {
+   "ru": "Решение нельзя гарантировать заранее, но конкретное предложение с учётом имеет больше шансов, чем общий спор. Если предложение не прошло, ничего не делай с общей проводкой сам: о вещах на общих частях решает собрание (ст. 42 п. 1 пп. 16). Дополни предложение ответами на возражения соседей и вынеси его снова на следующем собрании.",
+   "sr": "Odluka se ne može unapred garantovati, ali konkretan predlog sa merenjem ima više šanse od opšte rasprave. Ako predlog ne prođe, ne preduzimaj ništa sam na zajedničkoj instalaciji, jer o stvarima na zajedničkim delovima odlučuje skupština (čl. 42 st. 1 tač. 16). Predlog dopuni odgovorima na primedbe komšija i iznesi ga ponovo na sledećoj sednici."
+  },
   "1dnj5p2": {
    "ru": "Калькулятор считает цену за место для жилого дома, отеля, гаража, новостройки или компании — по тем же правилам, что и примеры выше. Точная цена будет в смете после осмотра.",
    "sr": "Kalkulator računa cenu po mestu za zgradu, hotel, garažu, novogradnju ili firmu, po istim pravilima kao u primerima iznad. Tačnu cenu dobijate u ponudi posle procene."
+  },
+  "1dv9wy7": {
+   "ru": "подпишите с сотрудником письменное соглашение: кто может заряжаться на этом месте, кому принадлежат зарядка и счётчик и что с ними будет, если сотрудник уйдёт из компании или переедет;",
+   "sr": "sa zaposlenim potpišite pisani sporazum: ko sme da puni na tom mestu, čiji su punjač i brojilo i šta biva sa njima kad zaposleni napusti firmu ili se preseli;"
   },
   "1dxtri5": {
    "ru": "Зарядки для гаражей, корпоративных парковок и гаражей под аренду: MID-счётчик на каждом месте, управление мощностью и ежемесячный расчёт по каждому пользователю, без наценки.",
    "sr": "Punjači za garaže, parkinge firmi i garaže za izdavanje: MID brojilo na svakom mestu, upravljanje snagom i mesečni obračun po korisniku, bez marže."
   },
-  "mlauzb": {
-   "ru": "Wallbox 11 кВт: 142.000–185.000 RSD",
-   "sr": "Wallbox 11 kW: 142.000–185.000 RSD"
-  },
   "1e5iyvv": {
    "ru": "Магазин (shop.evolako.rs) — бронь, запрос по модели, запрос от компании и «Сообщить мне»: имя, номер телефона или e-mail, город, если ты его укажешь, выбранные товары и количество, нужен ли монтаж, сообщение, а для запроса от компании — название компании и PIB. Используем их только чтобы подтвердить цену и срок, ответить на запрос и подготовить предложение.",
    "sr": "Prodavnica (shop.evolako.rs) — rezervacija, upit za model, upit firme i „Obavesti me“: ime, broj telefona ili e-mail, grad ako ga upišeš, izabrani proizvodi i količina, da li želiš i ugradnju, poruka, a za upit firme i naziv firme i PIB. Koristimo ih samo da bismo potvrdili cenu i rok, odgovorili na upit i pripremili ponudu."
+  },
+  "1ec10fx": {
+   "ru": "Решения для компаний и домов →",
+   "sr": "Rešenja za firme i zgrade →"
   },
   "1em1aj2": {
    "ru": "Установка зарядок для электромобилей с учётом MID",
@@ -373,13 +485,13 @@
    "ru": "Зарядки для отелей, гаражей, новостроек, многоквартирных домов и компаний: MID-счётчик на каждом месте, управление мощностью и ежемесячный расчёт. Открытые итоговые цены.",
    "sr": "Punjači za hotele, garaže, novogradnju, stambene zgrade i firme: MID brojilo na svakom mestu, upravljanje snagom i mesečni obračun. Javne i konačne cene."
   },
+  "1fa96xz": {
+   "ru": "выплачивайте компенсацию как зарплату: сумма пересчитывается в брутто, а компания платит налог 10% (ст. 16 Закона о налоге на доходы граждан) и взносы (ст. 13 Закона об обязательных взносах на социальное страхование);",
+   "sr": "naknadu isplaćujte kao zaradu: iznos se preračunava u bruto, a firma plaća porez od 10% (čl. 16 Zakona o porezu na dohodak građana) i doprinose (čl. 13 Zakona o doprinosima za obavezno socijalno osiguranje);"
+  },
   "1fc1syr": {
    "ru": "Итого",
    "sr": "Ukupno"
-  },
-  "58whv8": {
-   "ru": "Для одного-двух мест рядом с распределительным щитом общая часть не нужна: отель с 2 такими местами обходится примерно в 219.000–242.000 RSD. Когда мест больше или они дальше от щита, добавляется инфраструктура, которая обслуживает все места:",
-   "sr": "Za jedno ili dva mesta pored razvodne table zajednički deo nije potreban: hotel sa 2 takva mesta košta oko 219.000–242.000 RSD. Kad je mesta više ili su dalje od razvodne table, dodaje se infrastruktura koja služi svim mestima:"
   },
   "1ff4d9l": {
    "ru": "Работаем по всей Сербии. Монтаж одного места — один рабочий день, а остальной срок в основном зависит от того, когда соберётся собрание жильцов.",
@@ -389,13 +501,25 @@
    "ru": "Wallbox Plus — 4G, RFID и экран",
    "sr": "Wallbox Plus — 4G, RFID i ekran"
   },
-  "yi3hm4": {
-   "ru": "Общая инфраструктура со стойками: 600.000–945.000 RSD",
-   "sr": "Zajednička infrastruktura sa stubovima: 600.000–945.000 RSD"
+  "1fkxtka": {
+   "sr": "Do kada pravilo važi, piše u vodiču",
+   "ru": "До какого срока действует правило, читай в гайде"
   },
   "1fr1k72": {
    "ru": "Мы можем изменить условия; действующая версия всегда на этой странице. Применяется право Республики Сербия; споры рассматривает суд в Нови-Саде. Действует с: 29.10.2026.",
    "sr": "Uslove možemo izmeniti; važeća verzija je uvek na ovoj stranici. Primenjuje se pravo Republike Srbije; za sporove je nadležan sud u Novom Sadu. Važi od: 29.10.2026."
+  },
+  "1fvbmj9": {
+   "ru": "Комплект работает и без подписки, договора на срок нет. С подпиской ты получаешь:",
+   "sr": "Komplet radi i bez pretplate, a ugovorne obaveze nema. Sa pretplatom dobijaš:"
+  },
+  "1fwcgwr": {
+   "ru": "Цены, дом, электричество и безопасность",
+   "sr": "Cene, zgrada, struja i bezbednost"
+  },
+  "1fx1wgz": {
+   "ru": "розетка",
+   "sr": "utičnica"
   },
   "1g2ihem": {
    "ru": "Evolako на объекте",
@@ -413,17 +537,17 @@
    "ru": "Общая инфраструктура электропитания гаража и оборудование для каждого парковочного места, от 96.000 RSD за место, итоговая цена.",
    "sr": "Zajednička napojna infrastruktura garaže i oprema po parking mestu, od 96.000 RSD po mestu, konačna cena."
   },
-  "a8v8uy": {
-   "ru": "Около 143.000–182.000 RSD за место",
-   "sr": "Po mestu oko 143.000–182.000 RSD"
-  },
   "1gf5e2p": {
    "ru": "Как оборудовать гараж под аренду зарядкой: согласия, MID-счётчик на месте и электричество, которое арендатор оплачивает вместе с арендой, без наценки.",
    "sr": "Kako da garažu za izdavanje opremite punjačem: saglasnosti, MID brojilo na mestu i struja koju zakupac plaća uz kiriju, bez marže."
   },
-  "udt53t": {
-   "ru": "Весь проект, 10 розеток: 960.000–1.200.000 RSD",
-   "sr": "Ceo projekat, 10 utičnica: 960.000–1.200.000 RSD"
+  "1gi8cpx": {
+   "ru": "Только монтаж зарядки",
+   "sr": "Samo ugradnja punjača"
+  },
+  "1gwqq7l": {
+   "ru": "Около 99.000–134.000 RSD за место",
+   "sr": "Po mestu oko 99.000–134.000 RSD"
   },
   "1h1l89p": {
    "ru": "Заявка от дома не отправлена",
@@ -437,9 +561,17 @@
    "ru": "Электрик по установке зарядок — Evolako",
    "sr": "Električar za ugradnju punjača — Evolako"
   },
+  "1hpphyp": {
+   "ru": "Общая инфраструктура со стойками: 424.000–678.000 RSD",
+   "sr": "Zajednička infrastruktura sa stubovima: 424.000–678.000 RSD"
+  },
   "1hwyj5e": {
    "ru": "Коллеги из Evolako",
    "sr": "Kolege iz Evolako"
+  },
+  "1hyhsq6": {
+   "ru": "Около 18.000–28.000 RSD за подготовленное место",
+   "sr": "Po pripremljenom mestu oko 18.000–28.000 RSD"
   },
   "1i0jjrb": {
    "ru": "Если кабель идёт через общие помещения дома, нужно решение собрания жильцов, поэтому на всё уходит 4–10 недель. Шаблоны документов для собрания бесплатны для всех. Если подключаются несколько жильцов, стоимость общей линии делится между ними — тогда пакет ZGRADA стоит от 96.000 RSD за место (итоговая цена).",
@@ -469,6 +601,10 @@
    "ru": "Список населённых пунктов: Республиканский статистический институт Сербии",
    "sr": "Spisak mesta: Republički zavod za statistiku"
   },
+  "1iifk5g": {
+   "ru": "Итого около 1.794.000–2.153.000 RSD",
+   "sr": "Ukupno oko 1.794.000–2.153.000 RSD"
+  },
   "1iknw9t": {
    "ru": "Цена за подготовленное место — это общая часть, поделённая на число мест в паркинге. Общая часть — это трасса, щит для зарядок с управлением мощностью, подготовка всех мест, проект и документация. Два примера: главный электрощит в 10–30 м от паркинга, подготовлены все места, итоговые цены:",
    "sr": "Cena po pripremljenom mestu dobija se kada se zajednički deo podeli na broj mesta u garaži. Zajednički deo čine trasa, podtabla sa upravljanjem snagom, priprema svih mesta, projekat i dokumentacija. Dva primera sa razvodnom tablom na 10–30 m od garaže, sva mesta pripremljena, konačne cene:"
@@ -481,6 +617,22 @@
    "ru": "Оплата за каждую установку по рыночным ценам, оплачиваемый выезд на оценку, материалы — наши. Вся Сербия. Откликнись через форму.",
    "sr": "Plaćanje po ugradnji, po tržišnim cenama, plaćen izlazak na procenu, materijal obezbeđujemo mi. Cela Srbija. Prijavi se preko forme."
   },
+  "1izr2v1": {
+   "ru": "Это список тем, а не шаблон договора: внесите их в договор аренды или в дополнительное соглашение, которое подписывают обе стороны. У страховщика спросите, покрывает ли страховой полис гаража и зарядку.",
+   "sr": "Ovo je spisak tema, a ne šablon ugovora: upišite ih u ugovor o zakupu ili u aneks koji potpisuju obe strane. Osiguravača pitajte da li polisa za garažu obuhvata i punjač."
+  },
+  "1j3yxad": {
+   "ru": "Итого около 1.048.000–1.302.000 RSD",
+   "sr": "Ukupno oko 1.048.000–1.302.000 RSD"
+  },
+  "1je366d": {
+   "sr": "obračunska snaga posle 2026",
+   "ru": "расчётная мощность после 2026 года"
+  },
+  "1jf8qyu": {
+   "ru": "Только зарядка",
+   "sr": "Samo punjač"
+  },
   "1jga2og": {
    "ru": "START 39.000 RSD, WALLBOX от 94.000 RSD — итоговые цены, с базовой установкой.",
    "sr": "START 39.000 RSD, WALLBOX od 94.000 RSD — konačne cene, sa osnovnom ugradnjom."
@@ -489,29 +641,53 @@
    "ru": "Зарядки для многоквартирных домов — для управляющих",
    "sr": "Punjači za stambene zgrade — za upravnike"
   },
-  "1y547ui": {
-   "ru": "Wallbox 11 кВт: 135.000–157.000 RSD",
-   "sr": "Wallbox 11 kW: 135.000–157.000 RSD"
+  "1juc61z": {
+   "ru": "Если зарядка у тебя уже есть:",
+   "sr": "Ako punjač već imaš:"
+  },
+  "1jyt7rc": {
+   "ru": "Закон о метрологии («Службени гласник РС» 15/2016), ст. 3",
+   "sr": "Zakon o metrologiji („Sl. glasnik RS“, br. 15/2016), čl. 3"
+  },
+  "1k0ckdb": {
+   "ru": "основание для выплаты — два документа за один месяц: отчёт по MID-счётчику (кВт·ч) и счёт сотрудника за электричество (цена);",
+   "sr": "osnov za isplatu su dva dokumenta za isti mesec: obračun po MID brojilu (kWh) i račun za struju zaposlenog (cena);"
+  },
+  "1k0fxei": {
+   "ru": "Можно купить только зарядку, без установки?",
+   "sr": "Mogu li da kupim samo punjač, bez ugradnje?"
   },
   "1k6gtlr": {
    "ru": "Пример: пять сотрудников заряжают служебные автомобили дома, с wallbox по каждому адресу. Комплекты стоят 5 × 104.000 = 520.000 RSD. Ежемесячный отчёт идёт вместе с подпиской за 990 RSD за место, всего 4.950 RSD в месяц. Цены итоговые, без НДС: предприниматель не плательщик НДС. Первые 2 месяца подписка стоит 0 RSD, без договорных обязательств.",
    "sr": "Primer: pet zaposlenih puni službene automobile kod kuće, sa wallboxom na svakoj adresi. Paketi koštaju 5 × 104.000 = 520.000 RSD. Mesečni obračun ide uz pretplatu od 990 RSD po mestu, ukupno 4.950 RSD mesečno. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a. Prva 2 meseca pretplata je 0 RSD, bez ugovorne obaveze."
   },
+  "1k7ivgw": {
+   "ru": "Домашняя зарядка для покупателей электромобилей",
+   "sr": "Kućno punjenje za kupce električnih automobila"
+  },
   "1kelog1": {
    "ru": "Оценка на месте",
    "sr": "Procena na licu mesta"
+  },
+  "1kp1r3y": {
+   "ru": "Два места рядом с распределительным щитом: около 219.000–242.000 RSD.",
+   "sr": "Dva mesta pored razvodne table: oko 219.000–242.000 RSD."
+  },
+  "1kquplg": {
+   "ru": "Кому принадлежит зарядка и что с ней будет, когда сотрудник уйдёт, запишите в письменное соглашение с сотрудником. Компенсацию за электричество для служебной машины надёжнее всего выплачивать как зарплату — с налогом и взносами, потому что Закон о налоге на доходы граждан не называет её среди необлагаемых выплат (ст. 18).",
+   "sr": "Čiji je punjač i šta biva sa njim kad zaposleni ode, upišite u pisani sporazum sa zaposlenim. Naknadu za struju kojom se puni službeni auto najsigurnije je isplaćivati kao zaradu, uz porez i doprinose, jer je Zakon o porezu na dohodak građana ne navodi među neoporezivim primanjima (čl. 18)."
   },
   "1ku7ica": {
    "ru": "Короткие новости, которые меняют домашнюю зарядку в Сербии: цены на электричество, правила для домов и гаражей, субсидии и новости Evolako — с источником и датой.",
    "sr": "Kratke vesti koje menjaju punjenje kod kuće u Srbiji: cene struje, propisi za zgrade i garaže, subvencije i novosti u Evolako, sa izvorom i datumom."
   },
-  "1kw4xur": {
-   "ru": "Мы обновляем политику по мере необходимости; действующая версия всегда на этой странице. Действует с: 29.10.2026.",
-   "sr": "Politiku ažuriramo po potrebi; važeća verzija je uvek na ovoj stranici. Važi od: 29.10.2026."
-  },
   "1kwz1dm": {
    "ru": "С кодом рекомендации: 4 месяца расчёта, мониторинга и сервиса за 0 RSD. Проверь свой гараж за полминуты.",
    "sr": "Uz kod preporuke: 4 meseca obračuna, nadzora i servisa za 0 RSD. Proveri svoju garažu za pola minuta."
+  },
+  "1l2qyyp": {
+   "ru": "Что входит в подписку →",
+   "sr": "Šta pokriva pretplata →"
   },
   "1lb3vb4": {
    "ru": "Где работаем: по всей Сербии. Напиши из любого города и пришли фото электрощита и места для зарядки — предварительная оценка по фото бесплатная, а о выезде на оценку договоримся в переписке.",
@@ -541,6 +717,10 @@
    "ru": "Зарядка с MID-счётчиком дома у сотрудника и на парковке компании. Один ежемесячный расчёт по всем местам: кВт·ч и сумма по цене электричества на каждом адресе, в PDF и CSV.",
    "sr": "Punjač sa MID brojilom kod kuće zaposlenog i na parkingu firme. Jedan mesečni obračun za sva mesta: kWh i iznos po ceni struje na svakoj adresi, u PDF i CSV formatu."
   },
+  "1meahdh": {
+   "ru": "Пять бесплатных шаблонов документов",
+   "sr": "Pet besplatnih šablona papira"
+  },
   "1mlqcug": {
    "ru": "Все материалы сайта справочные. Цены указаны в динарах и итоговые: предприниматель не плательщик НДС. Они остаются ориентировочными, пока мы не подтвердим их после осмотра на месте. Обязательства возникают только с заключением договора. Квиз и калькулятор считают примерно, по введённым данным и средним тарифам. Реальная экономия зависит от расхода, тарифов и того, как ты заряжаешься.",
    "sr": "Sadržaj sajta je informativan. Cene su iskazane u dinarima i konačne su: preduzetnik nije u sistemu PDV-a. Informativne su do potvrde procene na lokaciji; obaveze nastaju tek zaključenjem ugovora. Kviz i kalkulator daju procenu na osnovu unetih podataka i prosečnih tarifa — stvarna ušteda zavisi od potrošnje, tarifa i navika punjenja."
@@ -548,6 +728,10 @@
   "1myhva0": {
    "ru": "Потому что это настоящий выезд на место: в Белграде, Нови-Саде и Воеводине приезжаем в течение 72 ч, в других местах срок согласуем в переписке. Проверяем проводку, мощность и трассу кабеля, и ты получаешь точную смету, а не оценку по телефону. Все 2.990 RSD засчитываются в стоимость установки, так что если продолжаешь — оценка фактически бесплатная. А до этого ориентировочную оценку по фотографиям щитка и места делаем бесплатно.",
    "sr": "Zato što je to pravi izlazak na teren: u Beogradu, Novom Sadu i Vojvodini dolazimo u roku od 72 h, a u ostalim mestima termin dogovaramo u poruci. Proveravamo instalaciju, snagu i put kabla, i dobijaš tačnu ponudu, a ne procenu preko telefona. Celih 2.990 RSD se uračunava u cenu ugradnje, pa je procena praktično besplatna ako nastaviš. A pre toga, po fotografijama table i mesta, okvirnu procenu dobijaš besplatno."
+  },
+  "1n1t7rh": {
+   "ru": "Шаблоны для собрания жильцов",
+   "sr": "Šabloni za skupštinu"
   },
   "1n24nt": {
    "ru": "Далее →",
@@ -561,13 +745,45 @@
    "ru": "Для СМИ и партнёров — медиакит",
    "sr": "Za medije i partnere — medija kit"
   },
+  "1ncp4c1": {
+   "ru": "Шесть мест на открытой парковке, на стойках, распределительный щит в 10–30 м: около 1.048.000–1.302.000 RSD, без земляных и асфальтовых работ.",
+   "sr": "Šest mesta na otvorenom parkingu, na stubićima, sa razvodnom tablom udaljenom 10–30 m: oko 1.048.000–1.302.000 RSD, bez iskopa i asfalta."
+  },
+  "1nfxscm": {
+   "ru": "Wallbox 11 кВт: 160.000–216.000 RSD",
+   "sr": "Wallbox 11 kW: 160.000–216.000 RSD"
+  },
   "1np7b4o": {
    "ru": "Открыть бесплатные шаблоны →",
    "sr": "Otvori besplatne šablone →"
   },
+  "1o0tjvt": {
+   "ru": "Всё для компаний и домов",
+   "sr": "Sve za firme i zgrade"
+  },
+  "1o64wdp": {
+   "ru": "Зарядки с бесплатной доставкой",
+   "sr": "Punjači sa besplatnom dostavom"
+  },
   "1o6euy3": {
    "ru": "Evolako — медиакит для СМИ и партнёров",
    "sr": "Evolako — medija kit za medije i partnere"
+  },
+  "1oeg01b": {
+   "ru": "Wallbox 11 кВт: 142.000–185.000 RSD на участника",
+   "sr": "Wallbox 11 kW: 142.000–185.000 RSD po učesniku"
+  },
+  "1ojxlqe": {
+   "ru": "Магазин",
+   "sr": "Prodavnica"
+  },
+  "1okfw9m": {
+   "ru": "Как компания считает электричество для служебной машины, которая заряжается у сотрудника: MID-счётчик на месте, ежемесячный отчёт в кВт·ч и налог на компенсацию.",
+   "sr": "Kako firma meri struju za službeni auto koji se puni kod zaposlenog: MID brojilo na mestu, mesečni obračun u kWh i porez na naknadu."
+  },
+  "1orzrkm": {
+   "ru": "Общая инфраструктура: 390.000–778.000 RSD",
+   "sr": "Zajednička infrastruktura: 390.000–778.000 RSD"
   },
   "1p20u0i": {
    "ru": "Зарядки в обоих примерах — wallbox 11 кВт с MID-счётчиком по цене пакета 104.000 RSD (итоговая цена). В большом гараже цена за место ниже, потому что подщит, трасса от распределительного щита и документация делятся на больше мест. Точная сумма — после оценки, которая стоит 2.990 RSD и засчитывается в стоимость установки. Для другого числа мест ориентировочную цену даёт",
@@ -581,13 +797,25 @@
    "ru": "Если что-то сломалось, выезд без очереди: 72 ч — Белград, Нови-Сад, Воеводина; в других местах срок согласуем в переписке.",
    "sr": "Ako nešto zapne, izlazak na teren bez čekanja u redu: 72 h u Beogradu, Novom Sadu i Vojvodini, a u ostalim mestima termin dogovaramo u poruci."
   },
-  "7hkewy": {
-   "ru": "предприниматель ANDREI SMEKHOV PR NOVI SAD, работающий под обозначением Evolako («Evolako», «мы»), Katolička porta 6/3, 21000 Novi Sad, Сербия, регистрационный номер 68853834, налоговый номер (PIB) 116047038. Контакт: hello@evolako.com.",
-   "sr": "preduzetnik ANDREI SMEKHOV PR NOVI SAD, koji posluje pod oznakom Evolako („Evolako“, „mi“), Katolička porta 6/3, 21000 Novi Sad, matični broj 68853834, PIB 116047038. Kontakt: hello@evolako.com."
+  "1pgdgpl": {
+   "sr": "Cene u tabeli su naša računica na osnovu cenovnika EPS-a i navedenih naknada, zaokružene. Obračunska snaga, trošak snabdevača i TV taksa uglavnom ne rastu zbog punjenja. Izuzetak su trofazna domaćinstva sa 11,04–17,25 kW dok važi prelazno pravilo AERS-a: kada punjenje podigne mesec preko 350 kWh, obračunava se 11,04 umesto 6,90 kW.",
+   "ru": "Цены в таблице — наш расчёт по ценам EPS с учётом этих сборов, с округлением. Расчётная мощность, плата поставщику и ТВ-сбор обычно не растут из-за зарядки. Исключение — трёхфазные домохозяйства с 11,04–17,25 кВт, пока действует переходное правило AERS: если зарядка поднимает месяц выше 350 кВт·ч, считается 11,04 вместо 6,90 кВт."
   },
   "1phvavj": {
    "ru": "Место с усиленной розеткой стоит 39.000 RSD, с wallbox 11 кВт — 104.000 RSD; оба варианта — с MID-счётчиком и базовым монтажом рядом с распределительным щитом, цены итоговые. Калькулятор добавит общую инфраструктуру для вашего объекта и покажет ориентировочный диапазон.",
    "sr": "Mesto sa pojačanom utičnicom košta 39.000 RSD, a sa wallboxom 11 kW 104.000 RSD — oba sa MID brojilom i osnovnom ugradnjom pored razvodne table, konačne cene. Kalkulator dodaje zajedničku infrastrukturu za vaš objekat i pokazuje okvirni raspon."
+  },
+  "1ppny1": {
+   "ru": "Паркинг в новостройке, готовый к зарядкам: трасса и коробка у каждого места и управление мощностью. Для 40 мест — около 18.000–28.000 RSD за подготовленное место.",
+   "sr": "Garaža u novogradnji spremna za punjače: trasa i kutija kod svakog mesta i upravljanje snagom. Za 40 mesta oko 18.000–28.000 RSD po pripremljenom mestu."
+  },
+  "1ps1g08": {
+   "ru": "Подготовка мест и общая инфраструктура: 748.000–1.100.000 RSD",
+   "sr": "Priprema mesta i zajednička infrastruktura: 748.000–1.100.000 RSD"
+  },
+  "1ptjphn": {
+   "ru": "Переносные зарядки",
+   "sr": "Prenosni punjači"
   },
   "1pxkg4b": {
    "ru": "Зарядки для электромобилей в отелях",
@@ -601,21 +829,65 @@
    "ru": "Оставь адрес своего дома для зарядок в гараже. Когда запишутся пять жильцов, мы оцениваем гараж и готовим предложение для всего дома. Дому это ничего не стоит.",
    "sr": "Prijavi adresu svoje zgrade za punjače u garaži. Kad se prijavi pet stanara, radimo procenu garaže i ponudu za celu zgradu. Zgradu to ne košta ništa."
   },
+  "1q41opp": {
+   "ru": "Для общей линии и зарядок достаточно простого большинства присутствующих при кворуме (ст. 42 п. 1 пп. 16 и ст. 44 п. 1); если участники получают места в общем гараже в исключительное пользование, нужны две трети от общего числа голосов (ст. 44 п. 2). Проект решения до собрания проверяет управляющий, затем включает вопрос в повестку и подписывает решение.",
+   "sr": "Za zajedničku liniju i punjače dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16 i čl. 44 st. 1); ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, potrebne su dve trećine ukupnog broja glasova (čl. 44 st. 2). Predlog odluke pre sednice proverava upravnik, a zatim stavlja pitanje na dnevni red i potpisuje odluku."
+  },
+  "1q85ns2": {
+   "ru": "Итого около 219.000–242.000 RSD",
+   "sr": "Ukupno oko 219.000–242.000 RSD"
+  },
   "1q9afv9": {
    "ru": "Заряжать машину от розетки шуко можно, но медленно: около 108 км за ночь при 10 А. Когда это безопасно, когда этого хватает и что лучше.",
    "sr": "Smeš da puniš auto na šuko utičnicu, ali sporo: oko 108 km za noć na 10 A. Kada je to bezbedno, kada je dovoljno i šta je bolje."
+  },
+  "1qbhvs7": {
+   "ru": "Итого около 2.549.000–3.280.000 RSD",
+   "sr": "Ukupno oko 2.549.000–3.280.000 RSD"
   },
   "1qe23qz": {
    "ru": "Комплект START с усиленной розеткой стоит 39.000 RSD, а WALLBOX 11 кВт с MID-счётчиком — 104.000 RSD, оба с базовым монтажом рядом с распределительным щитом; цены итоговые. Точную цену, с кабелем до места, если он нужен, покупатель получает после оценки, до монтажа.",
    "sr": "Paket START sa pojačanom utičnicom košta 39.000 RSD, a WALLBOX 11 kW sa MID brojilom 104.000 RSD, oba sa osnovnom ugradnjom pored razvodne table; cene su konačne. Tačnu cenu, sa kablom do mesta ako je potreban, kupac dobija posle procene, pre ugradnje."
   },
+  "1qfzgkd": {
+   "ru": "если гараж подключён к счётчику вашей квартиры, счёт приходит на вас, а арендатору вы выставляете измеренные кВт·ч по средней цене из счёта за тот же месяц, потому что зарядка может перевести счёт в более дорогую зону.",
+   "sr": "ako je garaža na brojilu vašeg stana, račun glasi na vas, a zakupcu naplaćujete izmerene kWh po prosečnoj ceni sa računa za isti mesec, jer punjenje može da prebaci račun u skuplju zonu."
+  },
+  "1qkmn6f": {
+   "ru": "Выбор модели — бизнес-решение отеля. Надёжнее всего зарядка без оплаты или в цене парковки или номера: на продажу электричества Закон об энергетике требует лицензию (ст. 2, 16 и 17), поэтому оплату по измеренным кВт·ч вводите только после того, как Агентство по энергетике (AERS) письменно ответит, нужна ли для неё лицензия. Отель в системе НДС начисляет на платную зарядку НДС 20% (ст. 23 Закона о НДС) и выдаёт гостю фискальный чек (ст. 3 и 4 Закона о фискализации).",
+   "sr": "Izbor modela je poslovna odluka hotela. Najsigurnije je punjenje bez naplate ili u ceni parkinga ili noćenja: za prodaju struje Zakon o energetici traži licencu (čl. 2, 16 i 17), pa naplatu po izmerenim kWh uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za nju potrebna licenca. Hotel u sistemu PDV-a na naplaćeno punjenje obračunava PDV od 20% (čl. 23 Zakona o PDV), a gostu izdaje fiskalni račun (čl. 3 i 4 Zakona o fiskalizaciji)."
+  },
+  "1qm5gh4": {
+   "ru": "Все зарядки и аксессуары",
+   "sr": "Svi punjači i oprema"
+  },
   "1qoyk4z": {
    "ru": "Служебная машина заряжается дома у сотрудника или на парковке компании. MID-счётчик учитывает расход, а компания получает ежемесячный расчёт по каждому месту для учёта.",
    "sr": "Službeni auto se puni kod kuće zaposlenog ili na parkingu firme. MID brojilo meri potrošnju, a firma dobija mesečni obračun po mestu za knjigovodstvo."
   },
+  "1qulrqg": {
+   "ru": "НДС: Evolako — предприниматель вне системы НДС, поэтому в нашем счёте за зарядку и установку НДС нет.",
+   "sr": "PDV: preduzetnik Evolako nije u sistemu PDV-a, pa na našem računu za punjač i ugradnju PDV-a nema."
+  },
   "1qylix2": {
    "ru": "Она не обязательна и без договорных обязательств — отменяешь в любой месяц. Комплект работает и без подписки: заряжаешь как обычно, счётчик снимаешь сам и сам считаешь расчёт. Без подписки нет автоматического отчёта, гарантия заканчивается после стандартных 2 лет, а сервис приезжает в обычном порядке, без приоритета.",
    "sr": "Nije obavezna i nema ugovorne obaveze — otkazuješ bilo kog meseca. Komplet radi i bez pretplate: puniš normalno, a brojilo očitavaš sam i sam praviš obračun. Bez pretplate nema automatskog izveštaja, garancija ističe posle standardne 2 godine, a servis ide po redovnim terminima, bez prioriteta."
+  },
+  "1rcwede": {
+   "ru": "Зарядка электромобиля дома",
+   "sr": "Punjenje električnog auta kod kuće"
+  },
+  "1rdpsus": {
+   "ru": "Если вы плательщик НДС, НДС 20% начисляется на всю плату — независимо от того, считается ли зарядка частью парковки или отдельной поставкой электричества (ст. 23 Закона о НДС). Каждая оплата от физического лица, в том числе за месячный абонемент, проводится через электронный фискальный аппарат (ст. 3 и 4 Закона о фискализации). Отдельную оплату по MID-счётчику вводите только после того, как Агентство по энергетике (AERS) письменно ответит, нужна ли для неё лицензия.",
+   "sr": "Ako ste obveznik PDV-a, PDV od 20% obračunava se na ceo iznos naknade, bez obzira na to da li se punjenje smatra delom parkiranja ili posebnim prometom struje (čl. 23 Zakona o PDV). Svaka naplata fizičkom licu, i za mesečnu kartu, evidentira se preko elektronskog fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji). Posebnu naplatu po MID brojilu uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za nju potrebna licenca."
+  },
+  "1rk3dj": {
+   "ru": "Зарядка уже есть? Установка от 24.000 RSD",
+   "sr": "Imaš punjač? Ugradnja od 24.000 RSD"
+  },
+  "1rtgnqq": {
+   "ru": "Итого около 640.000–842.000 RSD",
+   "sr": "Ukupno oko 640.000–842.000 RSD"
   },
   "1rudfpr": {
    "ru": "усиленная розетка или wallbox 11 кВт, с MID-счётчиком, итоговая цена; базовый монтаж рядом с распределительным щитом: до 2 м кабеля, УЗО и автомат",
@@ -629,6 +901,14 @@
    "ru": "Начни с 2–4 мест по 11 кВт и подготовь трассу под расширение. Как отели в Сербии берут плату за зарядку и как MID-счётчик показывает затраты по цене из твоего счёта.",
    "sr": "Počnite sa 2–4 mesta od 11 kW i pripremite trasu za više. Kako hoteli u Srbiji naplaćuju punjenje i kako MID brojilo pokazuje trošak po ceni sa vašeg računa."
   },
+  "1s9puk6": {
+   "ru": "Отели и апартаменты",
+   "sr": "Hoteli i apartmani"
+  },
+  "1sdl8nl": {
+   "ru": "компания или предприниматель в системе НДС включает электричество, выставленное вместе с арендой, в базу и начисляет НДС 20% (ст. 17 п. 3 пп. 2 и ст. 23 Закона о НДС);",
+   "sr": "firma ili preduzetnik u sistemu PDV-a struju uz kiriju uključuje u osnovicu i obračunava PDV od 20% (čl. 17 st. 3 tač. 2 i čl. 23 Zakona o PDV);"
+  },
   "1shlx7o": {
    "ru": "Зарядка в гараже или на парковочном месте в доме, с монтажом рядом с электрощитом, MID-счётчик — по желанию. От 39.000 RSD. Работаем по всей Сербии.",
    "sr": "Punjač u garaži ili na mestu u zgradi, sa ugradnjom pored razvodne table, MID brojilo po izboru. Od 39.000 RSD. Radimo u celoj Srbiji."
@@ -637,13 +917,29 @@
    "ru": "Рекомендация: ещё 2 месяца подписки бесплатно",
    "sr": "Preporuka: još 2 meseca pretplate besplatno"
   },
+  "1smbiz9": {
+   "ru": "Весь каталог",
+   "sr": "Cela ponuda"
+  },
   "1smo5gc": {
    "ru": "Мощность, электричество и счёт, MID-счётчик, собрание жильцов и безопасность — коротко и с источниками, для зарядки в гараже и на парковочном месте дома.",
    "sr": "Snaga, struja i račun, MID brojilo, skupština i bezbednost — kratko i sa izvorima, za punjenje u garaži i na parking mestu zgrade."
   },
+  "1smvxyh": {
+   "ru": "Только установка",
+   "sr": "Samo ugradnja"
+  },
   "1svu0j": {
    "ru": "Ежемесячный расчёт с отчётом, мониторинг с оповещениями, приоритетный сервис, зимняя проверка, расширенная гарантия и перенос комплекта при переезде. Первые 2 месяца 0 RSD, без обязательств.",
    "sr": "Mesečni obračun sa izveštajem, monitoring sa alarmima, prioritetni servis, zimska provera, produžena garancija i prenos kompleta pri selidbi. Prva 2 meseca 0 RSD, bez obaveza."
+  },
+  "1szstdx": {
+   "ru": "Дома у сотрудника зарядка обычно оплачивается по счёту за электричество этого адреса, поэтому компания возмещает расходы по цене из этого счёта. Как это устроено и как облагается компенсация, описано в гайде о ",
+   "sr": "Kod kuće zaposlenog punjenje se obično plaća preko računa za struju te adrese, pa firma trošak vraća po ceni sa tog računa. Kako se to radi i kako se naknada oporezuje, opisano je u vodiču o"
+  },
+  "1tfea0l": {
+   "ru": "Выбираешь модель — курьер привозит её по твоему адресу. Доставка по Сербии бесплатная.",
+   "sr": "Biraš model, a kurir ga donosi na tvoju adresu. Dostava po Srbiji je besplatna."
   },
   "1tht6x1": {
    "ru": "Ежемесячный расчёт с отчётом, мониторинг с оповещениями, приоритетный сервис в течение 72 часов, зимняя проверка, расширенная гарантия и перенос комплекта при переезде. Первые 2 месяца 0 RSD, без обязательств.",
@@ -652,6 +948,14 @@
   "1tjlp8g": {
    "ru": "итоговая цена, базовый монтаж от коробки у места: до 2 м кабеля, УЗО и автомат",
    "sr": "konačna cena, osnovna ugradnja od kutije kod mesta: do 2 m kabla, FID zaštita i automat"
+  },
+  "1tohz5m": {
+   "ru": "Автосалоны",
+   "sr": "Auto saloni"
+  },
+  "1txb1ni": {
+   "ru": "Пример из калькулятора: гараж с 10 зарядками по 11 кВт и распределительным щитом в 30–60 м стоит около 1.430.000–1.818.000 RSD. Если подготовить ещё 20 мест на будущее, цена — около 1.794.000–2.153.000 RSD.",
+   "sr": "Primer iz kalkulatora: garaža sa 10 punjača od 11 kW i razvodnom tablom udaljenom 30–60 m košta oko 1.430.000–1.818.000 RSD. Uz još 20 mesta pripremljenih za kasnije, cena je oko 1.794.000–2.153.000 RSD."
   },
   "1tzcy5s": {
    "ru": "990 RSD в месяц, итоговая цена; первые 2 месяца — 0 RSD, без обязательного срока договора. В подписку входят ежемесячный расчёт по счётчику MID (PDF и CSV), ответ в течение 48 часов, приоритетное обслуживание и проверка проводки и оборудования раз в год. Зарядка работает и без подписки.",
@@ -665,25 +969,45 @@
    "ru": "Открытые вакансии в Evolako: менеджер по продажам домашних зарядок и юрист (Белград или Нови-Сад) и электрик по установке (вся Сербия). Отклик через форму, ответ в течение 48 часов.",
    "sr": "Otvorene pozicije u Evolako: prodavac kućnih punjača i pravnik (Beograd ili Novi Sad) i električar za ugradnju (cela Srbija). Prijava preko forme, odgovor u roku od 48h."
   },
+  "1ueoxb2": {
+   "ru": "Итого около 1.050.000–1.230.000 RSD",
+   "sr": "Ukupno oko 1.050.000–1.230.000 RSD"
+  },
   "1ug9aci": {
    "ru": "Evolako START — усиленная розетка с MID-счётчиком — стоит 39.000 RSD, а WALLBOX 11 кВт с MID-счётчиком — 104.000 RSD; цены итоговые. Оценка на месте — 2.990 RSD, засчитывается в стоимость установки.",
    "sr": "Evolako START, pojačana utičnica sa MID brojilom, košta 39.000 RSD, a WALLBOX 11 kW sa MID brojilom 104.000 RSD; cene su konačne. Procena na licu mesta je 2.990 RSD i uračunava se u cenu ugradnje."
+  },
+  "1umr7hr": {
+   "ru": "Поэтому компания заранее, во внутреннем акте, определяет, какую цену кВт·ч она признаёт: среднюю цену из счёта сотрудника со всеми сборами или цену для зоны и тарифа из прейскуранта EPS. В отчёте всегда есть и кВт·ч, поэтому сумму можно проверить обоими способами.",
+   "sr": "Zato firma unapred, u internom aktu, određuje koju cenu kWh priznaje: prosečnu cenu sa računa zaposlenog, sa svim naknadama, ili cenu za zonu i tarifu iz cenovnika EPS-a. Obračun uvek daje i kWh, pa se iznos može proveriti na oba načina."
+  },
+  "1uof7ar": {
+   "ru": "около 18.000–28.000 RSD за подготовленное место, без зарядных станций",
+   "sr": "oko 18.000–28.000 RSD po pripremljenom mestu, bez punjača"
   },
   "1uqoalc": {
    "ru": "MID-счётчик на каждом месте и расчёт по каждому пользователю, без наценки. Управление мощностью распределяет мощность существующего подключения на несколько мест.",
    "sr": "MID brojilo na svakom mestu i obračun po korisniku, bez marže. Upravljanje snagom raspoređuje snagu postojećeg priključka na više mesta."
   },
-  "13crc54": {
-   "ru": "Общая часть растёт медленнее числа участников: для 5 участников она составляет около 280.000–557.000 RSD, а для 20 — около 623.000–1.055.000 RSD. При делении на участников на каждого приходится всё меньшая доля. Но место в пакете ZGRADA не стоит меньше 96.000 RSD: в этом примере столько стоит усиленная розетка уже при 10 участниках.",
-   "sr": "Zajednički deo raste sporije od broja učesnika: za 5 učesnika iznosi oko 280.000–557.000 RSD, a za 20 učesnika oko 623.000–1.055.000 RSD. Kad se podeli na učesnike, na svakog pada sve manji deo. Cena mesta u paketu ZGRADA ipak ne pada ispod 96.000 RSD: u ovom primeru toliko košta pojačana utičnica već sa 10 učesnika."
+  "1v55jlm": {
+   "ru": "Общую линию оплачивают участники, поэтому её стоимость делится на большее число людей. При пяти участниках место с розеткой стоит около 96.000–151.000 RSD, а при двадцати — 96.000 RSD: это самая низкая цена места в пакете ZGRADA.",
+   "sr": "Zajedničku liniju plaćaju učesnici, pa se njena cena deli na više ljudi. Sa pet učesnika mesto sa utičnicom košta oko 96.000–151.000 RSD, a sa dvadeset 96.000 RSD — to je najniža cena mesta u paketu ZGRADA."
   },
   "1v96d8e": {
    "ru": "Калькулятор стоимости зарядок для дома, отеля и компании",
    "sr": "Kalkulator cene punjača za zgradu, hotel i firmu"
   },
+  "1vcwzqn": {
+   "ru": "кабель 5 м",
+   "sr": "kabl 5 m"
+  },
   "1vh6var": {
    "ru": "усиленная розетка с MID-счётчиком — 39.000 RSD, итоговая цена: 2,3–3,7 кВт, примерно до 180 км за ночь;",
    "sr": "pojačana utičnica sa MID brojilom — 39.000 RSD, konačna cena: 2,3–3,7 kW, do oko 180 km preko noći;"
+  },
+  "1vhffaf": {
+   "ru": "от 69.900 RSD",
+   "sr": "od 69.900 RSD"
   },
   "1vjb6ze": {
    "ru": "Мы готовим все места в паркинге, пока дом строится, а покупатели квартир потом заказывают зарядку по цене пакета. После сдачи дома расчёт за электричество ведём мы.",
@@ -692,6 +1016,10 @@
   "1vljhyz": {
    "ru": "Зарядка в гараже или на парковочном месте в доме, с монтажом рядом с электрощитом, MID-счётчик — по желанию. От 39.000 RSD. Белград, Нови-Сад, Воеводина.",
    "sr": "Punjač u garaži ili na mestu u zgradi, sa ugradnjom pored razvodne table, MID brojilo po izboru. Od 39.000 RSD. Beograd, Novi Sad, Vojvodina."
+  },
+  "1vnhmvm": {
+   "ru": "Когда часть автомобилей заряжается на парковке компании, там тоже у каждого места свой MID-счётчик, а управление мощностью делит мощность существующего подключения между зарядками. Пример: 3 места на парковке с распределительным щитом в 10–30 м и 5 сотрудников, которые заряжаются дома, обойдутся примерно в 1.050.000–1.230.000 RSD. Для другого числа мест ориентировочную цену покажет ",
+   "sr": "Kad se deo automobila puni na parkingu firme, i tamo svako mesto dobija svoje MID brojilo, a upravljanje snagom deli snagu postojećeg priključka između punjača. Primer: 3 mesta na parkingu, sa razvodnom tablom udaljenom 10–30 m, i 5 zaposlenih koji pune kod kuće koštaju oko 1.050.000–1.230.000 RSD. Za drugi broj mesta okvirnu cenu daje"
   },
   "1vu4mx5": {
    "ru": "Цена зарядки на одно парковочное место",
@@ -713,6 +1041,14 @@
    "ru": "На оборудование — 2 года гарантии, а с подпиской гарантия действует, пока действует подписка. Кроме того, подписчикам — приоритетный выезд сервиса: 72 ч — Белград, Нови-Сад, Воеводина; в других местах срок согласуем в переписке.",
    "sr": "Na opremu dobijaš 2 godine garancije — a uz pretplatu garancija traje koliko i pretplata. Uz to, pretplatnici imaju prioritetni izlazak servisa: 72 h u Beogradu, Novom Sadu i Vojvodini, a u ostalim mestima termin dogovaramo u poruci."
   },
+  "1wif7kd": {
+   "ru": "Напиши нам — ответим в течение 48 ч",
+   "sr": "Piši nam — javljamo se u roku od 48 h"
+  },
+  "1wisiol": {
+   "ru": "около 143.000–182.000 RSD",
+   "sr": "oko 143.000–182.000 RSD"
+  },
   "1wky9kq": {
    "ru": "RSD, итоговая цена",
    "sr": "RSD, konačna cena"
@@ -728,6 +1064,10 @@
   "1x2bklf": {
    "ru": "Опубликованные условия операционного лизинга не упоминают ни зарядку, ни электричество. Чья зарядка, когда машину возвращают, как учитывается электричество и что спросить у лизинговой компании.",
    "sr": "Objavljeni uslovi operativnog lizinga ne pominju punjač ni struju. Čiji je punjač kad se auto vrati, kako se meri struja i šta pitati lizing kuću."
+  },
+  "1x3k52u": {
+   "ru": "990 RSD в месяц, первые 2 месяца 0 RSD",
+   "sr": "990 RSD mesečno, prva 2 meseca 0 RSD"
   },
   "1x8eo19": {
    "ru": "Рассчитай ориентировочную стоимость зарядок для дома, отеля, гаража или компании по числу мест и расстоянию от электрощита. Цены итоговые, точное предложение — после оценки.",
@@ -757,9 +1097,17 @@
    "ru": "Покупатель из многоквартирного дома спрашивает, где он будет заряжать машину. Направь его к нам: мы отвечаем в течение 48 часов, проводим оценку и присылаем точное предложение. Пакет START — 39.000 RSD, WALLBOX — от 94.000 RSD, с НДС.",
    "sr": "Kupac iz zgrade pita gde će puniti auto. Uputite ga nama: javljamo se u roku od 48h, radimo procenu i šaljemo tačnu ponudu. Paket START 39.000 RSD, WALLBOX od 94.000 RSD, sa PDV-om."
   },
+  "1xpypf3": {
+   "ru": "Зарядка уже есть?",
+   "sr": "Imaš punjač?"
+  },
   "1xtvpog": {
    "ru": "шаблоны для собрания",
    "sr": "šabloni za skupštinu"
+  },
+  "1y547ui": {
+   "ru": "Wallbox 11 кВт: 135.000–157.000 RSD",
+   "sr": "Wallbox 11 kW: 135.000–157.000 RSD"
   },
   "1y97i0n": {
    "ru": "Продажи, монтаж и право. Понятные условия, Белград и Нови-Сад.",
@@ -793,6 +1141,18 @@
    "ru": "Открытые вакансии в Evolako: менеджер по продажам домашних зарядок, электрик по установке и юрист. Белград и Нови-Сад, отклик через форму, ответ в течение 48 часов.",
    "sr": "Otvorene pozicije u Evolako: prodavac kućnih punjača, električar za ugradnju i pravnik. Beograd i Novi Sad, prijava preko forme, odgovor u roku od 48h."
   },
+  "25zrsi": {
+   "ru": "В паркинге на 40 мест подготовка стоит около 18.000–28.000 RSD за место. После заселения ту же работу придётся делать там, где уже стоят машины, и сначала нужно решение собрания жильцов (скупштины).",
+   "sr": "U garaži sa 40 mesta priprema košta oko 18.000–28.000 RSD po mestu. Posle useljenja isti posao se radi u garaži koja se već koristi i traži odluku skupštine stambene zajednice."
+  },
+  "2bvrun": {
+   "ru": "Законы мы проверили 12 декабря 2026 года (Закон о налоге на доходы граждан и Закон о взносах, в редакции по «Службени гласник РС» № 80/2026).",
+   "sr": "Propise smo proverili 12. decembra 2026. (Zakon o porezu na dohodak građana i Zakon o doprinosima, zaključno sa „Sl. glasnik RS“, br. 80/2026)."
+  },
+  "2e1alk": {
+   "ru": "Зарядка по модели машины",
+   "sr": "Punjač po modelu auta"
+  },
   "2gtx6i": {
    "ru": "Что Закон о планировании и строительстве требует от проектов, что значит подготовленное место и сколько стоит подготовка одного места в паркинге на 40 или 100 мест.",
    "sr": "Šta Zakon o planiranju i izgradnji traži od planova, šta znači pripremljeno mesto i koliko priprema košta po mestu u garaži sa 40 ili 100 mesta."
@@ -801,25 +1161,49 @@
    "ru": "Где ты паркуешься?",
    "sr": "Gde je parking?"
   },
+  "2u8i9d": {
+   "ru": "Новое",
+   "sr": "Novo"
+  },
   "30b0l9": {
    "ru": "Клиенты, материалы и сметы — от нас, монтаж — от тебя. Белград или Нови-Сад.",
    "sr": "Klijente, materijal i ponude obezbeđujemo mi — ti radiš instalaciju. Beograd ili Novi Sad."
+  },
+  "30qeyi": {
+   "ru": "Для дома, отеля или компании",
+   "sr": "Za zgradu, hotel ili firmu"
   },
   "31hk7l": {
    "ru": "Evolako START — усиленная розетка с MID-счётчиком, 2,3–3,7 кВт и примерно до 180 км за одну ночь, за 39.000 RSD (итоговая цена). Оценка на месте — 2.990 RSD, засчитывается в стоимость установки.",
    "sr": "Evolako START je pojačana utičnica sa MID brojilom, 2,3–3,7 kW i do oko 180 km za jednu noć, za 39.000 RSD (konačna cena). Procena na licu mesta je 2.990 RSD i uračunava se u cenu ugradnje."
   },
+  "3buhze": {
+   "ru": "зарядках на парковке компании",
+   "sr": "punjačima na parkingu firme"
+  },
   "3jii6": {
    "ru": "Цена одного места для зарядки складывается из комплекта для этого места, доли в общей инфраструктуре объекта и — только когда нужно — увеличения мощности у оператора сети EDS. Комплект с базовым монтажом рядом с распределительным щитом стоит 39.000 или 104.000 RSD (итоговая цена), а общая часть зависит от расстояния до распределительного щита, числа мест и типа объекта.",
    "sr": "Cena jednog mesta za punjenje sastoji se od paketa za to mesto, udela u zajedničkoj infrastrukturi objekta i, samo kad je potrebno, povećanja snage kod Elektrodistribucije. Paket sa osnovnom ugradnjom pored razvodne table košta 39.000 ili 104.000 RSD (konačna cena), a zajednički deo zavisi od udaljenosti razvodne table, broja mesta i vrste objekta."
+  },
+  "3jv6a5": {
+   "ru": "около 15.000–23.000 RSD",
+   "sr": "oko 15.000–23.000 RSD"
   },
   "3le19b": {
    "ru": "Калькулятор сложит стоимость зарядных мест и общей инфраструктуры. Точную сумму назовём в смете после осмотра на месте.",
    "sr": "Kalkulator sabira mesta za punjenje i zajedničku infrastrukturu za vaš objekat. Tačnu cenu dobijate u ponudi posle procene."
   },
+  "3tty4m": {
+   "ru": "Зарядка под твою машину:",
+   "sr": "Punjač prema autu:"
+  },
   "3x1ozt": {
    "ru": "Суботица",
    "sr": "Subotica"
+  },
+  "40p6b0": {
+   "ru": "компания или предприниматель проводит оплату от арендатора — физического лица через электронный фискальный аппарат (ст. 3 и 4 Закона о фискализации);",
+   "sr": "firma ili preduzetnik naplatu od zakupca koji je fizičko lice evidentira preko elektronskog fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji);"
   },
   "4a67jq": {
    "ru": "шаблоны для собрания →",
@@ -833,21 +1217,29 @@
    "ru": "Вся Сербия",
    "sr": "Cela Srbija"
   },
+  "58whv8": {
+   "ru": "Для одного-двух мест рядом с распределительным щитом общая часть не нужна: отель с 2 такими местами обходится примерно в 219.000–242.000 RSD. Когда мест больше или они дальше от щита, добавляется инфраструктура, которая обслуживает все места:",
+   "sr": "Za jedno ili dva mesta pored razvodne table zajednički deo nije potreban: hotel sa 2 takva mesta košta oko 219.000–242.000 RSD. Kad je mesta više ili su dalje od razvodne table, dodaje se infrastruktura koja služi svim mestima:"
+  },
   "5bm6bi": {
    "ru": "Пиши на hello@evolako.com, в WhatsApp, Viber или Telegram — работаем каждый день, ответ приходит в течение 48 часов. Говорим по-сербски, по-русски и по-английски.",
    "sr": "Piši na hello@evolako.com, u WhatsApp, Viber ili Telegram — radimo svakog dana, a odgovor stiže u roku od 48h. Govorimo srpski, ruski i engleski."
   },
-  "d21jum": {
-   "ru": "Около 15.000–23.000 RSD за подготовленное место",
-   "sr": "Po pripremljenom mestu oko 15.000–23.000 RSD"
+  "5fs8ip": {
+   "ru": "Компании и объекты",
+   "sr": "Firme i objekti"
   },
-  "1iifk5g": {
-   "ru": "Итого около 1.794.000–2.153.000 RSD",
-   "sr": "Ukupno oko 1.794.000–2.153.000 RSD"
+  "5m9m97": {
+   "ru": "Новостройки и застройщики",
+   "sr": "Novogradnja i investitori"
   },
   "5nxqum": {
    "ru": "Evolako START — усиленная розетка со счётчиком MID, 2,3–3,7 кВт и до ~180 km за ночь, за 39.000 RSD (итоговая цена). Шаблоны документов для собрания бесплатны для всех, а оценка на месте стоит 2.990 RSD и засчитывается в стоимость установки.",
    "sr": "Evolako START je pojačana utičnica sa MID brojilom, 2,3–3,7 kW i do oko 180 km za jednu noć, za 39.000 RSD (konačna cena). Šabloni dokumenata za skupštinu su besplatni za sve, a procena na licu mesta je 2.990 RSD i uračunava se u cenu ugradnje."
+  },
+  "67wmdb": {
+   "ru": "Wallbox с кабелем или с розеткой",
+   "sr": "Wallbox sa kablom ili sa utičnicom"
   },
   "6dq1iq": {
    "ru": "Правила из практики ЕС, ночной расчёт от 17,25 кВт и таблица для 10, 20 и 50 мест. Реальную цифру дают разрешённая мощность объекта и оценка.",
@@ -857,10 +1249,6 @@
    "ru": "Заявка по рекомендации отправлена",
    "sr": "Preporuka prijava success"
   },
-  "110hs6m": {
-   "ru": "ANDREI SMEKHOV PR NOVI SAD (Evolako) · Katolička porta 6/3, 21000 Novi Sad, Сербия · регистрационный номер 68853834 · налоговый номер (PIB) 116047038",
-   "sr": "ANDREI SMEKHOV PR NOVI SAD (Evolako) · Katolička porta 6/3, 21000 Novi Sad · matični broj 68853834 · PIB 116047038"
-  },
   "6oapzv": {
    "ru": "Из чего складывается цена места для зарядки в доме, отеле или компании: комплект с MID-счётчиком, общая часть, подписка и примеры итоговых цен.",
    "sr": "Šta ulazi u cenu mesta za punjenje u zgradi, hotelu i firmi: paket sa MID brojilom, zajednički deo, pretplata i primeri konačnih cena."
@@ -869,17 +1257,25 @@
    "ru": "Зарядка и базовый монтаж, MID-счётчик по желанию, бесплатные шаблоны документов",
    "sr": "Punjač i osnovna ugradnja, MID brojilo po izboru, besplatni šabloni papira"
   },
-  "1v55jlm": {
-   "ru": "Общую линию оплачивают участники, поэтому её стоимость делится на большее число людей. При пяти участниках место с розеткой стоит около 96.000–151.000 RSD, а при двадцати — 96.000 RSD: это самая низкая цена места в пакете ZGRADA.",
-   "sr": "Zajedničku liniju plaćaju učesnici, pa se njena cena deli na više ljudi. Sa pet učesnika mesto sa utičnicom košta oko 96.000–151.000 RSD, a sa dvadeset 96.000 RSD — to je najniža cena mesta u paketu ZGRADA."
-  },
   "6qatxy": {
    "ru": "Ориентировочная цена для всего объекта: места для зарядки, общая инфраструктура и подписка. Примеры итоговых цен для отеля, гаража, многоквартирного дома и новостройки.",
    "sr": "Okvirna cena za ceo objekat: mesta za punjenje, zajednička infrastruktura i pretplata. Primeri konačnih cena za hotel, garažu, stambenu zgradu i novogradnju."
   },
+  "6yeaap": {
+   "ru": "цену кВт·ч и способ расчёта запишите во внутренний акт, чтобы любой мог проверить сумму;",
+   "sr": "cenu kWh i način obračuna upišite u interni akt, da bi svako mogao da proveri iznos;"
+  },
   "73cap5": {
    "ru": "Гонорар по договорённости. Дома, компании, электросети и договоры на сербском. Белград или Нови-Сад, частично удалённо. Откликнись через форму.",
    "sr": "Honorar po dogovoru. Zgrade, firme, elektrodistribucija i ugovori na srpskom. Beograd ili Novi Sad, delom na daljinu. Prijavi se preko forme."
+  },
+  "7bl68q": {
+   "ru": "MID-счётчик на месте сотрудника, ежемесячный отчёт в кВт·ч и налог на компенсацию.",
+   "sr": "MID brojilo na mestu zaposlenog, mesečni obračun u kWh i porez na naknadu."
+  },
+  "7hkewy": {
+   "ru": "предприниматель ANDREI SMEKHOV PR NOVI SAD, работающий под обозначением Evolako («Evolako», «мы»), Katolička porta 6/3, 21000 Novi Sad, Сербия, регистрационный номер 68853834, налоговый номер (PIB) 116047038. Контакт: hello@evolako.com.",
+   "sr": "preduzetnik ANDREI SMEKHOV PR NOVI SAD, koji posluje pod oznakom Evolako („Evolako“, „mi“), Katolička porta 6/3, 21000 Novi Sad, matični broj 68853834, PIB 116047038. Kontakt: hello@evolako.com."
   },
   "7ymsp6": {
    "ru": "Одно место стоит как обычный пакет, а цена общей инфраструктуры зависит от объекта. Цены итоговые, без НДС: предприниматель не плательщик НДС.",
@@ -893,13 +1289,13 @@
    "ru": "усиленная розетка — 39.000 RSD, итоговая цена: 2,3–3,7 кВт, примерно до 180 км за ночь.",
    "sr": "pojačana utičnica — 39.000 RSD, konačna cena: 2,3–3,7 kW, do oko 180 km preko noći."
   },
-  "1uof7ar": {
-   "ru": "около 18.000–28.000 RSD за подготовленное место, без зарядных станций",
-   "sr": "oko 18.000–28.000 RSD po pripremljenom mestu, bez punjača"
-  },
   "85rr7e": {
    "ru": "Работаем и в твоём городе.",
    "sr": "Radimo i u tvom gradu."
+  },
+  "8f9ktz": {
+   "ru": "IOCAH20 с кабелем 5 м",
+   "sr": "IOCAH20 sa kablom 5 m"
   },
   "8jjrew": {
    "ru": "На парковке машина стоит часами или днями, поэтому достаточно медленной зарядки. MID-счётчик на каждом месте показывает, сколько израсходовала каждая машина.",
@@ -917,6 +1313,10 @@
    "ru": "Цены в примерах посчитаны этим калькулятором. Цены итоговые, без НДС: предприниматель не плательщик НДС.",
    "sr": "Primeri su okvirne cene iz ovog kalkulatora. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
   },
+  "96lbum": {
+   "ru": "если вы сдаёте гараж как физическое лицо: норму или разъяснение о том, входит ли полученная плата за электричество в доход от аренды, мы не нашли, поэтому надёжнее всего декларировать её вместе с арендной платой;",
+   "sr": "ako garažu izdajete kao fizičko lice, propis ili mišljenje koje kaže da li se naplaćena struja računa u prihod od izdavanja nismo našli, pa je najsigurnije da je prijavite zajedno sa kirijom;"
+  },
   "992z0s": {
    "ru": "Команда Evolako",
    "sr": "Tim Evolako"
@@ -924,10 +1324,6 @@
   "9e6k97": {
    "ru": "Монтаж зарядки, которая у тебя уже есть (маркировка CE и защита от постоянного тока утечки 6 мА), рядом с электрощитом: до 2 м кабеля, УЗО и автомат — 24.000 RSD. Все цены с НДС.",
    "sr": "Ugradnja punjača koji već imaš (CE oznaka i zaštita od DC struje kvara 6 mA) pored razvodne table: do 2 m kabla, FID zaštita i automat — 24.000 RSD. Sve sa PDV-om."
-  },
-  "zxj2zs": {
-   "ru": "Инфраструктура с трассой и коробками ещё на 20 мест: 754.000–1.113.000 RSD",
-   "sr": "Infrastruktura sa trasom i kutijama za još 20 mesta: 754.000–1.113.000 RSD"
   },
   "9vcjxt": {
    "ru": "Белград",
@@ -945,9 +1341,17 @@
    "ru": "Зарядка служебной машины дома",
    "sr": "Punjenje službenog automobila kod kuće"
   },
+  "a2zzes": {
+   "ru": "Как считают электричество с домом",
+   "sr": "Kako se struja obračunava sa zgradom"
+  },
   "a3nk56": {
    "ru": "Домашняя зарядка для покупателей твоих электромобилей: оценка, монтаж и шаблоны документов по всей Сербии. Открытые цены с НДС.",
    "sr": "Kućni punjač za kupce vaših električnih automobila: procena, ugradnja i šabloni papira u celoj Srbiji. Javne cene sa PDV-om."
+  },
+  "a8v8uy": {
+   "ru": "Около 143.000–182.000 RSD за место",
+   "sr": "Po mestu oko 143.000–182.000 RSD"
   },
   "aa5j0q": {
    "ru": "итоговая цена; трёхфазный, за ночь полностью заряжает пустую батарею; гарантия 2 года",
@@ -956,6 +1360,10 @@
   "ae1ly6": {
    "ru": "Зарядки для парковок со шлагбаумом и долгосрочных стоянок у аэропортов и вокзалов: зарядка, пока машина стоит, MID-счётчик на каждом месте и зарядки на стойках.",
    "sr": "Punjači za parkinge sa rampom i dugoročni parking kod aerodroma i stanica: punjenje dok auto stoji, MID brojilo na svakom mestu i punjači na stubovima."
+  },
+  "ae2kst": {
+   "ru": "Если EDS отклонил заявление, подай жалобу в эти 15 дней; если причину можно устранить, например не хватает документа, заявление можно подать и заново. Если решения нет и после напоминания, подай новое напоминание и сохрани подтверждения о подаче заявления и напоминаний.",
+   "sr": "Ako EDS odbije zahtev, iskoristi žalbu u tom roku od 15 dana; ako je razlog otklonjiv, na primer nedostaje dokument, zahtev možeš i da podneseš ponovo. Ako rešenje ne stigne ni posle urgencije, predaj novu urgenciju i čuvaj potvrde o predaji zahteva i urgencija."
   },
   "aqqhya": {
    "ru": "Рассчитай ориентировочную стоимость зарядок для дома, отеля, гаража или компании по числу мест и расстоянию от электрощита. С НДС, точное предложение — после оценки.",
@@ -989,6 +1397,10 @@
    "ru": "Карьера в Evolako — 3 открытые вакансии",
    "sr": "Karijera u Evolako — 3 otvorene pozicije"
   },
+  "bliq6h": {
+   "ru": "Шаблон решения об общей линии для зарядок — в него подставляете данные своего дома. До собрания проект решения должен проверить управляющий.",
+   "sr": "Šablon odluke o zajedničkoj liniji za punjače, koji popunjavate podacima svoje zgrade. Predlog odluke pre sednice treba da proveri upravnik."
+  },
   "bv9f3z": {
    "ru": "Медиакит Evolako: факты, пакеты и цены, тексты на сербском, английском и русском, логотипы и цвета, сотрудничество с управляющими, продавцами и компаниями.",
    "sr": "Medija kit Evolako: činjenice, paketi i cene, tekstovi na srpskom, engleskom i ruskom, logotipi i boje, saradnja sa upravnicima, prodavcima i firmama."
@@ -1005,6 +1417,10 @@
    "ru": "Список городов →",
    "sr": "Spisak gradova →"
   },
+  "cd5x25": {
+   "ru": "Помощь",
+   "sr": "Pomoć"
+  },
   "co20fm": {
    "ru": "Зарядки в гараже многоквартирного дома: план из 5 шагов",
    "sr": "Punjači u garaži stambene zgrade: plan u 5 koraka"
@@ -1016,6 +1432,18 @@
   "cxmdqw": {
    "ru": "Команда — в этих двух городах. Устанавливаем по всей Сербии, поэтому электриков ищем и в других городах.",
    "sr": "Tim je u ova dva grada. Ugradnje radimo u celoj Srbiji, pa električare tražimo i u drugim gradovima."
+  },
+  "cxrlhj": {
+   "ru": "Как проходит установка",
+   "sr": "Kako ide ugradnja"
+  },
+  "d21jum": {
+   "ru": "Около 15.000–23.000 RSD за подготовленное место",
+   "sr": "Po pripremljenom mestu oko 15.000–23.000 RSD"
+  },
+  "d6uu78": {
+   "ru": "Ещё 2 месяца подписки бесплатно сверх стандартных 2 — итого 4 месяца за 0 RSD: ежемесячный отчёт, мониторинг комплекта, сервис вне очереди, зимняя проверка и продлённая гарантия.",
+   "sr": "Još 2 meseca pretplate besplatno, povrh standardna 2 — ukupno 4 meseca za 0 RSD: mesečni obračun, nadzor kompleta, prioritetni servis, zimska provera i produžena garancija."
   },
   "d9t6cp": {
    "ru": "Воеводина",
@@ -1037,6 +1465,14 @@
    "ru": "Расчёт, мониторинг и сервис вне очереди",
    "sr": "Obračun, nadzor i prioritetni servis"
   },
+  "ecn58z": {
+   "ru": "Четыре места в гараже, распределительный щит в 10–30 м: около 640.000–842.000 RSD, то есть около 160.000–211.000 RSD за место.",
+   "sr": "Četiri mesta u garaži, sa razvodnom tablom udaljenom 10–30 m: oko 640.000–842.000 RSD, odnosno oko 160.000–211.000 RSD po mestu."
+  },
+  "et3q3z": {
+   "ru": "Итого около 1.048.000–1.302.000 RSD, без земляных работ",
+   "sr": "Ukupno oko 1.048.000–1.302.000 RSD, bez iskopa"
+  },
   "eyisph": {
    "ru": "Платят только участвующие жильцы: за своё место и долю общей линии, от 96.000 RSD за место. Шаблоны для собрания даём мы, а у каждого места свой MID-счётчик.",
    "sr": "Plaćaju samo stanari koji učestvuju: svoje mesto i deo zajedničke linije, od 96.000 RSD po mestu. Šablone za skupštinu dajemo mi, a svako mesto ima svoje MID brojilo."
@@ -1053,6 +1489,10 @@
    "ru": "усиленная розетка и MID-счётчик, итоговая цена",
    "sr": "pojačana utičnica sa MID brojilom, konačna cena"
   },
+  "fetv7": {
+   "ru": "Калькулятор цены за место",
+   "sr": "Kalkulator cene po mestu"
+  },
   "ffdx52": {
    "ru": "Проект ничего не стоит дому. Каждый жилец, которому нужна зарядка, оплачивает своё место — 39.000 RSD за усиленную розетку или 104.000 RSD за wallbox 11 кВт, с MID-счётчиком, по итоговой цене, — и долю общей линии: отдельного щита, трассы и исполнительной документации. В пакете ZGRADA место с долей линии стоит от 96.000 RSD. Шаблоны для собрания жильцов бесплатны для всех.",
    "sr": "Projekat ne košta zgradu ništa. Svaki stanar koji želi punjač plaća svoje mesto — 39.000 RSD za pojačanu utičnicu ili 104.000 RSD za wallbox 11 kW, sa MID brojilom, po konačnoj ceni — i deo zajedničke linije: podtable, trase i dokumentacije o izvedenim radovima. U paketu ZGRADA mesto sa delom linije košta od 96.000 RSD. Šabloni za skupštinu su besplatni za sve."
@@ -1061,25 +1501,37 @@
    "ru": "WALLBOX — смарт-wallbox 11 кВт",
    "sr": "WALLBOX — smart wallbox 11 kW"
   },
+  "fox9sa": {
+   "ru": "Установим wallbox, который у тебя уже есть: рядом с электрощитом, до 2 м кабеля, с УЗО (FID) и автоматом.",
+   "sr": "Ugrađujemo wallbox koji već imaš: pored razvodne table, do 2 m kabla, sa FID zaštitom i automatskim osiguračem."
+  },
   "fq0018": {
    "ru": "Срок выезда на оценку согласуем в переписке. Она стоит 2.990 RSD и полностью засчитывается в стоимость установки.",
    "sr": "Termin procene na licu mesta dogovaramo u poruci. Košta 2.990 RSD i u celosti se uračunava u cenu ugradnje."
+  },
+  "gaeqe9": {
+   "ru": "Чем отличаются и какой подойдёт твоему гаражу",
+   "sr": "Po čemu se razlikuju i koji je za tvoju garažu"
   },
   "ghpp5i": {
    "ru": "START — усиленная розетка + MID-счётчик",
    "sr": "START — pojačana utičnica + MID brojilo"
   },
+  "ghrv90": {
+   "ru": "Подготовка мест и общая инфраструктура: 1.509.000–2.240.000 RSD",
+   "sr": "Priprema mesta i zajednička infrastruktura: 1.509.000–2.240.000 RSD"
+  },
   "gmj9w0": {
    "ru": "Одно из таких решений — Evolako START, усиленная розетка со счётчиком MID для зарядки мощностью 2,3–3,7 кВт. Собрание и договорённость с управляющим ведёт само объединение, а бесплатные шаблоны проекта решения и других документов для собрания — здесь:",
    "sr": "Jedno takvo rešenje je Evolako START, pojačana utičnica sa MID brojilom za punjenje snagom 2,3–3,7 kW. Sednicu i dogovor sa upravnikom vodi sama zajednica, a besplatne šablone predloga odluke i ostalih dokumenata za sednicu naći ćeš ovde:"
   },
+  "gucwcz": {
+   "ru": "по модели машины →",
+   "sr": "po modelu auta →"
+  },
   "h3nr3r": {
    "ru": "Примеры — для гаража до 30 мест, когда электрощит в 10–30 м от гаража. Цена на одного участника: место с MID-счётчиком и доля общей линии. Цены итоговые, без НДС: предприниматель не плательщик НДС.",
    "sr": "Primeri važe za garažu do 30 mesta i razvodnu tablu na 10–30 m od garaže. Cena je po učesniku: mesto sa MID brojilom i deo zajedničke linije. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
-  },
-  "1cmqlab": {
-   "ru": "Чем больше участников, тем меньше доля линии на одно место. Например, при 10 участниках общая линия в гараже до 30 мест стоит около 387.000–805.000 RSD и делится на всех десятерых. Ориентировочную цену для своего гаража рассчитайте в ",
-   "sr": "Kad je učesnika više, deo linije po mestu je manji. Sa 10 učesnika, na primer, zajednička linija u garaži do 30 mesta košta oko 387.000–805.000 RSD i deli se na svih deset. Za svoju garažu izračunajte okvirnu cenu u"
   },
   "hnb9wg": {
    "ru": "Работаем по всей Сербии.",
@@ -1093,10 +1545,6 @@
    "ru": "Где работаем: по всей Сербии. Для объекта в любом городе пришли адрес и фото электрощита, а о выезде на оценку договоримся в переписке.",
    "sr": "Gde radimo: u celoj Srbiji. Za objekat u bilo kom mestu pošaljite adresu i fotografije razvodne table, a procenu na licu mesta dogovaramo u poruci."
   },
-  "25zrsi": {
-   "ru": "В паркинге на 40 мест подготовка стоит около 18.000–28.000 RSD за место. После заселения ту же работу придётся делать там, где уже стоят машины, и сначала нужно решение собрания жильцов (скупштины).",
-   "sr": "U garaži sa 40 mesta priprema košta oko 18.000–28.000 RSD po mestu. Posle useljenja isti posao se radi u garaži koja se već koristi i traži odluku skupštine stambene zajednice."
-  },
   "hxeivl": {
    "ru": "После осмотра ты получаешь смету с ценой для каждого участника и наше техническое описание монтажа. Шаблоны для собрания — проект решения, формулировка пункта повестки и ответы на вопросы жильцов, плюс пошаговый чек-лист — бесплатны для всех, даже если ставим не мы. Шаблоны заполняет инициатор или управляющий. Все шаблоны здесь:",
    "sr": "Posle procene stižu ponuda sa cenom za svakog učesnika i naš tehnički opis ugradnje. Šabloni za skupštinu — predlog odluke, tekst tačke dnevnog reda i odgovori na pitanja stanara, uz čeklistu korak po korak — besplatni su za sve, i bez ugradnje kod nas. Šablone popunjava inicijator ili upravnik. Svi šabloni su ovde:"
@@ -1109,6 +1557,10 @@
    "ru": "Эта политика объясняет, какие персональные данные мы собираем на сайте evolako.rs, в магазине shop.evolako.rs, в Мой Evolako (app.evolako.rs) и в приложении Evolako, зачем мы их собираем, сколько храним и какие права у тебя есть по сербскому Закону о защите персональных данных („ZZPL“).",
    "sr": "Ova politika objašnjava koje podatke o ličnosti prikupljamo na sajtu evolako.rs, u prodavnici shop.evolako.rs, u Moj Evolako (app.evolako.rs) i u aplikaciji Evolako, zašto ih prikupljamo, koliko ih čuvamo i koja prava imaš po Zakonu o zaštiti podataka o ličnosti („ZZPL“)."
   },
+  "i2u08": {
+   "ru": "Mini 11/22 кВт с RFID, кабель 5 м",
+   "sr": "Mini 11/22 kW sa RFID čitačem, kabl 5 m"
+  },
   "i2wn3m": {
    "ru": "Наш голос в юридических и официальных разговорах на сербском. Гонорар по договорённости.",
    "sr": "Naš glas u pravnim i formalnim razgovorima na srpskom. Honorar po dogovoru."
@@ -1116,6 +1568,14 @@
   "i815ek": {
    "ru": "Шаблоны для собрания — бесплатно для всех",
    "sr": "Šabloni za skupštinu — besplatni za sve"
+  },
+  "iawb6e": {
+   "ru": "Компания измеряет электричество для служебного автомобиля отдельным MID-счётчиком на месте зарядки и возмещает расходы по ежемесячному отчёту: кВт·ч по цене электричества на адресе сотрудника. Разъяснения Министерства финансов об этой компенсации нет, поэтому надёжнее всего выплачивать её как зарплату — с налогом и взносами.",
+   "sr": "Firma meri struju za službeni auto posebnim MID brojilom na mestu za punjenje i trošak vraća po mesečnom obračunu: kWh po ceni struje na adresi zaposlenog. Mišljenja Ministarstva finansija o toj naknadi nema, pa je najsigurnije da je firma isplaćuje kao zaradu, uz porez i doprinose."
+  },
+  "icsd4b": {
+   "ru": "около 160.000–211.000 RSD",
+   "sr": "oko 160.000–211.000 RSD"
   },
   "ieqfjb": {
    "ru": "Скопировать адрес e-mail",
@@ -1125,9 +1585,9 @@
    "ru": "Кто платит за электричество, когда сосед заряжает машину от общей розетки, что говорит Закон о жилье и содержании зданий и как дому договориться с отдельным счётчиком.",
    "sr": "Ko plaća struju kad komšija puni auto iz zajedničke utičnice, šta kaže Zakon o stanovanju i kako da se zgrada dogovori uz odvojeno brojilo."
   },
-  "n2ufk4": {
-   "ru": "Итого около 1.430.000–1.818.000 RSD",
-   "sr": "Ukupno oko 1.430.000–1.818.000 RSD"
+  "iwvsva": {
+   "ru": "Электронный счёт через SEF обязателен между плательщиками НДС и в отношении государственного сектора, а физическим лицам он не выставляется. Остальное зависит от того, как вы сдаёте гараж:",
+   "sr": "Elektronska faktura preko SEF-a obavezna je između obveznika PDV i prema javnom sektoru, a fizičkim licima se ne izdaje. Ostalo zavisi od toga kako garažu izdajete:"
   },
   "j8d1bj": {
    "ru": "Бесплатные шаблоны →",
@@ -1145,17 +1605,13 @@
    "ru": "Каждое место оплачивается по цене пакета. Стойки, распределительный шкаф с управлением мощностью, трасса кабеля, документация и проверка монтажа оплачиваются один раз на всю парковку. В калькуляторе выбери «На открытой парковке». Цены итоговые, без НДС: предприниматель не плательщик НДС.",
    "sr": "Svako mesto košta kao paket. Stubovi, razvodni orman sa upravljanjem snagom, trasa, dokumentacija i provera instalacije računaju se po parkingu; u kalkulatoru izaberite „Na otvorenom parkingu“. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
   },
-  "1ncp4c1": {
-   "ru": "Шесть мест на открытой парковке, на стойках, распределительный щит в 10–30 м: около 1.048.000–1.302.000 RSD, без земляных и асфальтовых работ.",
-   "sr": "Šest mesta na otvorenom parkingu, na stubićima, sa razvodnom tablom udaljenom 10–30 m: oko 1.048.000–1.302.000 RSD, bez iskopa i asfalta."
+  "jl7ciz": {
+   "ru": "Итого около 1.164.000–1.516.000 RSD",
+   "sr": "Ukupno oko 1.164.000–1.516.000 RSD"
   },
   "jlbgsz": {
    "ru": "Переезжаешь или местом будет пользоваться другой человек? Перенесём комплект или переведём расчёт на нового пользователя: 72 ч — Белград, Нови-Сад, Воеводина; в других местах срок согласуем в переписке.",
    "sr": "Selidba ili novi korisnik? Prenos kompleta i prevezivanje obračuna: 72 h u Beogradu, Novom Sadu i Vojvodini, a u ostalim mestima termin dogovaramo u poruci."
-  },
-  "1hpphyp": {
-   "ru": "Общая инфраструктура со стойками: 424.000–678.000 RSD",
-   "sr": "Zajednička infrastruktura sa stubovima: 424.000–678.000 RSD"
   },
   "jyxfil": {
    "ru": "Домашняя зарядка для покупателей твоих электромобилей: оценка, монтаж и шаблоны документов по всей Сербии. Открытые итоговые цены.",
@@ -1169,13 +1625,9 @@
    "ru": "Orion eMobility · На автомагистрали E-70, участок Адашевци — Кузмин, Адашевци",
    "sr": "Orion eMobility · Na Autoputu E-70 na relaciji Adaševci-Kuzmin, Adaševci"
   },
-  "12y8eu6": {
-   "ru": "Усиленная розетка: 96.000–120.000 RSD на участника",
-   "sr": "Pojačana utičnica: 96.000–120.000 RSD po učesniku"
-  },
-  "1qbhvs7": {
-   "ru": "Итого около 2.549.000–3.280.000 RSD",
-   "sr": "Ukupno oko 2.549.000–3.280.000 RSD"
+  "kl9zbn": {
+   "ru": "Пока действует переходное правило, переход с 11,04 на 17,25 кВт не повышает расчётную мощность в счёте. 24 декабря 2026 г. AERS продлил это правило до 31 декабря 2028 г.",
+   "sr": "Prelazak sa 11,04 na 17,25 kW, dok važi prelazno pravilo, ne podiže obračunsku snagu na računu. AERS je 24. decembra 2026. produžio ovo pravilo do 31. decembra 2028."
   },
   "l3oxce": {
    "ru": "Итого 39.000 RSD",
@@ -1189,21 +1641,49 @@
    "ru": "место с wallbox 11 кВт, итоговая цена",
    "sr": "mesto sa wallboxom 11 kW, konačna cena"
   },
-  "12pcy32": {
-   "ru": "Итого около 990.000–1.335.000 RSD, без земляных работ",
-   "sr": "Ukupno oko 990.000–1.335.000 RSD, bez iskopa"
+  "lhv7ym": {
+   "ru": "В магазине домашние зарядки от 69.900 RSD, переносные зарядки и кабели. Доставка по Сербии бесплатная, установку можно добавить к заказу.",
+   "sr": "U prodavnici su kućni punjači od 69.900 RSD, prenosni punjači i kablovi. Dostava po Srbiji je besplatna, a ugradnju možeš dodati uz porudžbinu."
+  },
+  "lwk63q": {
+   "ru": "Операционный лизинг в опубликованной информации о программе не упоминается. Распространяется ли на него субсидия и повлияет ли она на ежемесячную плату, спросите у лизинговой компании и в Министерстве охраны окружающей среды, которое проводит программу.",
+   "sr": "Operativni lizing se u objavljenim informacijama o programu ne pominje. Da li subvencija važi i za njega i da li bi se odrazila na mesečnu cenu, pitajte lizing kuću i Ministarstvo zaštite životne sredine, koje sprovodi program."
   },
   "lx4dir": {
    "ru": "Каждое место стоит как пакет. Общая часть считается на весь объект: отдельный щит с балансировкой нагрузки, трасса, коробки, исполнительная документация и проверка проводки. Цены итоговые, без НДС: предприниматель не плательщик НДС.",
    "sr": "Svako mesto košta kao paket. Zajednička infrastruktura — podtabla sa upravljanjem snagom, trasa, kutije, dokumentacija o izvedenim radovima i provera instalacije — računa se po objektu. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
   },
+  "lyeqsv": {
+   "ru": "Мы не нашли опубликованного разъяснения Министерства финансов о компенсации расходов на электричество для служебного автомобиля, который заряжается у сотрудника. Закон о налоге на доходы граждан не называет такую компенсацию среди необлагаемых выплат (ст. 18), поэтому до первой выплаты надёжнее всего решить следующее:",
+   "sr": "Nismo našli objavljeno mišljenje Ministarstva finansija o naknadi troška struje za službeni auto koji se puni kod zaposlenog. Zakon o porezu na dohodak građana takvu naknadu ne navodi među neoporezivim primanjima (čl. 18), pa je pre prve isplate najsigurnije urediti ovo:"
+  },
   "lzgm5m": {
    "ru": "Iocharger 22 кВт, настроенный на 11 кВт, с 4G, RFID-картами и экраном, с базовым монтажом рядом с электрощитом: 115.000 RSD с розеткой Type 2, 127.000 RSD с кабелем 5 м. MID-счётчик +10.000 RSD. Все цены с НДС.",
    "sr": "Iocharger 22 kW podešen na 11 kW, sa 4G vezom, RFID karticama i ekranom, sa osnovnom ugradnjom pored razvodne table: 115.000 RSD sa Type 2 utičnicom, 127.000 RSD sa kablom 5 m. MID brojilo +10.000 RSD. Sve sa PDV-om."
   },
-  "3jv6a5": {
-   "ru": "около 15.000–23.000 RSD",
-   "sr": "oko 15.000–23.000 RSD"
+  "m1e3h8": {
+   "ru": "Гаражи и парковки",
+   "sr": "Garaže i parkinzi"
+  },
+  "m1ktt5": {
+   "ru": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · рег. номер 68853834 · налоговый номер 116047038",
+   "sr": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · MB 68853834 · PIB 116047038"
+  },
+  "me9i3o": {
+   "ru": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · рег. номер 68853834 · налоговый номер 116047038 · hello@evolako.com",
+   "sr": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · MB 68853834 · PIB 116047038 · hello@evolako.com"
+  },
+  "mjjj3a": {
+   "ru": "Шаблоны для собрания жильцов и расчёт по счётчику MID",
+   "sr": "Šabloni za skupštinu i obračun po MID brojilu"
+  },
+  "mlauzb": {
+   "ru": "Wallbox 11 кВт: 142.000–185.000 RSD",
+   "sr": "Wallbox 11 kW: 142.000–185.000 RSD"
+  },
+  "n2ufk4": {
+   "ru": "Итого около 1.430.000–1.818.000 RSD",
+   "sr": "Ukupno oko 1.430.000–1.818.000 RSD"
   },
   "n4pkva": {
    "ru": "например, Каменица, община Ниш",
@@ -1213,9 +1693,25 @@
    "ru": "Оплата за каждую установку по рыночным ценам, оплачиваемый выезд на оценку, материалы — наши. Белград или Нови-Сад. Откликнись через форму.",
    "sr": "Plaćanje po ugradnji, po tržišnim cenama, plaćen izlazak na procenu, materijal obezbeđujemo mi. Beograd ili Novi Sad. Prijavi se preko forme."
   },
+  "nutnl1": {
+   "ru": "Многоквартирные дома",
+   "sr": "Stambene zgrade"
+  },
+  "o657v0": {
+   "ru": "Что тебе нужно?",
+   "sr": "Šta ti treba?"
+  },
+  "oed8al": {
+   "ru": "Помощь с выбором зарядки",
+   "sr": "Pomoć pri izboru punjača"
+  },
   "ol0n2c": {
    "ru": "Кто подключится позже, платит только за своё место и подключение к уже проложенной линии, а дому это ничего не стоит. Ежемесячный расчёт по месту, ответ в течение 48 часов, приоритетный сервис и ежегодная проверка проводки и оборудования входят в подписку — 990 RSD в месяц за место (итоговая цена). Первые 2 месяца подписка стоит 0 RSD. Она необязательна, договор ни к чему не привязывает, а платят её только за места с зарядкой.",
    "sr": "Ko se priključi kasnije, snosi samo cenu svog mesta i priključenja na postojeću liniju, a zgradu to ne košta ništa. Mesečni obračun po mestu, odgovor u roku od 48h, prioritetni servis i godišnja provera instalacije i opreme deo su pretplate od 990 RSD mesečno po mestu (konačna cena). Prva 2 meseca pretplata je 0 RSD; opciona je, bez ugovorne obaveze i računa se samo za mesta sa punjačem."
+  },
+  "on2faf": {
+   "ru": "Домашние зарядки",
+   "sr": "Kućni punjači"
   },
   "otf0tw": {
    "ru": "С кодом рекомендации ты получаешь ещё 2 месяца подписки бесплатно — всего 4 месяца за 0 RSD. Проверь свой гараж за полминуты и оставь контакт.",
@@ -1224,6 +1720,10 @@
   "owyml3": {
    "ru": "итоговая цена, по желанию; первые 2 месяца — 0 RSD, без обязательств",
    "sr": "konačna cena, opciono; prva 2 meseca 0 RSD, bez ugovorne obaveze"
+  },
+  "p1wot8": {
+   "ru": "Разъяснения Министерства финансов о компенсации расходов на электричество для служебной машины нет, поэтому надёжнее всего выплачивать её как зарплату — с налогом 10% и взносами. Мы даём данные: ежемесячный отчёт по каждому месту с кВт·ч и суммой по цене электричества на этом адресе.",
+   "sr": "Mišljenja Ministarstva finansija o naknadi troška struje za službeni auto nema, pa je najsigurnije isplaćivati je kao zaradu, uz porez od 10% i doprinose. Mi dajemo podatke: mesečni obračun po mestu sa kWh i iznosom po ceni struje na toj adresi."
   },
   "p424ug": {
    "ru": "например, Чачак или Футог",
@@ -1245,33 +1745,25 @@
    "ru": "Сколько даёт обычная розетка, почему долгая зарядка нагревает старые контакты и когда нужна отдельная линия с усиленной розеткой или wallbox.",
    "sr": "Koliko puni obična utičnica, zašto dugo punjenje greje stare kontakte i kada ti treba namenska linija sa pojačanom utičnicom ili wallbox."
   },
-  "1ps1g08": {
-   "ru": "Подготовка мест и общая инфраструктура: 748.000–1.100.000 RSD",
-   "sr": "Priprema mesta i zajednička infrastruktura: 748.000–1.100.000 RSD"
-  },
   "pttt79": {
    "ru": "Зарядка с MID-счётчиком там, где служебная машина стоит ночью, — у сотрудника дома или на парковке компании, по всей Сербии. Оценка на месте стоит 2.990 RSD с НДС и засчитывается в стоимость установки; отвечаем в течение 48 часов.",
    "sr": "Punjač sa MID brojilom na mestu gde službeni auto stoji noću — kod zaposlenog ili na parkingu firme, u celoj Srbiji. Procena na licu mesta košta 2.990 RSD sa PDV-om i uračunava se u cenu ugradnje; javljamo se u roku od 48h."
-  },
-  "m1ktt5": {
-   "ru": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · рег. номер 68853834 · налоговый номер 116047038",
-   "sr": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · MB 68853834 · PIB 116047038"
   },
   "qdjylr": {
    "ru": "Гость приезжает вечером, а утром машина заряжена: wallbox 11 кВт с MID-счётчиком на каждом месте, по открытым ценам с НДС.",
    "sr": "Gost stiže uveče, a ujutru ima pun auto: wallbox 11 kW sa MID brojilom na svakom mestu, po javnim cenama sa PDV-om."
   },
+  "qm96l2": {
+   "ru": "AERS: переходное правило для расчётной мощности продлено до 31 декабря 2028 г. (24 декабря 2026 г.)",
+   "sr": "AERS: prelazno pravilo za obračunsku snagu produženo do 31. decembra 2028. (24. decembra 2026.)"
+  },
   "qt2ga3": {
    "ru": "Зарядки для отелей, гаражей, новостроек, многоквартирных домов и компаний: MID-счётчик на каждом месте, управление мощностью и ежемесячный расчёт. Открытые цены с НДС.",
    "sr": "Punjači za hotele, garaže, novogradnju, stambene zgrade i firme: MID brojilo na svakom mestu, upravljanje snagom i mesečni obračun. Javne cene sa PDV-om."
   },
-  "1q85ns2": {
-   "ru": "Итого около 219.000–242.000 RSD",
-   "sr": "Ukupno oko 219.000–242.000 RSD"
-  },
-  "13hbc2p": {
-   "ru": "около 18.000–28.000 RSD",
-   "sr": "oko 18.000–28.000 RSD"
+  "qvk4tk": {
+   "ru": "IOCAH20 с розеткой Type 2",
+   "sr": "IOCAH20 sa Type 2 utičnicom"
   },
   "r50nl6": {
    "ru": "Цены итоговые, базовая установка включена, шаблоны документов бесплатны для всех. Если нужны дополнительные работы, итоговую сумму называем до начала монтажа.",
@@ -1285,6 +1777,10 @@
    "ru": "Цена места — это цена комплекта: 39.000 RSD за усиленную розетку или 104.000 RSD за wallbox 11 кВт; оба варианта — с MID-счётчиком, цены итоговые. Включён базовый монтаж рядом с распределительным щитом: до 2 м кабеля, УЗО и автомат.",
    "sr": "Cena mesta je cena paketa: 39.000 RSD za pojačanu utičnicu ili 104.000 RSD za wallbox 11 kW, oba sa MID brojilom; cene su konačne. Uključena je osnovna ugradnja pored razvodne table: do 2 m kabla, FID zaštita i automat."
   },
+  "rdlm4e": {
+   "ru": "Каждый месяц в счёте EPS ты платишь и за расчётную мощность — это сумма за каждый кВт, помимо самого потребления. До 31 декабря 2028 г. действует переходное правило для трёхфазных домохозяйств с разрешённой мощностью выше 11,04 и не больше 17,25 кВт. Им начисляют 11,04 кВт, а в месяц с потреблением до 350 кВт·ч — 6,90 кВт.",
+   "sr": "Svakog meseca na računu EPS-a plaćaš i obračunsku snagu — iznos po kW, pored same potrošnje. Do 31. decembra 2028. važi prelazno pravilo za trofazna domaćinstva sa odobrenom snagom iznad 11,04, a najviše 17,25 kW. Njima se obračunava 11,04 kW, a u mesecu sa potrošnjom do 350 kWh — 6,90 kW."
+  },
   "rsm0io": {
    "ru": "От первых заявок жильцов до зарядки в гараже: оценка мощности, шаблоны и решение собрания, монтаж и расчёт по MID-счётчику. Дому проект ничего не стоит.",
    "sr": "Od prvih prijava stanara do punjenja u garaži: procena snage, šabloni i odluka skupštine, ugradnja i obračun po MID brojilu. Zgradu projekat ne košta ništa."
@@ -1293,13 +1789,9 @@
    "ru": "Как увеличить разрешённую мощность в EDS: когда это нужно, какие документы, что ты платишь разово, а что ежемесячно, сколько это занимает и что делать, если EDS задерживает.",
    "sr": "Kako se povećava odobrena snaga kod EDS-a: kada ti treba, koja dokumenta, šta plaćaš jednokratno, a šta mesečno, koliko traje i šta ako EDS kasni."
   },
-  "17ziwrb": {
-   "ru": "Сайт evolako.rs ведёт предприниматель ANDREI SMEKHOV PR NOVI SAD, Katolička porta 6/3, 21000 Novi Sad, Сербия, регистрационный номер 68853834, налоговый номер (PIB) 116047038, работающий под обозначением Evolako («Evolako»). Пользуясь сайтом, ты принимаешь эти условия.",
-   "sr": "Sajt evolako.rs vodi preduzetnik ANDREI SMEKHOV PR NOVI SAD, Katolička porta 6/3, 21000 Novi Sad, matični broj 68853834, PIB 116047038, koji posluje pod oznakom Evolako („Evolako“). Korišćenjem sajta prihvataš ove uslove."
-  },
-  "et3q3z": {
-   "ru": "Итого около 1.048.000–1.302.000 RSD, без земляных работ",
-   "sr": "Ukupno oko 1.048.000–1.302.000 RSD, bez iskopa"
+  "rwo48e": {
+   "ru": "Во время оценки на объекте мы проверяем разрешённую мощность, распределительный щит и маршрут кабеля и говорим, нужно ли тебе вообще увеличение. Оценка стоит 2.990 RSD и засчитывается в цену установки. Ток wallbox настраиваем под мощность, которая у тебя уже есть; динамическое управление есть у WALLBOX PREMIUM со счётчиком PowerBoost.",
+   "sr": "Na proceni na licu mesta proveravamo odobrenu snagu, razvodnu tablu i put kabla i kažemo da li ti povećanje uopšte treba. Procena košta 2.990 RSD i uračunava se u cenu ugradnje. Struju wallboxa podešavamo prema snazi koju već imaš; dinamičko upravljanje ima WALLBOX PREMIUM sa PowerBoost brojilom."
   },
   "s3lml3": {
    "ru": "Напишите нам — вы получите техническое описание монтажа. Шаблоны для собрания — проект решения, пункт повестки и ответы на вопросы жильцов — бесплатны для всех. Дому это решение ничего не стоит.",
@@ -1308,10 +1800,6 @@
   "s4wngf": {
    "ru": "По всей Сербии. Говорим по-сербски, по-русски и по-английски.",
    "sr": "U celoj Srbiji. Govorimo srpski, ruski i engleski."
-  },
-  "1ueoxb2": {
-   "ru": "Итого около 1.050.000–1.230.000 RSD",
-   "sr": "Ukupno oko 1.050.000–1.230.000 RSD"
   },
   "scbh5v": {
    "ru": "Машина: оборудование работает с любым электромобилем и подключаемым гибридом (стандарт Type 2) — меняешь машину, комплект остаётся. Переезд: если есть подписка, перенесём комплект на новый адрес или передадим тому, кто будет пользоваться твоим местом после тебя. Передача и перенос расчёта: 72 ч — Белград, Нови-Сад, Воеводина; в других местах срок согласуем в переписке.",
@@ -1329,25 +1817,57 @@
    "ru": "Смарт-wallbox Iocharger 11 кВт (OCPP, Type 2, кабель 5 м) с базовым монтажом рядом с электрощитом (до 2 м кабеля, УЗО и автомат): 94.000 RSD; 104.000 RSD с MID-счётчиком для расчёта. Шаблоны документов бесплатны для всех. Цены итоговые.",
    "sr": "Iocharger 11 kW smart wallbox (OCPP, Type 2, kabl 5 m) sa osnovnom ugradnjom pored razvodne table (do 2 m kabla, FID zaštita i automat): 94.000 RSD; 104.000 RSD uz MID brojilo za obračun. Šabloni papira su besplatni za sve. Cene su konačne."
   },
-  "1gwqq7l": {
-   "ru": "Около 99.000–134.000 RSD за место",
-   "sr": "Po mestu oko 99.000–134.000 RSD"
+  "sv4g4w": {
+   "ru": "Поставка с середины января",
+   "sr": "Isporuka od sredine januara"
+  },
+  "svqhim": {
+   "ru": "Счётчик MID для зарядки",
+   "sr": "MID brojilo za punjač"
+  },
+  "svx15h": {
+   "ru": "Общая инфраструктура на парковке, до электрощита 10–30 м: 218.000–398.000 RSD",
+   "sr": "Zajednička infrastruktura na parkingu, razvodna tabla na 10–30 m: 218.000–398.000 RSD"
+  },
+  "t5ibhp": {
+   "ru": "Домашние и переносные зарядки, кабели и аксессуары. К заказу можно добавить установку — от 24.000 RSD.",
+   "sr": "Kućni i prenosni punjači, kablovi i oprema. Ugradnju možeš dodati uz porudžbinu — od 24.000 RSD."
   },
   "t5o3nq": {
    "ru": "Зарядки на 11 кВт для отелей и апартаментов: гость заряжает машину за ночь, а MID-счётчик на каждом месте учитывает расход. Итоговые цены и оценка на объекте.",
    "sr": "Punjači 11 kW za hotele i apartmane: gost puni auto preko noći, a MID brojilo na svakom mestu meri potrošnju. Konačne cene i procena na objektu."
   },
-  "1wisiol": {
-   "ru": "около 143.000–182.000 RSD",
-   "sr": "oko 143.000–182.000 RSD"
+  "tfzddu": {
+   "ru": "Белград, Нови-Сад, Ниш и вся Сербия",
+   "sr": "Beograd, Novi Sad, Niš i cela Srbija"
+  },
+  "tm2syy": {
+   "ru": "DC-станции для компаний",
+   "sr": "DC punjači za firme"
   },
   "trepuo": {
    "ru": "Все цены итоговые, с базовым монтажом рядом с электрощитом: START (усиленная розетка + MID-счётчик) — 39.000 RSD; WALLBOX 11 кВт — от 94.000 RSD (с MID-счётчиком 104.000); Wallbox Plus с 4G-связью — от 115.000 RSD; Wallbox Premium — 155.000 RSD; установка твоей зарядки — от 24.000 RSD; пакет ZGRADA на 2–6 мест — от 96.000 RSD за место. В любую цену входят УЗО, автомат и шаблоны документов. MID-счётчик входит в START и ZGRADA, к WALLBOX — по желанию (+10.000); если нужна только установка, ставим твою зарядку. Что входит в каждый пакет — на странице «Пакеты и цены». Кабель до твоего места, кабель-каналы, проход через стену или новый щит считаем отдельно: сумму называем на выезде, до начала работ.",
    "sr": "Otvoreno, konačne cene sa osnovnom ugradnjom pored razvodne table: START (pojačana utičnica + MID brojilo) — 39.000 RSD; WALLBOX 11 kW — od 94.000 RSD (sa MID brojilom 104.000); Wallbox Plus sa 4G vezom — od 115.000 RSD; Wallbox Premium — 155.000 RSD; samo ugradnja tvog punjača — od 24.000 RSD; paket ZGRADA za 2–6 mesta — od 96.000 RSD po mestu. U svaku cenu su uključeni FID zaštita, automat i šabloni papira. MID brojilo je u START i ZGRADA, uz WALLBOX po izboru (+10.000); kod samo ugradnje punjač je tvoj. Detaljni sastavi — na stranici Paketi i cene. Kabl do tvog mesta, kanalice, prolaz kroz zid ili nova tabla — posebno, po proceni, pre početka radova."
   },
-  "12cr31s": {
-   "ru": "Около 160.000–211.000 RSD за место",
-   "sr": "Po mestu oko 160.000–211.000 RSD"
+  "tup9pu": {
+   "ru": "Усиленная розетка: 96.000–151.000 RSD",
+   "sr": "Pojačana utičnica: 96.000–151.000 RSD"
+  },
+  "tupuiv": {
+   "ru": "Откуда приходят заявки: посещения считает и наш счётчик. Из IP-адреса и браузера он делает метку, которая действует один день, а сам IP-адрес не хранит. Когда ты отправляешь форму, по этой метке мы записываем к заявке, с какого сайта или по какой ссылке ты пришёл (например ChatGPT, Google или BlokVolt) и на какую страницу. В твоём браузере для этого ничего не хранится.",
+   "sr": "Odakle dolaze upiti: posete broji i naš brojač, koji od IP adrese i pregledača pravi oznaku što važi samo jedan dan, a samu IP adresu ne čuva. Kad pošalješ formu, po toj oznaci uz upit upisujemo sa kog sajta ili linka si došao (na primer ChatGPT, Google ili BlokVolt) i na koju stranicu. Za to se ništa ne čuva u tvom pregledaču."
+  },
+  "u7prvu": {
+   "ru": "Гости заряжаются ночью, расход — по каждому месту",
+   "sr": "Gosti pune preko noći, trošak po mestu"
+  },
+  "u7vqoy": {
+   "ru": "Компании и служебные машины",
+   "sr": "Firme i službena vozila"
+  },
+  "udt53t": {
+   "ru": "Весь проект, 10 розеток: 960.000–1.200.000 RSD",
+   "sr": "Ceo projekat, 10 utičnica: 960.000–1.200.000 RSD"
   },
   "umu582": {
    "ru": "Зарядки в гараже многоквартирного дома без затрат для дома: шаблоны для собрания жильцов, MID-счётчик на каждом месте, электричество без наценки. От 96.000 RSD за место.",
@@ -1373,6 +1893,10 @@
    "ru": "итоговая цена; 2,3–3,7 кВт, для постоянных клиентов со своим кабелем",
    "sr": "konačna cena; 2,3–3,7 kW, za redovne korisnike sa svojim kablom"
   },
+  "v9p9lm": {
+   "ru": "DC-станции и крупные заказы",
+   "sr": "DC punjači i veće količine"
+  },
   "vlrhcz": {
    "ru": "Сама установка — один день. Оценка: 72 ч — Белград, Нови-Сад, Воеводина; в других местах срок согласуем в переписке. Шаблоны документов бесплатны для всех.",
    "sr": "Jedan dan. Procena: 72 h u Beogradu, Novom Sadu i Vojvodini, a u ostalim mestima termin dogovaramo u poruci. Šabloni papira su besplatni za sve."
@@ -1385,17 +1909,13 @@
    "ru": "ZGRADA — общая инфраструктура для 2–6 мест",
    "sr": "ZGRADA — zajednička infrastruktura za 2–6 mesta"
   },
-  "1txb1ni": {
-   "ru": "Пример из калькулятора: гараж с 10 зарядками по 11 кВт и распределительным щитом в 30–60 м стоит около 1.430.000–1.818.000 RSD. Если подготовить ещё 20 мест на будущее, цена — около 1.794.000–2.153.000 RSD.",
-   "sr": "Primer iz kalkulatora: garaža sa 10 punjača od 11 kW i razvodnom tablom udaljenom 30–60 m košta oko 1.430.000–1.818.000 RSD. Uz još 20 mesta pripremljenih za kasnije, cena je oko 1.794.000–2.153.000 RSD."
+  "vzsxea": {
+   "ru": "Трасса и коробка у каждого места, пока дом строится",
+   "sr": "Trasa i kutija kod svakog mesta dok se zgrada gradi"
   },
-  "yaa576": {
-   "ru": "Усиленная розетка: 96.000–120.000 RSD",
-   "sr": "Pojačana utičnica: 96.000–120.000 RSD"
-  },
-  "1ppny1": {
-   "ru": "Паркинг в новостройке, готовый к зарядкам: трасса и коробка у каждого места и управление мощностью. Для 40 мест — около 18.000–28.000 RSD за подготовленное место.",
-   "sr": "Garaža u novogradnji spremna za punjače: trasa i kutija kod svakog mesta i upravljanje snagom. Za 40 mesta oko 18.000–28.000 RSD po pripremljenom mestu."
+  "w67iq0": {
+   "ru": "вне системы НДС налог не начисляется, но полученная плата за электричество входит в оборот: регистрироваться в НДС нужно, когда оборот за предыдущие 12 месяцев превысит 8.000.000 динаров;",
+   "sr": "van sistema PDV-a PDV se ne obračunava, ali naplaćena struja ulazi u promet: obaveza evidentiranja za PDV nastaje kad promet u prethodnih 12 meseci pređe 8.000.000 dinara;"
   },
   "wik5m3": {
    "ru": "Ниш",
@@ -1417,9 +1937,9 @@
    "ru": "Для зарядки дома достаточно 11 кВт: зарядке на 22 кВт нужно 32 А на фазу — больше, чем есть у квартиры, а большинство машин принимают не больше 11 кВт.",
    "sr": "Za punjenje kod kuće dovoljno je 11 kW: punjač od 22 kW traži 32 A po fazi, više nego što stan ima, a većina auta prima najviše 11 kW."
   },
-  "me9i3o": {
-   "ru": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · рег. номер 68853834 · налоговый номер 116047038 · hello@evolako.com",
-   "sr": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · MB 68853834 · PIB 116047038 · hello@evolako.com"
+  "xcisxy": {
+   "ru": "Если не хотите выплачивать компенсацию как зарплату, заряжайте служебную машину на парковке компании: там электричество оплачивает сама компания, и компенсации сотруднику нет. Учёт и мощность на парковке описаны в гайде о ",
+   "sr": "Ako ne želite da naknadu isplaćujete kao zaradu, službeni auto punite na parkingu firme, gde struju plaća sama firma, pa naknade zaposlenom nema. Merenje i snaga na parkingu opisani su u vodiču o"
   },
   "xe2yvj": {
    "ru": "Рассылка",
@@ -1433,6 +1953,10 @@
    "ru": "Бесплатные шаблоны для собрания →",
    "sr": "Besplatni šabloni za skupštinu →"
   },
+  "xmf8ve": {
+   "ru": "Мы обновляем политику по мере необходимости; действующая версия всегда на этой странице. Действует с: 26.12.2026.",
+   "sr": "Politiku ažuriramo po potrebi; važeća verzija je uvek na ovoj stranici. Važi od: 26.12.2026."
+  },
   "xpkql7": {
    "ru": "© 2026 Evolako · Работаем по всей Сербии · Говорим по-сербски, по-русски и по-английски",
    "sr": "© 2026 Evolako · Radimo u celoj Srbiji · Govorimo srpski, ruski i engleski"
@@ -1445,9 +1969,29 @@
    "ru": "По всей Сербии. Команда — в Белграде и Нови-Саде.",
    "sr": "U celoj Srbiji. Tim je u Beogradu i Novom Sadu."
   },
+  "xzlywz": {
+   "ru": "Данные для учёта",
+   "sr": "Podaci za knjigovodstvo"
+  },
+  "y3fo5": {
+   "ru": "Что нужно и сколько это стоит",
+   "sr": "Šta ti treba i koliko košta"
+  },
+  "yaa576": {
+   "ru": "Усиленная розетка: 96.000–120.000 RSD",
+   "sr": "Pojačana utičnica: 96.000–120.000 RSD"
+  },
   "ygyty1": {
    "ru": "Evolako работает по всей Сербии. Оставь контакт и пришли фото электрощита и места для зарядки — предварительная оценка по фото бесплатная.",
    "sr": "Evolako radi u celoj Srbiji. Ostavi kontakt i pošalji fotografije razvodne table i mesta za punjač — predprocena po fotografijama je besplatna."
+  },
+  "yi3hm4": {
+   "ru": "Общая инфраструктура со стойками: 600.000–945.000 RSD",
+   "sr": "Zajednička infrastruktura sa stubovima: 600.000–945.000 RSD"
+  },
+  "yl4wz1": {
+   "ru": "PDF — документ для учёта, а CSV загружается в учётную программу. Разъяснения Министерства финансов об этой компенсации нет, поэтому надёжнее всего выплачивать её как зарплату — с налогом и взносами.",
+   "sr": "PDF je dokument za knjigovodstvo, a CSV se uvozi u knjigovodstveni program. Mišljenja Ministarstva finansija o ovoj naknadi nema, pa je najsigurnije isplaćivati je kao zaradu, uz porez i doprinose."
   },
   "ymm3xi": {
    "ru": "Публичные зарядки для электромобилей в Сербии на одной карте: быстрые DC и AC, цены сетей с датой и источником. И сколько стоит зарядка дома, ночью.",
@@ -1461,6 +2005,10 @@
    "ru": "Усиленная розетка на отдельной линии, УЗО (тип A + DC), сертифицированный MID-счётчик и базовый монтаж рядом с электрощитом (до 2 м кабеля); шаблоны документов в комплекте. Кабель до более удалённого места и прочие работы — по оценке, до начала работ. Все цены с НДС.",
    "sr": "Pojačana utičnica na namenskoj liniji, FID zaštita (tip A + DC), sertifikovano MID brojilo i osnovna ugradnja pored razvodne table (do 2 m kabla); šabloni papira su uz to. Kabl do udaljenijeg mesta i ostali radovi — po proceni, pre početka radova. Sve sa PDV-om."
   },
+  "ysxaa0": {
+   "ru": "Магазин для компаний",
+   "sr": "Prodavnica za firme"
+  },
   "yzqj2k": {
    "ru": "Заявка от дома отправлена",
    "sr": "Prijava zgrade success"
@@ -1473,10 +2021,6 @@
    "ru": "Юрист по сотрудничеству и договорам — Evolako",
    "sr": "Pravnik za saradnju i ugovore — Evolako"
   },
-  "1d42gjx": {
-   "ru": "Если вместе с 10 зарядками подготовить в гараже ещё 20 мест на будущее, с трассой и коробкой, цена — около 1.794.000–2.153.000 RSD. На любое из этих 20 мест зарядку потом ставят базовым монтажом по цене комплекта.",
-   "sr": "Ako se uz 10 punjača u garaži pripremi još 20 mesta za kasnije, sa trasom i kutijom, cena je oko 1.794.000–2.153.000 RSD. Na svako od tih 20 mesta punjač se kasnije postavlja osnovnom ugradnjom, po ceni paketa."
-  },
   "zs762h": {
    "ru": "Кто платит за электричество, что решает собрание жильцов, сколько это стоит и что покрывает подписка — прямые ответы на 28 вопросов о домашней зарядке электромобиля в многоквартирном доме.",
    "sr": "Ko plaća struju, šta kaže skupština, koliko košta i šta pokriva pretplata — otvoreni odgovori na 28 pitanja o kućnom punjenju električnog auta u zgradi."
@@ -1485,553 +2029,13 @@
    "ru": "Используйте и сокращайте их свободно. Цифры — по состоянию на 29.10.2026.",
    "sr": "Slobodno ih koristite i skraćujte. Brojke važe na dan 29.10.2026."
   },
-  "d6uu78": {
-   "ru": "Ещё 2 месяца подписки бесплатно сверх стандартных 2 — итого 4 месяца за 0 RSD: ежемесячный отчёт, мониторинг комплекта, сервис вне очереди, зимняя проверка и продлённая гарантия.",
-   "sr": "Još 2 meseca pretplate besplatno, povrh standardna 2 — ukupno 4 meseca za 0 RSD: mesečni obračun, nadzor kompleta, prioritetni servis, zimska provera i produžena garancija."
-  },
-  "2e1alk": {
-   "ru": "Зарядка по модели машины",
-   "sr": "Punjač po modelu auta"
-  },
-  "1gi8cpx": {
-   "ru": "Только монтаж зарядки",
-   "sr": "Samo ugradnja punjača"
-  },
-  "1juc61z": {
-   "ru": "Если зарядка у тебя уже есть:",
-   "sr": "Ako punjač već imaš:"
-  },
   "zuabmj": {
    "ru": "только монтаж →",
    "sr": "samo ugradnja →"
   },
-  "3tty4m": {
-   "ru": "Зарядка под твою машину:",
-   "sr": "Punjač prema autu:"
-  },
-  "gucwcz": {
-   "ru": "по модели машины →",
-   "sr": "po modelu auta →"
-  },
-  "1ojxlqe": {
-   "ru": "Магазин",
-   "sr": "Prodavnica"
-  },
-  "1589akj": {
-   "ru": "Открыть магазин",
-   "sr": "Otvori prodavnicu"
-  },
-  "1x3k52u": {
-   "ru": "990 RSD в месяц, первые 2 месяца 0 RSD",
-   "sr": "990 RSD mesečno, prva 2 meseca 0 RSD"
-  },
-  "1tohz5m": {
-   "ru": "Автосалоны",
-   "sr": "Auto saloni"
-  },
-  "tfzddu": {
-   "ru": "Белград, Нови-Сад, Ниш и вся Сербия",
-   "sr": "Beograd, Novi Sad, Niš i cela Srbija"
-  },
-  "1tfea0l": {
-   "ru": "Выбираешь модель — курьер привозит её по твоему адресу. Доставка по Сербии бесплатная.",
-   "sr": "Biraš model, a kurir ga donosi na tvoju adresu. Dostava po Srbiji je besplatna."
-  },
-  "1smbiz9": {
-   "ru": "Весь каталог",
-   "sr": "Cela ponuda"
-  },
-  "1fwcgwr": {
-   "ru": "Цены, дом, электричество и безопасность",
-   "sr": "Cene, zgrada, struja i bezbednost"
-  },
-  "v9p9lm": {
-   "ru": "DC-станции и крупные заказы",
-   "sr": "DC punjači i veće količine"
-  },
-  "tm2syy": {
-   "ru": "DC-станции для компаний",
-   "sr": "DC punjači za firme"
-  },
-  "5fs8ip": {
-   "ru": "Компании и объекты",
-   "sr": "Firme i objekti"
-  },
-  "u7vqoy": {
-   "ru": "Компании и служебные машины",
-   "sr": "Firme i službena vozila"
-  },
-  "m1e3h8": {
-   "ru": "Гаражи и парковки",
-   "sr": "Garaže i parkinzi"
-  },
-  "u7prvu": {
-   "ru": "Гости заряжаются ночью, расход — по каждому месту",
-   "sr": "Gosti pune preko noći, trošak po mestu"
-  },
-  "1s9puk6": {
-   "ru": "Отели и апартаменты",
-   "sr": "Hoteli i apartmani"
-  },
-  "qvk4tk": {
-   "ru": "IOCAH20 с розеткой Type 2",
-   "sr": "IOCAH20 sa Type 2 utičnicom"
-  },
-  "8f9ktz": {
-   "ru": "IOCAH20 с кабелем 5 м",
-   "sr": "IOCAH20 sa kablom 5 m"
-  },
-  "1xpypf3": {
-   "ru": "Зарядка уже есть?",
-   "sr": "Imaš punjač?"
-  },
-  "1rk3dj": {
-   "ru": "Зарядка уже есть? Установка от 24.000 RSD",
-   "sr": "Imaš punjač? Ugradnja od 24.000 RSD"
-  },
-  "sv4g4w": {
-   "ru": "Поставка с середины января",
-   "sr": "Isporuka od sredine januara"
-  },
-  "1a5fu18": {
-   "ru": "Публичные зарядки в Сербии, с ценами",
-   "sr": "Javni punjači u Srbiji, sa cenama"
-  },
-  "1d15sbe": {
-   "ru": "Кабели и аксессуары",
-   "sr": "Kablovi i oprema"
-  },
-  "cxrlhj": {
-   "ru": "Как проходит установка",
-   "sr": "Kako ide ugradnja"
-  },
-  "a2zzes": {
-   "ru": "Как считают электричество с домом",
-   "sr": "Kako se struja obračunava sa zgradom"
-  },
-  "fetv7": {
-   "ru": "Калькулятор цены за место",
-   "sr": "Kalkulator cene po mestu"
-  },
-  "125dc7l": {
-   "ru": "Сколько мощности нужно на самом деле",
-   "sr": "Koliko snage ti zaista treba"
-  },
-  "1fvbmj9": {
-   "ru": "Комплект работает и без подписки, договора на срок нет. С подпиской ты получаешь:",
-   "sr": "Komplet radi i bez pretplate, a ugovorne obaveze nema. Sa pretplatom dobijaš:"
-  },
-  "t5ibhp": {
-   "ru": "Домашние и переносные зарядки, кабели и аксессуары. К заказу можно добавить установку — от 24.000 RSD.",
-   "sr": "Kućni i prenosni punjači, kablovi i oprema. Ugradnju možeš dodati uz porudžbinu — od 24.000 RSD."
-  },
-  "1563iob": {
-   "ru": "Домашняя зарядка с установкой или только зарядка из магазина. MID-счётчик и точный отчёт каждый месяц — легально и до 10 раз дешевле публичных зарядок.",
-   "sr": "Kućni punjač sa ugradnjom ili samo punjač iz prodavnice. MID brojilo i mesečni obračun do dinara — legalno i do 10× jeftinije od javnog punjenja."
-  },
-  "on2faf": {
-   "ru": "Домашние зарядки",
-   "sr": "Kućni punjači"
-  },
-  "1k7ivgw": {
-   "ru": "Домашняя зарядка для покупателей электромобилей",
-   "sr": "Kućno punjenje za kupce električnih automobila"
-  },
-  "svqhim": {
-   "ru": "Счётчик MID для зарядки",
-   "sr": "MID brojilo za punjač"
-  },
-  "i2u08": {
-   "ru": "Mini 11/22 кВт с RFID, кабель 5 м",
-   "sr": "Mini 11/22 kW sa RFID čitačem, kabl 5 m"
-  },
-  "2u8i9d": {
-   "ru": "Новое",
-   "sr": "Novo"
-  },
-  "5m9m97": {
-   "ru": "Новостройки и застройщики",
-   "sr": "Novogradnja i investitori"
-  },
-  "1meahdh": {
-   "ru": "Пять бесплатных шаблонов документов",
-   "sr": "Pet besplatnih šablona papira"
-  },
-  "1wif7kd": {
-   "ru": "Напиши нам — ответим в течение 48 ч",
-   "sr": "Piši nam — javljamo se u roku od 48 h"
-  },
-  "gaeqe9": {
-   "ru": "Чем отличаются и какой подойдёт твоему гаражу",
-   "sr": "Po čemu se razlikuju i koji je za tvoju garažu"
-  },
-  "13yr8bp": {
-   "ru": "Усиленная розетка или wallbox 11 кВт с базовым монтажом рядом с электрощитом. Цена итоговая.",
-   "sr": "Pojačana utičnica ili wallbox 11 kW sa osnovnom ugradnjom pored razvodne table. Cena je konačna."
-  },
-  "cd5x25": {
-   "ru": "Помощь",
-   "sr": "Pomoć"
-  },
-  "oed8al": {
-   "ru": "Помощь с выбором зарядки",
-   "sr": "Pomoć pri izboru punjača"
-  },
-  "1ptjphn": {
-   "ru": "Переносные зарядки",
-   "sr": "Prenosni punjači"
-  },
-  "18hqhug": {
-   "ru": "Подписка по желанию",
-   "sr": "Pretplata po izboru"
-  },
-  "ysxaa0": {
-   "ru": "Магазин для компаний",
-   "sr": "Prodavnica za firme"
-  },
-  "14e6p99": {
-   "ru": "Зарядка на 11 или 22 кВт дома",
-   "sr": "Punjač od 11 ili 22 kW kod kuće"
-  },
-  "18rnv0v": {
-   "ru": "Зарядка с установкой",
-   "sr": "Punjač sa ugradnjom"
-  },
-  "1o64wdp": {
-   "ru": "Зарядки с бесплатной доставкой",
-   "sr": "Punjači sa besplatnom dostavom"
-  },
-  "1rcwede": {
-   "ru": "Зарядка электромобиля дома",
-   "sr": "Punjenje električnog auta kod kuće"
-  },
-  "131wajb": {
-   "ru": "Зарядка дома у сотрудника или на парковке компании",
-   "sr": "Punjenje kod kuće zaposlenog ili na parkingu firme"
-  },
-  "1ec10fx": {
-   "ru": "Решения для компаний и домов →",
-   "sr": "Rešenja za firme i zgrade →"
-  },
-  "1jf8qyu": {
-   "ru": "Только зарядка",
-   "sr": "Samo punjač"
-  },
-  "1smvxyh": {
-   "ru": "Только установка",
-   "sr": "Samo ugradnja"
-  },
-  "nutnl1": {
-   "ru": "Многоквартирные дома",
-   "sr": "Stambene zgrade"
-  },
-  "101ocml": {
-   "ru": "Многоквартирные дома и управляющие",
-   "sr": "Stambene zgrade i upravnici"
-  },
-  "10wdg8i": {
-   "ru": "Каждый платит за электричество по своему счётчику",
-   "sr": "Svaki korisnik plaća struju po svom brojilu"
-  },
-  "1o0tjvt": {
-   "ru": "Всё для компаний и домов",
-   "sr": "Sve za firme i zgrade"
-  },
-  "1qm5gh4": {
-   "ru": "Все зарядки и аксессуары",
-   "sr": "Svi punjači i oprema"
-  },
-  "19jhblb": {
-   "ru": "Tesla, BYD, VW, Renault и другие модели",
-   "sr": "Tesla, BYD, VW, Renault i drugi modeli"
-  },
-  "vzsxea": {
-   "ru": "Трасса и коробка у каждого места, пока дом строится",
-   "sr": "Trasa i kutija kod svakog mesta dok se zgrada gradi"
-  },
-  "15wnkrf": {
-   "ru": "Установка",
-   "sr": "Ugradnja"
-  },
-  "fox9sa": {
-   "ru": "Установим wallbox, который у тебя уже есть: рядом с электрощитом, до 2 м кабеля, с УЗО (FID) и автоматом.",
-   "sr": "Ugrađujemo wallbox koji već imaš: pored razvodne table, do 2 m kabla, sa FID zaštitom i automatskim osiguračem."
-  },
-  "67wmdb": {
-   "ru": "Wallbox с кабелем или с розеткой",
-   "sr": "Wallbox sa kablom ili sa utičnicom"
-  },
-  "30qeyi": {
-   "ru": "Для дома, отеля или компании",
-   "sr": "Za zgradu, hotel ili firmu"
-  },
-  "13rdfwm": {
-   "ru": "Дом, отель, гараж или компания?",
-   "sr": "Zgrada, hotel, garaža ili firma?"
-  },
-  "1vcwzqn": {
-   "ru": "кабель 5 м",
-   "sr": "kabl 5 m"
-  },
-  "100e2pv": {
-   "ru": "от 24.000 RSD",
-   "sr": "od 24.000 RSD"
-  },
-  "1cfrnvd": {
-   "ru": "от 39.000 RSD",
-   "sr": "od 39.000 RSD"
-  },
-  "1vhffaf": {
-   "ru": "от 69.900 RSD",
-   "sr": "od 69.900 RSD"
-  },
-  "1fx1wgz": {
-   "ru": "розетка",
-   "sr": "utičnica"
-  },
-  "1n1t7rh": {
-   "ru": "Шаблоны для собрания жильцов",
-   "sr": "Šabloni za skupštinu"
-  },
-  "mjjj3a": {
-   "ru": "Шаблоны для собрания жильцов и расчёт по счётчику MID",
-   "sr": "Šabloni za skupštinu i obračun po MID brojilu"
-  },
-  "1l2qyyp": {
-   "ru": "Что входит в подписку →",
-   "sr": "Šta pokriva pretplata →"
-  },
-  "y3fo5": {
-   "ru": "Что нужно и сколько это стоит",
-   "sr": "Šta ti treba i koliko košta"
-  },
-  "o657v0": {
-   "ru": "Что тебе нужно?",
-   "sr": "Šta ti treba?"
-  },
-  "19d8o0p": {
-   "ru": "Бесплатная доставка",
-   "sr": "Besplatna dostava"
-  },
-  "1c9fwq4": {
-   "ru": "Нужна только зарядка?",
-   "sr": "Treba ti samo punjač?"
-  },
-  "lhv7ym": {
-   "ru": "В магазине домашние зарядки от 69.900 RSD, переносные зарядки и кабели. Доставка по Сербии бесплатная, установку можно добавить к заказу.",
-   "sr": "U prodavnici su kućni punjači od 69.900 RSD, prenosni punjači i kablovi. Dostava po Srbiji je besplatna, a ugradnju možeš dodati uz porudžbinu."
-  },
-  "1k0fxei": {
-   "ru": "Можно купить только зарядку, без установки?",
-   "sr": "Mogu li da kupim samo punjač, bez ugradnje?"
-  },
-  "13ms9mb": {
-   "ru": "Можно. В магазине есть домашние и переносные зарядки, кабели и аксессуары, доставка по Сербии бесплатная. К заказу можно добавить установку — от 24.000 RSD.",
-   "sr": "Možeš. U prodavnici su kućni i prenosni punjači, kablovi i oprema, a dostava po Srbiji je besplatna. Ugradnju možeš dodati uz porudžbinu — od 24.000 RSD."
-  },
-  "1pgdgpl": {
-   "sr": "Cene u tabeli su naša računica na osnovu cenovnika EPS-a i navedenih naknada, zaokružene. Obračunska snaga, trošak snabdevača i TV taksa uglavnom ne rastu zbog punjenja. Izuzetak su trofazna domaćinstva sa 11,04–17,25 kW dok važi prelazno pravilo AERS-a: kada punjenje podigne mesec preko 350 kWh, obračunava se 11,04 umesto 6,90 kW.",
-   "ru": "Цены в таблице — наш расчёт по ценам EPS с учётом этих сборов, с округлением. Расчётная мощность, плата поставщику и ТВ-сбор обычно не растут из-за зарядки. Исключение — трёхфазные домохозяйства с 11,04–17,25 кВт, пока действует переходное правило AERS: если зарядка поднимает месяц выше 350 кВт·ч, считается 11,04 вместо 6,90 кВт."
-  },
-  "1fkxtka": {
-   "sr": "Do kada pravilo važi, piše u vodiču",
-   "ru": "До какого срока действует правило, читай в гайде"
-  },
-  "1je366d": {
-   "sr": "obračunska snaga posle 2026",
-   "ru": "расчётная мощность после 2026 года"
-  },
-  "1okfw9m": {
-   "ru": "Как компания считает электричество для служебной машины, которая заряжается у сотрудника: MID-счётчик на месте, ежемесячный отчёт в кВт·ч и налог на компенсацию.",
-   "sr": "Kako firma meri struju za službeni auto koji se puni kod zaposlenog: MID brojilo na mestu, mesečni obračun u kWh i porez na naknadu."
-  },
-  "11wabiv": {
-   "ru": "MID-счётчик на месте зарядки, ежемесячный отчёт в кВт·ч, цена электричества по адресу сотрудника и налог на компенсацию.",
-   "sr": "MID brojilo na mestu za punjenje, mesečni obračun u kWh, cena struje na adresi zaposlenog i porez na naknadu."
-  },
-  "iawb6e": {
-   "ru": "Компания измеряет электричество для служебного автомобиля отдельным MID-счётчиком на месте зарядки и возмещает расходы по ежемесячному отчёту: кВт·ч по цене электричества на адресе сотрудника. Разъяснения Министерства финансов об этой компенсации нет, поэтому надёжнее всего выплачивать её как зарплату — с налогом и взносами.",
-   "sr": "Firma meri struju za službeni auto posebnim MID brojilom na mestu za punjenje i trošak vraća po mesečnom obračunu: kWh po ceni struje na adresi zaposlenog. Mišljenja Ministarstva finansija o toj naknadi nema, pa je najsigurnije da je firma isplaćuje kao zaradu, uz porez i doprinose."
-  },
-  "1umr7hr": {
-   "ru": "Поэтому компания заранее, во внутреннем акте, определяет, какую цену кВт·ч она признаёт: среднюю цену из счёта сотрудника со всеми сборами или цену для зоны и тарифа из прейскуранта EPS. В отчёте всегда есть и кВт·ч, поэтому сумму можно проверить обоими способами.",
-   "sr": "Zato firma unapred, u internom aktu, određuje koju cenu kWh priznaje: prosečnu cenu sa računa zaposlenog, sa svim naknadama, ili cenu za zonu i tarifu iz cenovnika EPS-a. Obračun uvek daje i kWh, pa se iznos može proveriti na oba načina."
-  },
-  "175xzyp": {
-   "ru": "Налоги и документы до первой компенсации",
-   "sr": "Porez i papiri pre prve naknade"
-  },
-  "lyeqsv": {
-   "ru": "Мы не нашли опубликованного разъяснения Министерства финансов о компенсации расходов на электричество для служебного автомобиля, который заряжается у сотрудника. Закон о налоге на доходы граждан не называет такую компенсацию среди необлагаемых выплат (ст. 18), поэтому до первой выплаты надёжнее всего решить следующее:",
-   "sr": "Nismo našli objavljeno mišljenje Ministarstva finansija o naknadi troška struje za službeni auto koji se puni kod zaposlenog. Zakon o porezu na dohodak građana takvu naknadu ne navodi među neoporezivim primanjima (čl. 18), pa je pre prve isplate najsigurnije urediti ovo:"
-  },
-  "1fa96xz": {
-   "ru": "выплачивайте компенсацию как зарплату: сумма пересчитывается в брутто, а компания платит налог 10% (ст. 16 Закона о налоге на доходы граждан) и взносы (ст. 13 Закона об обязательных взносах на социальное страхование);",
-   "sr": "naknadu isplaćujte kao zaradu: iznos se preračunava u bruto, a firma plaća porez od 10% (čl. 16 Zakona o porezu na dohodak građana) i doprinose (čl. 13 Zakona o doprinosima za obavezno socijalno osiguranje);"
-  },
-  "1k0ckdb": {
-   "ru": "основание для выплаты — два документа за один месяц: отчёт по MID-счётчику (кВт·ч) и счёт сотрудника за электричество (цена);",
-   "sr": "osnov za isplatu su dva dokumenta za isti mesec: obračun po MID brojilu (kWh) i račun za struju zaposlenog (cena);"
-  },
-  "6yeaap": {
-   "ru": "цену кВт·ч и способ расчёта запишите во внутренний акт, чтобы любой мог проверить сумму;",
-   "sr": "cenu kWh i način obračuna upišite u interni akt, da bi svako mogao da proveri iznos;"
-  },
-  "1dv9wy7": {
-   "ru": "подпишите с сотрудником письменное соглашение: кто может заряжаться на этом месте, кому принадлежат зарядка и счётчик и что с ними будет, если сотрудник уйдёт из компании или переедет;",
-   "sr": "sa zaposlenim potpišite pisani sporazum: ko sme da puni na tom mestu, čiji su punjač i brojilo i šta biva sa njima kad zaposleni napusti firmu ili se preseli;"
-  },
-  "198jyky": {
-   "ru": "если сотрудник пользуется служебной машиной и в личных целях, это облагается отдельно: 1% рыночной стоимости автомобиля в месяц (ст. 14a Закона о налоге на доходы граждан);",
-   "sr": "ako zaposleni službeni auto koristi i privatno, to se oporezuje posebno: 1% tržišne vrednosti vozila mesečno (čl. 14a Zakona o porezu na dohodak građana);"
-  },
-  "1qulrqg": {
-   "ru": "НДС: Evolako — предприниматель вне системы НДС, поэтому в нашем счёте за зарядку и установку НДС нет.",
-   "sr": "PDV: preduzetnik Evolako nije u sistemu PDV-a, pa na našem računu za punjač i ugradnju PDV-a nema."
-  },
-  "xcisxy": {
-   "ru": "Если не хотите выплачивать компенсацию как зарплату, заряжайте служебную машину на парковке компании: там электричество оплачивает сама компания, и компенсации сотруднику нет. Учёт и мощность на парковке описаны в гайде о ",
-   "sr": "Ako ne želite da naknadu isplaćujete kao zaradu, službeni auto punite na parkingu firme, gde struju plaća sama firma, pa naknade zaposlenom nema. Merenje i snaga na parkingu opisani su u vodiču o"
-  },
-  "3buhze": {
-   "ru": "зарядках на парковке компании",
-   "sr": "punjačima na parkingu firme"
-  },
-  "2bvrun": {
-   "ru": "Законы мы проверили 12 декабря 2026 года (Закон о налоге на доходы граждан и Закон о взносах, в редакции по «Службени гласник РС» № 80/2026).",
-   "sr": "Propise smo proverili 12. decembra 2026. (Zakon o porezu na dohodak građana i Zakon o doprinosima, zaključno sa „Sl. glasnik RS“, br. 80/2026)."
-  },
-  "1ckqito": {
-   "ru": "Закон о налоге на доходы граждан (в редакции по «Службени гласник РС» № 80/2026), ст. 14a, 16 и 18",
-   "sr": "Zakon o porezu na dohodak građana (zaključno sa „Sl. glasnik RS“, br. 80/2026), čl. 14a, 16 i 18"
-  },
-  "1c39iyj": {
-   "ru": "Закон об обязательных взносах на социальное страхование, ст. 13",
-   "sr": "Zakon o doprinosima za obavezno socijalno osiguranje, čl. 13"
-  },
-  "xzlywz": {
-   "ru": "Данные для учёта",
-   "sr": "Podaci za knjigovodstvo"
-  },
-  "yl4wz1": {
-   "ru": "PDF — документ для учёта, а CSV загружается в учётную программу. Разъяснения Министерства финансов об этой компенсации нет, поэтому надёжнее всего выплачивать её как зарплату — с налогом и взносами.",
-   "sr": "PDF je dokument za knjigovodstvo, a CSV se uvozi u knjigovodstveni program. Mišljenja Ministarstva finansija o ovoj naknadi nema, pa je najsigurnije isplaćivati je kao zaradu, uz porez i doprinose."
-  },
-  "19uqhu7": {
-   "ru": "MID-счётчик, ежемесячный отчёт и налог на компенсацию за электричество.",
-   "sr": "MID brojilo, mesečni obračun i porez na naknadu troška struje."
-  },
-  "p1wot8": {
-   "ru": "Разъяснения Министерства финансов о компенсации расходов на электричество для служебной машины нет, поэтому надёжнее всего выплачивать её как зарплату — с налогом 10% и взносами. Мы даём данные: ежемесячный отчёт по каждому месту с кВт·ч и суммой по цене электричества на этом адресе.",
-   "sr": "Mišljenja Ministarstva finansija o naknadi troška struje za službeni auto nema, pa je najsigurnije isplaćivati je kao zaradu, uz porez od 10% i doprinose. Mi dajemo podatke: mesečni obračun po mestu sa kWh i iznosom po ceni struje na toj adresi."
-  },
-  "1rdpsus": {
-   "ru": "Если вы плательщик НДС, НДС 20% начисляется на всю плату — независимо от того, считается ли зарядка частью парковки или отдельной поставкой электричества (ст. 23 Закона о НДС). Каждая оплата от физического лица, в том числе за месячный абонемент, проводится через электронный фискальный аппарат (ст. 3 и 4 Закона о фискализации). Отдельную оплату по MID-счётчику вводите только после того, как Агентство по энергетике (AERS) письменно ответит, нужна ли для неё лицензия.",
-   "sr": "Ako ste obveznik PDV-a, PDV od 20% obračunava se na ceo iznos naknade, bez obzira na to da li se punjenje smatra delom parkiranja ili posebnim prometom struje (čl. 23 Zakona o PDV). Svaka naplata fizičkom licu, i za mesečnu kartu, evidentira se preko elektronskog fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji). Posebnu naplatu po MID brojilu uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za nju potrebna licenca."
-  },
-  "1kquplg": {
-   "ru": "Кому принадлежит зарядка и что с ней будет, когда сотрудник уйдёт, запишите в письменное соглашение с сотрудником. Компенсацию за электричество для служебной машины надёжнее всего выплачивать как зарплату — с налогом и взносами, потому что Закон о налоге на доходы граждан не называет её среди необлагаемых выплат (ст. 18).",
-   "sr": "Čiji je punjač i šta biva sa njim kad zaposleni ode, upišite u pisani sporazum sa zaposlenim. Naknadu za struju kojom se puni službeni auto najsigurnije je isplaćivati kao zaradu, uz porez i doprinose, jer je Zakon o porezu na dohodak građana ne navodi među neoporezivim primanjima (čl. 18)."
-  },
-  "1szstdx": {
-   "ru": "Дома у сотрудника зарядка обычно оплачивается по счёту за электричество этого адреса, поэтому компания возмещает расходы по цене из этого счёта. Как это устроено и как облагается компенсация, описано в гайде о ",
-   "sr": "Kod kuće zaposlenog punjenje se obično plaća preko računa za struju te adrese, pa firma trošak vraća po ceni sa tog računa. Kako se to radi i kako se naknada oporezuje, opisano je u vodiču o"
-  },
-  "lwk63q": {
-   "ru": "Операционный лизинг в опубликованной информации о программе не упоминается. Распространяется ли на него субсидия и повлияет ли она на ежемесячную плату, спросите у лизинговой компании и в Министерстве охраны окружающей среды, которое проводит программу.",
-   "sr": "Operativni lizing se u objavljenim informacijama o programu ne pominje. Da li subvencija važi i za njega i da li bi se odrazila na mesečnu cenu, pitajte lizing kuću i Ministarstvo zaštite životne sredine, koje sprovodi program."
-  },
-  "7bl68q": {
-   "ru": "MID-счётчик на месте сотрудника, ежемесячный отчёт в кВт·ч и налог на компенсацию.",
-   "sr": "MID brojilo na mestu zaposlenog, mesečni obračun u kWh i porez na naknadu."
-  },
-  "1qkmn6f": {
-   "ru": "Выбор модели — бизнес-решение отеля. Надёжнее всего зарядка без оплаты или в цене парковки или номера: на продажу электричества Закон об энергетике требует лицензию (ст. 2, 16 и 17), поэтому оплату по измеренным кВт·ч вводите только после того, как Агентство по энергетике (AERS) письменно ответит, нужна ли для неё лицензия. Отель в системе НДС начисляет на платную зарядку НДС 20% (ст. 23 Закона о НДС) и выдаёт гостю фискальный чек (ст. 3 и 4 Закона о фискализации).",
-   "sr": "Izbor modela je poslovna odluka hotela. Najsigurnije je punjenje bez naplate ili u ceni parkinga ili noćenja: za prodaju struje Zakon o energetici traži licencu (čl. 2, 16 i 17), pa naplatu po izmerenim kWh uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za nju potrebna licenca. Hotel u sistemu PDV-a na naplaćeno punjenje obračunava PDV od 20% (čl. 23 Zakona o PDV), a gostu izdaje fiskalni račun (čl. 3 i 4 Zakona o fiskalizaciji)."
-  },
-  "1c6xdmm": {
-   "ru": "Зарядка подключается к вашему счётчику, MID-счётчик учитывает расход, а арендатор платит за электричество вместе с арендой по цене из вашего счёта. Что закрепить письменно и как начисляются НДС и фискальный чек.",
-   "sr": "Punjač ide na vaše brojilo, MID brojilo meri potrošnju, a zakupac struju plaća uz kiriju po ceni sa vašeg računa. Šta dogovoriti pisano i kako se obračunavaju PDV i fiskalni račun."
-  },
-  "17c3pem": {
-   "ru": "MID — обозначение европейской Директивы об измерительных приборах 2014/32/EU, а в Сербии эту же область регулируют Правила об измерительных приборах («Службени гласник РС» 3/2018), согласованные с этой директивой. Счётчик, по которому вы выставляете электричество другому лицу, подлежит законодательному метрологическому контролю (ст. 3 Закона о метрологии): соответствующий счётчик с маркировкой, предписанной в Сербии, первично не поверяется, а дальше поверяется каждые 12 лет (Правила о видах измерительных приборов, подлежащих законодательному контролю, ст. 3 и 5).",
-   "sr": "MID je oznaka evropske Direktive o mernim instrumentima 2014/32/EU, a u Srbiji istu oblast uređuje Pravilnik o merilima („Sl. glasnik RS“, br. 3/2018), usklađen sa tom direktivom. Brojilo po kome drugom licu naplaćujete struju podleže zakonskoj kontroli (čl. 3 Zakona o metrologiji): usaglašeno brojilo sa oznakama propisanim u Srbiji prvi put se ne overava, a posle se overava svakih 12 godina (Pravilnik o vrstama merila koja podležu zakonskoj kontroli, čl. 3 i 5)."
-  },
-  "iwvsva": {
-   "ru": "Электронный счёт через SEF обязателен между плательщиками НДС и в отношении государственного сектора, а физическим лицам он не выставляется. Остальное зависит от того, как вы сдаёте гараж:",
-   "sr": "Elektronska faktura preko SEF-a obavezna je između obveznika PDV i prema javnom sektoru, a fizičkim licima se ne izdaje. Ostalo zavisi od toga kako garažu izdajete:"
-  },
-  "1sdl8nl": {
-   "ru": "компания или предприниматель в системе НДС включает электричество, выставленное вместе с арендой, в базу и начисляет НДС 20% (ст. 17 п. 3 пп. 2 и ст. 23 Закона о НДС);",
-   "sr": "firma ili preduzetnik u sistemu PDV-a struju uz kiriju uključuje u osnovicu i obračunava PDV od 20% (čl. 17 st. 3 tač. 2 i čl. 23 Zakona o PDV);"
-  },
-  "w67iq0": {
-   "ru": "вне системы НДС налог не начисляется, но полученная плата за электричество входит в оборот: регистрироваться в НДС нужно, когда оборот за предыдущие 12 месяцев превысит 8.000.000 динаров;",
-   "sr": "van sistema PDV-a PDV se ne obračunava, ali naplaćena struja ulazi u promet: obaveza evidentiranja za PDV nastaje kad promet u prethodnih 12 meseci pređe 8.000.000 dinara;"
-  },
-  "40p6b0": {
-   "ru": "компания или предприниматель проводит оплату от арендатора — физического лица через электронный фискальный аппарат (ст. 3 и 4 Закона о фискализации);",
-   "sr": "firma ili preduzetnik naplatu od zakupca koji je fizičko lice evidentira preko elektronskog fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji);"
-  },
-  "96lbum": {
-   "ru": "если вы сдаёте гараж как физическое лицо: норму или разъяснение о том, входит ли полученная плата за электричество в доход от аренды, мы не нашли, поэтому надёжнее всего декларировать её вместе с арендной платой;",
-   "sr": "ako garažu izdajete kao fizičko lice, propis ili mišljenje koje kaže da li se naplaćena struja računa u prihod od izdavanja nismo našli, pa je najsigurnije da je prijavite zajedno sa kirijom;"
-  },
-  "1qfzgkd": {
-   "ru": "если гараж подключён к счётчику вашей квартиры, счёт приходит на вас, а арендатору вы выставляете измеренные кВт·ч по средней цене из счёта за тот же месяц, потому что зарядка может перевести счёт в более дорогую зону.",
-   "sr": "ako je garaža na brojilu vašeg stana, račun glasi na vas, a zakupcu naplaćujete izmerene kWh po prosečnoj ceni sa računa za isti mesec, jer punjenje može da prebaci račun u skuplju zonu."
-  },
-  "1izr2v1": {
-   "ru": "Это список тем, а не шаблон договора: внесите их в договор аренды или в дополнительное соглашение, которое подписывают обе стороны. У страховщика спросите, покрывает ли страховой полис гаража и зарядку.",
-   "sr": "Ovo je spisak tema, a ne šablon ugovora: upišite ih u ugovor o zakupu ili u aneks koji potpisuju obe strane. Osiguravača pitajte da li polisa za garažu obuhvata i punjač."
-  },
-  "19wrgdr": {
-   "ru": "Закон о фискализации, ст. 3 и 4",
-   "sr": "Zakon o fiskalizaciji, čl. 3 i 4"
-  },
-  "1jyt7rc": {
-   "ru": "Закон о метрологии («Службени гласник РС» 15/2016), ст. 3",
-   "sr": "Zakon o metrologiji („Sl. glasnik RS“, br. 15/2016), čl. 3"
-  },
-  "ae2kst": {
-   "ru": "Если EDS отклонил заявление, подай жалобу в эти 15 дней; если причину можно устранить, например не хватает документа, заявление можно подать и заново. Если решения нет и после напоминания, подай новое напоминание и сохрани подтверждения о подаче заявления и напоминаний.",
-   "sr": "Ako EDS odbije zahtev, iskoristi žalbu u tom roku od 15 dana; ako je razlog otklonjiv, na primer nedostaje dokument, zahtev možeš i da podneseš ponovo. Ako rešenje ne stigne ni posle urgencije, predaj novu urgenciju i čuvaj potvrde o predaji zahteva i urgencija."
-  },
-  "1awxjd0": {
-   "ru": "Для установки розетки или зарядки с MID-счётчиком и платы, которую вносит её пользователь, достаточно простого большинства присутствующих при кворуме (ст. 42 п. 1 пп. 16, ст. 44 п. 1 и ст. 45). Если решение даёт соседу ещё и исключительное пользование общим местом в гараже, это распоряжение общей частью, и нужно 2/3 от общего числа голосов (ст. 44 п. 2). Поэтому надёжнее всего, чтобы предложение получило 2/3 всех голосов: такое решение действует в обоих случаях.",
-   "sr": "Za postavljanje utičnice ili punjača sa MID brojilom i za naknadu koju plaća njegov korisnik dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16, čl. 44 st. 1 i čl. 45). Ako odluka komšiji daje i isključivo korišćenje zajedničkog mesta u garaži, to je raspolaganje zajedničkim delom i traži 2/3 ukupnog broja glasova (čl. 44 st. 2). Zato je najsigurnije da predlog dobije 2/3 svih glasova: takva odluka važi u oba slučaja."
-  },
-  "1dh3ajo": {
-   "ru": "Решение нельзя гарантировать заранее, но конкретное предложение с учётом имеет больше шансов, чем общий спор. Если предложение не прошло, ничего не делай с общей проводкой сам: о вещах на общих частях решает собрание (ст. 42 п. 1 пп. 16). Дополни предложение ответами на возражения соседей и вынеси его снова на следующем собрании.",
-   "sr": "Odluka se ne može unapred garantovati, ali konkretan predlog sa merenjem ima više šanse od opšte rasprave. Ako predlog ne prođe, ne preduzimaj ništa sam na zajedničkoj instalaciji, jer o stvarima na zajedničkim delovima odlučuje skupština (čl. 42 st. 1 tač. 16). Predlog dopuni odgovorima na primedbe komšija i iznesi ga ponovo na sledećoj sednici."
-  },
-  "bliq6h": {
-   "ru": "Шаблон решения об общей линии для зарядок — в него подставляете данные своего дома. До собрания проект решения должен проверить управляющий.",
-   "sr": "Šablon odluke o zajedničkoj liniji za punjače, koji popunjavate podacima svoje zgrade. Predlog odluke pre sednice treba da proveri upravnik."
-  },
-  "14lkbde": {
-   "ru": "Для установки общей линии и зарядок и платы их владельцев достаточно простого большинства голосов присутствующих при кворуме (Закон о жилье и содержании зданий, ст. 42 п. 1 пп. 16 и ст. 44 п. 1). Если участники получают места в общем гараже в исключительное пользование, это распоряжение общими частями, и нужны две трети от общего числа голосов (ст. 44 п. 2). Решение, принятое двумя третями всех голосов, действует в обоих случаях.",
-   "sr": "Za ugradnju zajedničke linije i punjača i za naknadu njihovih vlasnika dovoljna je obična većina glasova prisutnih, uz kvorum (Zakon o stanovanju i održavanju zgrada, čl. 42 st. 1 tač. 16 i čl. 44 st. 1). Ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, to je raspolaganje zajedničkim delovima i traži dve trećine ukupnog broja glasova (čl. 44 st. 2). Odluka sa dve trećine svih glasova važi u oba slučaja."
-  },
-  "1q41opp": {
-   "ru": "Для общей линии и зарядок достаточно простого большинства присутствующих при кворуме (ст. 42 п. 1 пп. 16 и ст. 44 п. 1); если участники получают места в общем гараже в исключительное пользование, нужны две трети от общего числа голосов (ст. 44 п. 2). Проект решения до собрания проверяет управляющий, затем включает вопрос в повестку и подписывает решение.",
-   "sr": "Za zajedničku liniju i punjače dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16 i čl. 44 st. 1); ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, potrebne su dve trećine ukupnog broja glasova (čl. 44 st. 2). Predlog odluke pre sednice proverava upravnik, a zatim stavlja pitanje na dnevni red i potpisuje odluku."
-  },
-  "rwo48e": {
-   "ru": "Во время оценки на объекте мы проверяем разрешённую мощность, распределительный щит и маршрут кабеля и говорим, нужно ли тебе вообще увеличение. Оценка стоит 2.990 RSD и засчитывается в цену установки. Ток wallbox настраиваем под мощность, которая у тебя уже есть; динамическое управление есть у WALLBOX PREMIUM со счётчиком PowerBoost.",
-   "sr": "Na proceni na licu mesta proveravamo odobrenu snagu, razvodnu tablu i put kabla i kažemo da li ti povećanje uopšte treba. Procena košta 2.990 RSD i uračunava se u cenu ugradnje. Struju wallboxa podešavamo prema snazi koju već imaš; dinamičko upravljanje ima WALLBOX PREMIUM sa PowerBoost brojilom."
-  },
-  "rdlm4e": {
-   "ru": "Каждый месяц в счёте EPS ты платишь и за расчётную мощность — это сумма за каждый кВт, помимо самого потребления. До 31 декабря 2028 г. действует переходное правило для трёхфазных домохозяйств с разрешённой мощностью выше 11,04 и не больше 17,25 кВт. Им начисляют 11,04 кВт, а в месяц с потреблением до 350 кВт·ч — 6,90 кВт.",
-   "sr": "Svakog meseca na računu EPS-a plaćaš i obračunsku snagu — iznos po kW, pored same potrošnje. Do 31. decembra 2028. važi prelazno pravilo za trofazna domaćinstva sa odobrenom snagom iznad 11,04, a najviše 17,25 kW. Njima se obračunava 11,04 kW, a u mesecu sa potrošnjom do 350 kWh — 6,90 kW."
-  },
-  "kl9zbn": {
-   "ru": "Пока действует переходное правило, переход с 11,04 на 17,25 кВт не повышает расчётную мощность в счёте. 24 декабря 2026 г. AERS продлил это правило до 31 декабря 2028 г.",
-   "sr": "Prelazak sa 11,04 na 17,25 kW, dok važi prelazno pravilo, ne podiže obračunsku snagu na računu. AERS je 24. decembra 2026. produžio ovo pravilo do 31. decembra 2028."
-  },
-  "qm96l2": {
-   "ru": "AERS: переходное правило для расчётной мощности продлено до 31 декабря 2028 г. (24 декабря 2026 г.)",
-   "sr": "AERS: prelazno pravilo za obračunsku snagu produženo do 31. decembra 2028. (24. decembra 2026.)"
+  "zxj2zs": {
+   "ru": "Инфраструктура с трассой и коробками ещё на 20 мест: 754.000–1.113.000 RSD",
+   "sr": "Infrastruktura sa trasom i kutijama za još 20 mesta: 754.000–1.113.000 RSD"
   }
  }
 }

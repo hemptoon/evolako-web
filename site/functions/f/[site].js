@@ -15,7 +15,9 @@
 // `source`. When that address carries a campaign tag (?utm_source=chatgpt.com, ?utm_source=blokvolt&utm_medium=…), the
 // tag goes into the lead as the fields "Izvor", "Izvor tip" and "Izvor kampanja" — nothing is read from or stored in the
 // visitor's browser for it, and a field the form already has is never overwritten. It covers a form sent from the page
-// the visitor landed on; the first page of a longer visit is known only to the visit counter (the bot's side).
+// the visitor landed on. For a longer visit the bot looks into the visit counter: it gets the sender's address and
+// browser in the headers x-evo-visitor-ip / x-evo-visitor-ua, makes the counter's daily fingerprint from them, finds
+// today's page views and writes only the source and the landing page into the lead — never the address or the browser.
 //
 // Pages project settings (Production): service binding BOT -> the bot worker (evolako-bot); secret HOOK = the same
 // value the bot has (at least 16 characters, URL-safe). Never written here, never logged.
@@ -215,7 +217,11 @@ export async function handleForm(request, env, site) {
   try {
     res = await env.BOT.fetch(BOT_URL + hook, {
       method: 'POST',
-      headers: { 'content-type': 'application/json' },
+      headers: {
+        'content-type': 'application/json',
+        'x-evo-visitor-ip': request.headers.get('cf-connecting-ip') || '',
+        'x-evo-visitor-ua': (request.headers.get('user-agent') || '').slice(0, 1000),
+      },
       body,
       signal: AbortSignal.timeout(BOT_TIMEOUT_MS),
     });

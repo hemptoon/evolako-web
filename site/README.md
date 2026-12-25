@@ -331,6 +331,10 @@ times: `/<slug>` (Serbian, as before), `/en/<slug>` and `/ru/<slug>` (home: `/`,
   counts separately and forgets on restart, so it only slows a flood from one address. For a hard limit add a
   rate-limiting rule for `/f/*` in the zone (Security → WAF → Rate limiting rules, e.g. 10 requests / 10 minutes per
   IP; optional). The function never logs field values or the HOOK.
+- **Source of a lead** (IZVOR, 25.12.2026): the function adds the campaign tag of the form's page (`utm_*` → fields `Izvor`,
+  `Izvor tip`, `Izvor kampanja`) and hands the bot the sender's address and browser in `x-evo-visitor-ip` /
+  `x-evo-visitor-ua`. The bot turns them into the visit counter's fingerprint of the day, finds today's page views and
+  writes only the source and the landing page into the lead. The policy says so (section 1, «Odakle dolaze upiti»).
 
 **What the founder sets in the Pages project (Settings → Variables and Secrets / Bindings), Production:**
 

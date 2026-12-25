@@ -66,6 +66,19 @@ async function check(title, fnc) {
 const KONTAKT = { Ime: 'Marko Petrović', Telefon: '+381 64 123 4567', Grad: 'Novi Sad', Email: 'marko@example.com',
   Saglasnost: 'true', Paket: 'wallbox', [HONEYPOT]: '' };
 
+await check('the bot gets the sender\'s address and browser in headers, never in the lead', async () => {
+  const bot = fakeBot();
+  const r = new Request(PROD + '/f/' + SITE_ID, { method: 'POST', body: webflowBody('Kontakt', KONTAKT), headers: { origin: PROD, 'sec-fetch-site': 'same-origin',
+    'content-type': 'application/x-www-form-urlencoded', 'cf-connecting-ip': '2001:db8::7', 'user-agent': 'UA/1 (test)' } });
+  const res = await handleForm(r, { HOOK: 'h'.repeat(20), BOT: bot }, SITE_ID);
+  assert.equal(res.status, 200);
+  const c = bot.calls[0];
+  assert.equal(c.headers['x-evo-visitor-ip'], '2001:db8::7');
+  assert.equal(c.headers['x-evo-visitor-ua'], 'UA/1 (test)');
+  assert.ok(!/2001:db8|UA\/1/.test(c.body));
+  assert.ok(!logs.some((l) => /2001:db8|UA\/1/.test(l)));
+});
+
 await check('decodes the Webflow encoding of field names and values', async () => {
   const p = parseWebflowBody(webflowBody('Prijava zgrade', { 'Ulaz ili stan': 'ulaz 2, stan 14', 'Mesta u garazi': '15–30',
     'Kviz tip': 'zajednička', Saglasnost: 'true', Pismo: 'false', Adresa: '' }));

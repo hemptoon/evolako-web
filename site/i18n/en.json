@@ -1,6 +1,14 @@
 {
  "_about": "English for the Serbian texts the live dictionaries of www.evolako.rs do not translate. Key = the i18n engine's key of the Serbian text: FNV-1a 32-bit (base36) of the whitespace-normalized text, with Evolako hashed as BlokVolt (site/prerender.py key_of; the build checks every key against its \"sr\"). The build uses an entry only where the live dictionaries have nothing (titles, meta and JSON-LD of the /en/ pages, texts left in Serbian), and ships all entries to the engine of the /en/ pages as its last dictionary. American English, plain product language; prices, numbers and units as in the Serbian text. Never: atest, discount, 24/7, Plug&Charge, \"immediately\" as a promise, savings percentages, surcharge amounts, or wording that says Evolako handles the paperwork (it provides templates).",
  "entries": {
+  "100e2pv": {
+   "en": "from 24.000 RSD",
+   "sr": "od 24.000 RSD"
+  },
+  "101ocml": {
+   "en": "Apartment buildings and building managers",
+   "sr": "Stambene zgrade i upravnici"
+  },
   "10234ey": {
    "en": "Contact — Evolako | All of Serbia",
    "sr": "Kontakt — Evolako | Cela Srbija"
@@ -12,10 +20,6 @@
   "109gckg": {
    "en": "If you rent out a garage, a tenant with an electric car only needs the START kit: a reinforced socket with a MID meter and basic installation next to the distribution board, 39.000 RSD (final price). It delivers 2.3–3.7 kW, which gives up to about 180 km overnight.",
    "sr": "Ako izdajete garažu, zakupcu sa električnim autom dovoljan je paket START: pojačana utičnica sa MID brojilom i osnovnom ugradnjom pored razvodne table, 39.000 RSD (konačna cena). Snaga je 2,3–3,7 kW, što daje do oko 180 km preko noći."
-  },
-  "1nfxscm": {
-   "en": "11 kW wallbox: 160.000–216.000 RSD",
-   "sr": "Wallbox 11 kW: 160.000–216.000 RSD"
   },
   "10cpc6e": {
    "en": "Putevi Srbije · A1 · Belgrade–Niš",
@@ -29,10 +33,6 @@
    "en": "Space preparation and shared infrastructure are spread across all the spaces in the garage, and first-phase chargers are at the kit price. The examples assume a distribution board 10–30 m away. Prices are final, with no VAT: the sole proprietor is not in the VAT system.",
    "sr": "Priprema mesta i zajednička infrastruktura dele se na sva mesta u garaži, a punjači u prvoj fazi idu po ceni paketa. Primeri važe za razvodnu tablu na 10–30 m. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
   },
-  "17ea1gb": {
-   "en": "About 174.000–217.000 RSD per spot",
-   "sr": "Po mestu oko 174.000–217.000 RSD"
-  },
   "10s6iox": {
    "en": "Company car chargers at home and at work",
    "sr": "Punjač za službena vozila kod kuće i u firmi"
@@ -41,9 +41,17 @@
    "en": "Public garage",
    "sr": "Javna garaža"
   },
+  "10wdg8i": {
+   "en": "Every user pays for electricity by their own meter",
+   "sr": "Svaki korisnik plaća struju po svom brojilu"
+  },
   "110ed1u": {
    "en": "final price; Type 2, fits almost all electric cars",
    "sr": "konačna cena; Type 2, za gotovo sve električne automobile"
+  },
+  "110hs6m": {
+   "en": "ANDREI SMEKHOV PR NOVI SAD (Evolako) · Katolička porta 6/3, 21000 Novi Sad, Serbia · registration number 68853834 · tax ID 116047038",
+   "sr": "ANDREI SMEKHOV PR NOVI SAD (Evolako) · Katolička porta 6/3, 21000 Novi Sad · matični broj 68853834 · PIB 116047038"
   },
   "116oovw": {
    "en": "per parking spot",
@@ -65,21 +73,45 @@
    "en": "The on-site assessment: within 72 h; we agree the exact time by message. It costs 2.990 RSD and is fully credited toward the installation.",
    "sr": "Procena na licu mesta: u roku od 72 h, a tačan termin dogovaramo u poruci. Košta 2.990 RSD i u celosti se uračunava u cenu ugradnje."
   },
+  "11wabiv": {
+   "en": "A MID meter at the charging spot, a monthly statement in kWh, the electricity price at the employee’s address and the tax on the reimbursement.",
+   "sr": "MID brojilo na mestu za punjenje, mesečni obračun u kWh, cena struje na adresi zaposlenog i porez na naknadu."
+  },
   "12067bi": {
    "en": "We work all over Serbia",
    "sr": "Radimo u celoj Srbiji"
+  },
+  "125dc7l": {
+   "en": "How much power you really need",
+   "sr": "Koliko snage ti zaista treba"
+  },
+  "12cr31s": {
+   "en": "About 160.000–211.000 RSD per spot",
+   "sr": "Po mestu oko 160.000–211.000 RSD"
   },
   "12f1nik": {
    "en": "Your kit: WALLBOX 11 kW — from 94.000 RSD, final price.",
    "sr": "Tvoj komplet: WALLBOX 11 kW — od 94.000 RSD, konačna cena."
   },
+  "12pcy32": {
+   "en": "Total about 990.000–1.335.000 RSD, excluding trenching",
+   "sr": "Ukupno oko 990.000–1.335.000 RSD, bez iskopa"
+  },
   "12qsal5": {
    "en": "A guest arrives in the evening and has a full battery by morning: an 11 kW wallbox with a MID meter at every spot, at public, final prices.",
    "sr": "Gost stiže uveče, a ujutru ima pun auto: wallbox 11 kW sa MID brojilom na svakom mestu, po javnim i konačnim cenama."
   },
+  "12y8eu6": {
+   "en": "Reinforced socket: 96.000–120.000 RSD per participant",
+   "sr": "Pojačana utičnica: 96.000–120.000 RSD po učesniku"
+  },
   "12zslep": {
    "en": "Three main kits and three extra options — final prices with basic installation next to the distribution board; document templates are free for everyone. You know the full price, extras included, before any work starts: we confirm the exact amount at the assessment, before anything is signed. No fine print.",
    "sr": "Tri glavna paketa i tri dodatne opcije — konačne cene sa osnovnom ugradnjom pored razvodne table; šabloni papira su besplatni za sve. Cenu sa svim dodacima znaš pre početka radova: tačan iznos potvrđujemo na proceni, pre bilo kakvog potpisa. Bez sitnih slova."
+  },
+  "131wajb": {
+   "en": "Charging at the employee's home or in the company car park",
+   "sr": "Punjenje kod kuće zaposlenog ili na parkingu firme"
   },
   "1367beu": {
    "en": "How many kW a garage needs for 10, 20 or 50 chargers with power management: the overnight math, rules of thumb from EU practice and when you need a power upgrade.",
@@ -89,13 +121,25 @@
    "en": "11 kW wallbox — 104.000 RSD, final price: a three-phase charger that fully charges an empty car overnight;",
    "sr": "wallbox 11 kW — 104.000 RSD, konačna cena: trofazni punjač koji prazan auto napuni preko noći;"
   },
-  "icsd4b": {
-   "en": "about 160.000–211.000 RSD",
-   "sr": "oko 160.000–211.000 RSD"
+  "13crc54": {
+   "en": "The shared part grows more slowly than the number of participants: for 5 participants it’s about 280.000–557.000 RSD, and for 20 participants about 623.000–1.055.000 RSD. Split among the participants, each one’s portion keeps getting smaller. Still, a spot in the ZGRADA kit never costs less than 96.000 RSD: in this example, that’s the price of a reinforced socket from 10 participants on.",
+   "sr": "Zajednički deo raste sporije od broja učesnika: za 5 učesnika iznosi oko 280.000–557.000 RSD, a za 20 učesnika oko 623.000–1.055.000 RSD. Kad se podeli na učesnike, na svakog pada sve manji deo. Cena mesta u paketu ZGRADA ipak ne pada ispod 96.000 RSD: u ovom primeru toliko košta pojačana utičnica već sa 10 učesnika."
   },
   "13d4w5i": {
    "en": "A short quiz: find out which kit fits your garage or parking spot and how much you save.",
    "sr": "Kratki upitnik: saznaj koji komplet odgovara tvojoj garaži ili parking mestu i koliko štediš."
+  },
+  "13hbc2p": {
+   "en": "about 18.000–28.000 RSD",
+   "sr": "oko 18.000–28.000 RSD"
+  },
+  "13ms9mb": {
+   "en": "You can. The shop has home and portable chargers, cables and accessories, and delivery across Serbia is free. You can add installation to your order — from 24.000 RSD.",
+   "sr": "Možeš. U prodavnici su kućni i prenosni punjači, kablovi i oprema, a dostava po Srbiji je besplatna. Ugradnju možeš dodati uz porudžbinu — od 24.000 RSD."
+  },
+  "13rdfwm": {
+   "en": "A building, hotel, garage or company?",
+   "sr": "Zgrada, hotel, garaža ili firma?"
   },
   "13rzykg": {
    "en": "Charging station",
@@ -105,9 +149,9 @@
    "en": "Monthly statement, remote monitoring, priority service, a winter check-up, extended warranty and transfer if you move.",
    "sr": "Obračun sa izveštajem, nadzor, prioritetni servis, zimska provera, produžena garancija i prenos pri selidbi."
   },
-  "1orzrkm": {
-   "en": "Shared infrastructure: 390.000–778.000 RSD",
-   "sr": "Zajednička infrastruktura: 390.000–778.000 RSD"
+  "13yr8bp": {
+   "en": "A reinforced socket or an 11 kW wallbox with basic installation next to the distribution board. The price is final.",
+   "sr": "Pojačana utičnica ili wallbox 11 kW sa osnovnom ugradnjom pored razvodne table. Cena je konačna."
   },
   "141n2or": {
    "en": "Preševo toll station",
@@ -121,9 +165,13 @@
    "en": "A charger with a MID meter where the company car spends the night — at the employee’s home or in the company car park, anywhere in Serbia. An on-site assessment costs 2.990 RSD (final price) and is credited toward the installation; we reply within 48 hours.",
    "sr": "Punjač sa MID brojilom na mestu gde službeni auto stoji noću — kod zaposlenog ili na parkingu firme, u celoj Srbiji. Procena na licu mesta košta 2.990 RSD (konačna cena) i uračunava se u cenu ugradnje; javljamo se u roku od 48h."
   },
-  "tup9pu": {
-   "en": "Reinforced socket: 96.000–151.000 RSD",
-   "sr": "Pojačana utičnica: 96.000–151.000 RSD"
+  "14e6p99": {
+   "en": "An 11 or 22 kW charger at home",
+   "sr": "Punjač od 11 ili 22 kW kod kuće"
+  },
+  "14lkbde": {
+   "en": "Installing a shared line and chargers, and the fee their owners pay, need an ordinary majority of the votes of those present, with a quorum (Law on Housing and Building Maintenance, Art. 42(1)(16) and Art. 44(1)). If the participants get spots for exclusive use in the shared garage, that is disposing of common parts and takes two-thirds of all votes (Art. 44(2)). A decision with two-thirds of all votes holds in both cases.",
+   "sr": "Za ugradnju zajedničke linije i punjača i za naknadu njihovih vlasnika dovoljna je obična većina glasova prisutnih, uz kvorum (Zakon o stanovanju i održavanju zgrada, čl. 42 st. 1 tač. 16 i čl. 44 st. 1). Ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, to je raspolaganje zajedničkim delovima i traži dve trećine ukupnog broja glasova (čl. 44 st. 2). Odluka sa dve trećine svih glasova važi u oba slučaja."
   },
   "14oqkq2": {
    "en": "With the offer you get a technical description of the installation. The templates for the garage owner or the building assembly — consent, draft decision and agenda item — are free for everyone. You or the building manager fill them in and submit them; we don't represent you before the building, but we give you everything you need for that conversation.",
@@ -137,6 +185,10 @@
    "en": "At an employee’s home, a spot is priced as a kit. For several spots in the company parking lot, shared infrastructure is added. Prices are final, with no VAT: the sole proprietor is not in the VAT system.",
    "sr": "Kod kuće zaposlenog mesto košta kao paket. Za više mesta na parkingu firme dodaje se zajednička infrastruktura. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
   },
+  "14wxqhw": {
+   "en": "Example: a hotel with 6 spots in an outdoor parking lot, with pedestals and the distribution board 10–30 m away, costs about 1.048.000–1.302.000 RSD, excluding excavation and asphalt work.",
+   "sr": "Primer: hotel sa 6 mesta na otvorenom parkingu, sa stubićima i razvodnom tablom na 10–30 m, košta oko 1.048.000–1.302.000 RSD, bez iskopa i asfalta."
+  },
   "14xauk1": {
    "en": "990 RSD a month, first 2 months 0 RSD, no contract commitment: billing, monitoring, priority service, a winter check-up and extended warranty. The kit works without a subscription too.",
    "sr": "990 RSD mesečno, prva 2 meseca 0 RSD, bez ugovorne obaveze: obračun, nadzor, prioritetni servis, zimska provera i produžena garancija. Komplet radi i bez pretplate."
@@ -145,13 +197,17 @@
    "en": "Examples from the calculator for 11 kW wallboxes, final prices:",
    "sr": "Primeri iz kalkulatora za wallbox od 11 kW, konačne cene:"
   },
+  "1563iob": {
+   "en": "A home charger with installation, or just the charger from our shop. A MID meter and an exact monthly bill — fully legal, and up to 10× cheaper than public charging.",
+   "sr": "Kućni punjač sa ugradnjom ili samo punjač iz prodavnice. MID brojilo i mesečni obračun do dinara — legalno i do 10× jeftinije od javnog punjenja."
+  },
+  "1589akj": {
+   "en": "Open the shop",
+   "sr": "Otvori prodavnicu"
+  },
   "15e1lfi": {
    "en": "The kit for each spot, the shared infrastructure and a power upgrade: example prices for a hotel, a garage, a business, a new build and an apartment building, with VAT.",
    "sr": "Paket za mesto, zajednička infrastruktura i povećanje snage: primeri cena za hotel, garažu, firmu, novogradnju i stambenu zgradu, sa PDV-om."
-  },
-  "ecn58z": {
-   "en": "Four spots in a garage, with the distribution board 10–30 m away: about 640.000–842.000 RSD, or about 160.000–211.000 RSD per spot.",
-   "sr": "Četiri mesta u garaži, sa razvodnom tablom udaljenom 10–30 m: oko 640.000–842.000 RSD, odnosno oko 160.000–211.000 RSD po mestu."
   },
   "15tz5mi": {
    "en": "Wallbox Pulsar Max with basic installation next to the distribution board: 155.000 RSD; with the PowerBoost meter (dynamic power management and charging from solar panels) 195.000 RSD. MID meter +10.000 RSD. Prices are final.",
@@ -161,9 +217,9 @@
    "en": "Per participant, final price",
    "sr": "Po učesniku, konačna cena"
   },
-  "1b9heic": {
-   "en": "Shared infrastructure: 224.000–426.000 RSD",
-   "sr": "Zajednička infrastruktura: 224.000–426.000 RSD"
+  "15wnkrf": {
+   "en": "Installation",
+   "sr": "Ugradnja"
   },
   "16hmcu2": {
    "en": "Evolako installs chargers with MID meters at employees’ homes or in the company parking lot, anywhere in Serbia. With a subscription, the company receives a per-spot statement in PDF and CSV format every month.",
@@ -193,17 +249,21 @@
    "en": "Putevi Srbije · A2 · Belgrade–Čačak",
    "sr": "Putevi Srbije · A2 · Beograd–Čačak"
   },
+  "175xzyp": {
+   "en": "Tax and documents before the first reimbursement",
+   "sr": "Porez i papiri pre prve naknade"
+  },
+  "17c3pem": {
+   "en": "MID stands for the EU Measuring Instruments Directive 2014/32/EU, and in Serbia the same area is covered by the Rulebook on Measuring Instruments (Official Gazette of RS 3/2018), which is aligned with that directive. A meter by which you bill another party for electricity is subject to legal metrological control (Art. 3 of the Law on Metrology): a compliant meter with the markings required in Serbia needs no initial verification, and after that it is verified every 12 years (Rulebook on Types of Measuring Instruments Subject to Legal Control, Art. 3 and 5).",
+   "sr": "MID je oznaka evropske Direktive o mernim instrumentima 2014/32/EU, a u Srbiji istu oblast uređuje Pravilnik o merilima („Sl. glasnik RS“, br. 3/2018), usklađen sa tom direktivom. Brojilo po kome drugom licu naplaćujete struju podleže zakonskoj kontroli (čl. 3 Zakona o metrologiji): usaglašeno brojilo sa oznakama propisanim u Srbiji prvi put se ne overava, a posle se overava svakih 12 godina (Pravilnik o vrstama merila koja podležu zakonskoj kontroli, čl. 3 i 5)."
+  },
   "17cuk0i": {
    "en": "The kit price is final and includes basic installation: the charger on the wall next to the distribution board, up to 2 m of cable, RCD protection and breaker. If your spot is further from the board, we price the cable, trunking, a wall passage or a new board separately — at the assessment, before any work starts, so you know the amount in advance. Document templates are free for everyone:",
    "sr": "Cena paketa je konačna i uključuje osnovnu ugradnju: punjač na zidu pored razvodne table, do 2 m kabla, FID zaštitu i automat. Ako je tvoje mesto dalje od table, kabl, kanalice, prolaz kroz zid ili novu tablu računamo posebno — na proceni, pre početka radova, pa iznos znaš unapred. Šabloni papira su besplatni za sve:"
   },
-  "ghrv90": {
-   "en": "Space preparation and shared infrastructure: 1.509.000–2.240.000 RSD",
-   "sr": "Priprema mesta i zajednička infrastruktura: 1.509.000–2.240.000 RSD"
-  },
-  "1kp1r3y": {
-   "en": "Two spots next to the distribution board: about 219.000–242.000 RSD.",
-   "sr": "Dva mesta pored razvodne table: oko 219.000–242.000 RSD."
+  "17ea1gb": {
+   "en": "About 174.000–217.000 RSD per spot",
+   "sr": "Po mestu oko 174.000–217.000 RSD"
   },
   "17rov58": {
    "en": "Installation of a charger you already have (CE marking and 6 mA DC fault current protection) next to the distribution board: up to 2 m of cable, RCD protection and a circuit breaker — 24.000 RSD. Prices are final.",
@@ -213,6 +273,10 @@
    "en": "Facts, ready-made copy in three languages, logos and colors — and how we can work together.",
    "sr": "Činjenice, gotovi tekstovi na tri jezika, logotipi i boje — i kako da sarađujemo."
   },
+  "17ziwrb": {
+   "en": "The website evolako.rs is run by the sole proprietor ANDREI SMEKHOV PR NOVI SAD, Katolička porta 6/3, 21000 Novi Sad, Serbia, registration number 68853834, tax ID 116047038, trading as Evolako (“Evolako”). By using the website you accept these terms.",
+   "sr": "Sajt evolako.rs vodi preduzetnik ANDREI SMEKHOV PR NOVI SAD, Katolička porta 6/3, 21000 Novi Sad, matični broj 68853834, PIB 116047038, koji posluje pod oznakom Evolako („Evolako“). Korišćenjem sajta prihvataš ove uslove."
+  },
   "187x08a": {
    "en": "Contact — Evolako",
    "sr": "Kontakt — Evolako"
@@ -221,13 +285,13 @@
    "en": "An example from the calculator for a garage with up to 30 spaces and the distribution board 10–30 m away, final price per participant:",
    "sr": "Primer iz kalkulatora za garažu do 30 mesta, sa razvodnom tablom udaljenom 10–30 m, konačna cena po učesniku:"
   },
-  "1rtgnqq": {
-   "en": "Total: about 640.000–842.000 RSD",
-   "sr": "Ukupno oko 640.000–842.000 RSD"
+  "18hqhug": {
+   "en": "Optional subscription",
+   "sr": "Pretplata po izboru"
   },
-  "1oeg01b": {
-   "en": "11 kW wallbox: 142.000–185.000 RSD per participant",
-   "sr": "Wallbox 11 kW: 142.000–185.000 RSD po učesniku"
+  "18rnv0v": {
+   "en": "Charger with installation",
+   "sr": "Punjač sa ugradnjom"
   },
   "18uwyw1": {
    "en": "Running power to the garage is the biggest part of the job, and paying for it for a single spot makes no sense. That's why we offer the ZGRADA kit: 2–6 spots at once, from 96.000 RSD per spot; the assembly templates are free for everyone, and it costs the building nothing. If you're the only one interested, we'll also price a single-spot option at the assessment.",
@@ -241,25 +305,45 @@
    "en": "Iocharger 11 kW smart wallbox (OCPP, Type 2, 5 m cable) with basic installation next to the distribution board (up to 2 m of cable, RCD protection and a circuit breaker): 94.000 RSD; 104.000 RSD with a MID meter for billing. Document templates included. All prices with VAT.",
    "sr": "Iocharger 11 kW smart wallbox (OCPP, Type 2, kabl 5 m) sa osnovnom ugradnjom pored razvodne table (do 2 m kabla, FID zaštita i automat): 94.000 RSD; 104.000 RSD uz MID brojilo za obračun. Šabloni papira su uz to. Sve sa PDV-om."
   },
+  "198jyky": {
+   "en": "if the employee also uses the company car privately, that is taxed separately: 1% of the car’s market value per month (Art. 14a of the Personal Income Tax Law);",
+   "sr": "ako zaposleni službeni auto koristi i privatno, to se oporezuje posebno: 1% tržišne vrednosti vozila mesečno (čl. 14a Zakona o porezu na dohodak građana);"
+  },
+  "19d8o0p": {
+   "en": "Free delivery",
+   "sr": "Besplatna dostava"
+  },
   "19fy39l": {
    "en": "The service layer for home EV charging in apartment buildings in Serbia: certified MID metering, templates for the building assembly and a subscription with monitoring, service and an extended warranty.",
    "sr": "Servisni sloj kućnog punjenja električnih automobila u stambenim zgradama u Srbiji: sertifikovano MID merenje, šabloni za skupštinu i pretplata sa monitoringom, servisom i produženom garancijom."
+  },
+  "19jhblb": {
+   "en": "Tesla, BYD, VW, Renault and other models",
+   "sr": "Tesla, BYD, VW, Renault i drugi modeli"
   },
   "19olyf7": {
    "en": "Installation only from 24.000 RSD · START 39.000 RSD · WALLBOX 11 kW from 94.000 RSD · ZGRADA from 96.000 RSD per space. Prices are final and include basic installation next to the distribution board; document templates are free for everyone.",
    "sr": "Samo ugradnja od 24.000 RSD · START 39.000 RSD · WALLBOX 11 kW od 94.000 RSD · ZGRADA od 96.000 RSD po mestu. Cene su konačne i uključuju osnovnu ugradnju pored razvodne table; šabloni papira su besplatni za sve."
   },
-  "1hyhsq6": {
-   "en": "About 18.000–28.000 RSD per prepared space",
-   "sr": "Po pripremljenom mestu oko 18.000–28.000 RSD"
+  "19uqhu7": {
+   "en": "The MID meter, monthly statements and the tax on the electricity reimbursement.",
+   "sr": "MID brojilo, mesečni obračun i porez na naknadu troška struje."
   },
   "19w7vgm": {
    "en": "City beach, Čačak",
    "sr": "Gradska plaža Čačak"
   },
+  "19wrgdr": {
+   "en": "Law on Fiscalization, Art. 3 and 4",
+   "sr": "Zakon o fiskalizaciji, čl. 3 i 4"
+  },
   "1a279sb": {
    "en": "Referral sign-up",
    "sr": "Preporuka prijava"
+  },
+  "1a5fu18": {
+   "en": "Public chargers in Serbia, with prices",
+   "sr": "Javni punjači u Srbiji, sa cenama"
   },
   "1aebgll": {
    "en": "Wallbox Pulsar Max with basic installation next to the distribution board: 155.000 RSD; with the PowerBoost meter (dynamic power management and charging from solar panels) 195.000 RSD. MID meter +10.000 RSD. All prices with VAT.",
@@ -269,10 +353,6 @@
    "en": "Total: 520.000 RSD",
    "sr": "Ukupno 520.000 RSD"
   },
-  "1vnhmvm": {
-   "en": "When some of the cars charge at the company parking lot, each spot there also gets its own MID meter, and load management shares the existing connection’s power among the chargers. Example: 3 spots in the parking lot with the distribution board 10–30 m away, plus 5 employees charging at home, cost about 1.050.000–1.230.000 RSD. For a different number of spots, get an estimated price from the ",
-   "sr": "Kad se deo automobila puni na parkingu firme, i tamo svako mesto dobija svoje MID brojilo, a upravljanje snagom deli snagu postojećeg priključka između punjača. Primer: 3 mesta na parkingu, sa razvodnom tablom udaljenom 10–30 m, i 5 zaposlenih koji pune kod kuće koštaju oko 1.050.000–1.230.000 RSD. Za drugi broj mesta okvirnu cenu daje"
-  },
   "1arlvy4": {
    "en": "A parking space owner orders a charger when they buy an electric car. They choose a kit for their space, at the final price: a reinforced socket with a MID meter for 39.000 RSD or an 11 kW wallbox with a MID meter for 104.000 RSD. It’s a basic installation from the junction box at their space and takes one working day. When you sell apartments and parking spaces, this is a concrete answer to the question of where the buyer will charge: the space is prepared, and the charger price is known in advance.",
    "sr": "Vlasnik parking mesta punjač naručuje kad kupi električni auto. Za svoje mesto bira paket po konačnoj ceni: pojačanu utičnicu sa MID brojilom za 39.000 RSD ili wallbox 11 kW sa MID brojilom za 104.000 RSD. Ugradnja ide od kutije kod njegovog mesta, osnovnom ugradnjom, i traje jedan radni dan. U prodaji stanova i garažnih mesta to je konkretan odgovor na pitanje gde će kupac puniti auto: mesto je pripremljeno, a cena punjača poznata unapred."
@@ -280,6 +360,10 @@
   "1awl531": {
    "en": "a spot with a wallbox and MID meter, final price",
    "sr": "mesto sa wallboxom i MID brojilom, konačna cena"
+  },
+  "1awxjd0": {
+   "en": "Installing a socket or charger with a MID meter, and the fee its user pays, need an ordinary majority of those present, with a quorum (Art. 42(1)(16), Art. 44(1) and Art. 45). If the decision also gives your neighbor exclusive use of a shared spot in the garage, that is disposing of a common part and takes 2/3 of all votes (Art. 44(2)). So the safest course is for the proposal to get 2/3 of all votes: such a decision holds in both cases.",
+   "sr": "Za postavljanje utičnice ili punjača sa MID brojilom i za naknadu koju plaća njegov korisnik dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16, čl. 44 st. 1 i čl. 45). Ako odluka komšiji daje i isključivo korišćenje zajedničkog mesta u garaži, to je raspolaganje zajedničkim delom i traži 2/3 ukupnog broja glasova (čl. 44 st. 2). Zato je najsigurnije da predlog dobije 2/3 svih glasova: takva odluka važi u oba slučaja."
   },
   "1b5ound": {
    "en": "A shared socket runs on the building's meter, so everyone pays for a neighbor's charging. What the building assembly can do, why a MID meter is the basis of an agreement and how a building agrees in five steps.",
@@ -289,6 +373,10 @@
    "en": "In an apartment building garage, only the residents who join pay for the shared line, so it costs the building nothing. Each participant covers the price of their own kit and their portion of the shared line. Example for a garage with up to 30 spaces and the distribution board 10–30 m away, final price per participant:",
    "sr": "U garaži stambene zgrade zajedničku liniju plaćaju samo stanari koji se priključe, pa zgradu to ne košta ništa. Svaki učesnik snosi cenu svog paketa i svoj deo zajedničke linije. Primer za garažu do 30 mesta i razvodnu tablu na 10–30 m, konačna cena po učesniku:"
   },
+  "1b9heic": {
+   "en": "Shared infrastructure: 224.000–426.000 RSD",
+   "sr": "Zajednička infrastruktura: 224.000–426.000 RSD"
+  },
   "1bjse2t": {
    "en": "Per participant, final price — the building pays nothing",
    "sr": "Po učesniku, konačna cena — zgrada ne plaća ništa"
@@ -297,9 +385,9 @@
    "en": "Prices are final, with no VAT: the sole proprietor is not in the VAT system. The kit price includes basic installation next to the distribution board: up to 2 m of cable, RCD protection and a breaker. If the spot is farther from the board, the cable, cable ducts, a wall passage or a new board are priced at the site assessment, before work starts.",
    "sr": "Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a. Cena paketa uključuje osnovnu ugradnju pored razvodne table: do 2 m kabla, FID zaštitu i automat. Ako je mesto dalje od table, kabl, kanalice, prolaz kroz zid ili novu tablu računamo na proceni, pre početka radova."
   },
-  "14wxqhw": {
-   "en": "Example: a hotel with 6 spots in an outdoor parking lot, with pedestals and the distribution board 10–30 m away, costs about 1.048.000–1.302.000 RSD, excluding excavation and asphalt work.",
-   "sr": "Primer: hotel sa 6 mesta na otvorenom parkingu, sa stubićima i razvodnom tablom na 10–30 m, košta oko 1.048.000–1.302.000 RSD, bez iskopa i asfalta."
+  "1c39iyj": {
+   "en": "Law on Mandatory Social Insurance Contributions, Art. 13",
+   "sr": "Zakon o doprinosima za obavezno socijalno osiguranje, čl. 13"
   },
   "1c3lpzm": {
    "en": "As of 29.10.2026",
@@ -309,6 +397,14 @@
    "en": "Are the prices final?",
    "sr": "Da li su cene konačne?"
   },
+  "1c6xdmm": {
+   "en": "The charger goes on your meter, a MID meter measures consumption, and the tenant pays for electricity with the rent at the price on your bill. What to agree in writing and how VAT and fiscal receipts work.",
+   "sr": "Punjač ide na vaše brojilo, MID brojilo meri potrošnju, a zakupac struju plaća uz kiriju po ceni sa vašeg računa. Šta dogovoriti pisano i kako se obračunavaju PDV i fiskalni račun."
+  },
+  "1c9fwq4": {
+   "en": "Just need a charger?",
+   "sr": "Treba ti samo punjač?"
+  },
   "1c9ptan": {
    "en": "A reinforced socket on a dedicated line, RCD protection (Type A + DC), a certified MID meter and basic installation next to the distribution board (up to 2 m of cable); document templates are free for everyone. Cable to a spot farther away and any other work — quoted at the assessment, before work starts. Prices are final.",
    "sr": "Pojačana utičnica na namenskoj liniji, FID zaštita (tip A + DC), sertifikovano MID brojilo i osnovna ugradnja pored razvodne table (do 2 m kabla); šabloni papira su besplatni za sve. Kabl do udaljenijeg mesta i ostali radovi — po proceni, pre početka radova. Cene su konačne."
@@ -317,21 +413,29 @@
    "en": "Building sign-up",
    "sr": "Prijava zgrade"
   },
+  "1cfrnvd": {
+   "en": "from 39.000 RSD",
+   "sr": "od 39.000 RSD"
+  },
+  "1ckqito": {
+   "en": "Personal Income Tax Law (as amended up to Official Gazette No. 80/2026), Art. 14a, 16 and 18",
+   "sr": "Zakon o porezu na dohodak građana (zaključno sa „Sl. glasnik RS“, br. 80/2026), čl. 14a, 16 i 18"
+  },
+  "1cmqlab": {
+   "en": "The more participants, the smaller each spot’s share of the line. With 10 participants, for example, the shared line in a garage with up to 30 spaces costs about 387.000–805.000 RSD and is split among all ten. To estimate the price for your garage, use the ",
+   "sr": "Kad je učesnika više, deo linije po mestu je manji. Sa 10 učesnika, na primer, zajednička linija u garaži do 30 mesta košta oko 387.000–805.000 RSD i deli se na svih deset. Za svoju garažu izračunajte okvirnu cenu u"
+  },
   "1cqrcm": {
    "en": "per spot, with part of the shared line, final price",
    "sr": "po mestu, sa delom zajedničke linije, konačna cena"
   },
-  "1j3yxad": {
-   "en": "Total: about 1.048.000–1.302.000 RSD",
-   "sr": "Ukupno oko 1.048.000–1.302.000 RSD"
+  "1d15sbe": {
+   "en": "Cables and accessories",
+   "sr": "Kablovi i oprema"
   },
-  "svx15h": {
-   "en": "Shared infrastructure in the parking lot, distribution board 10–30 m away: 218.000–398.000 RSD",
-   "sr": "Zajednička infrastruktura na parkingu, razvodna tabla na 10–30 m: 218.000–398.000 RSD"
-  },
-  "jl7ciz": {
-   "en": "Total: about 1.164.000–1.516.000 RSD",
-   "sr": "Ukupno oko 1.164.000–1.516.000 RSD"
+  "1d42gjx": {
+   "en": "If, along with the 10 chargers, another 20 spaces in the garage are prepared for later with a cable route and junction box, the price is about 1.794.000–2.153.000 RSD. A charger can later go in at any of those 20 spaces as a basic installation, at the kit price.",
+   "sr": "Ako se uz 10 punjača u garaži pripremi još 20 mesta za kasnije, sa trasom i kutijom, cena je oko 1.794.000–2.153.000 RSD. Na svako od tih 20 mesta punjač se kasnije postavlja osnovnom ugradnjom, po ceni paketa."
   },
   "1d86mbz": {
    "en": "A plan for building managers: resident sign-ups, a garage assessment, templates and the assembly decision, installation and billing by MID meter. The participants cover the costs, not the building.",
@@ -349,21 +453,29 @@
    "en": "From us: a technical description of the installation (what goes in, the cable route, the power and the metering), the installation and billing contract and, after the installation, the as-built documentation. The templates are free for everyone, even if we don’t do your installation, and you fill them in yourself: for the assembly — a draft decision, the agenda item and answers to residents’ questions, with a checklist; for the owner of a rented garage — the consent. Check the draft decision with the building manager before the meeting. All the templates are here:",
    "sr": "Od nas: tehnički opis ugradnje (šta se ugrađuje, trasa, snaga i merenje), ugovor o ugradnji i obračunu i, posle ugradnje, dokumentaciju o izvedenim radovima. Šabloni su besplatni za sve, i bez ugradnje kod nas, a popunjavaš ih ti: za skupštinu — predlog odluke, tačka dnevnog reda i odgovori na pitanja stanara, uz čeklistu; za vlasnika iznajmljene garaže — saglasnost. Predlog odluke pre sednice proveri sa upravnikom. Svi šabloni su ovde:"
   },
+  "1dh3ajo": {
+   "en": "A decision cannot be guaranteed in advance, but a concrete proposal with metering has a better chance than a general debate. If the proposal doesn’t pass, don’t do anything on the shared installation yourself, because the assembly decides on items on common parts (Art. 42(1)(16)). Add answers to your neighbors’ objections to the proposal and bring it up again at the next meeting.",
+   "sr": "Odluka se ne može unapred garantovati, ali konkretan predlog sa merenjem ima više šanse od opšte rasprave. Ako predlog ne prođe, ne preduzimaj ništa sam na zajedničkoj instalaciji, jer o stvarima na zajedničkim delovima odlučuje skupština (čl. 42 st. 1 tač. 16). Predlog dopuni odgovorima na primedbe komšija i iznesi ga ponovo na sledećoj sednici."
+  },
   "1dnj5p2": {
    "en": "The calculator works out the price per spot for a building, hotel, garage, new build or business using the same rules as the examples above. You get the exact price in the quote after the site assessment.",
    "sr": "Kalkulator računa cenu po mestu za zgradu, hotel, garažu, novogradnju ili firmu, po istim pravilima kao u primerima iznad. Tačnu cenu dobijate u ponudi posle procene."
+  },
+  "1dv9wy7": {
+   "en": "sign a written agreement with the employee: who may charge at that spot, who owns the charger and the meter, and what happens to them if the employee leaves the company or moves;",
+   "sr": "sa zaposlenim potpišite pisani sporazum: ko sme da puni na tom mestu, čiji su punjač i brojilo i šta biva sa njima kad zaposleni napusti firmu ili se preseli;"
   },
   "1dxtri5": {
    "en": "EV chargers for garages, company parking lots and rental garages: a MID meter at every spot, power management and monthly billing per user, with no markup.",
    "sr": "Punjači za garaže, parkinge firmi i garaže za izdavanje: MID brojilo na svakom mestu, upravljanje snagom i mesečni obračun po korisniku, bez marže."
   },
-  "mlauzb": {
-   "en": "11 kW wallbox: 142.000–185.000 RSD",
-   "sr": "Wallbox 11 kW: 142.000–185.000 RSD"
-  },
   "1e5iyvv": {
    "en": "The shop (shop.evolako.rs) — reservation, model enquiry, company enquiry and “Notify me”: your name, phone number or email, your city if you enter it, the products and quantity you chose, whether you also want installation, your message, and for a company enquiry the company name and tax ID (PIB). We use them only to confirm the price and delivery date, reply to your enquiry and prepare an offer.",
    "sr": "Prodavnica (shop.evolako.rs) — rezervacija, upit za model, upit firme i „Obavesti me“: ime, broj telefona ili e-mail, grad ako ga upišeš, izabrani proizvodi i količina, da li želiš i ugradnju, poruka, a za upit firme i naziv firme i PIB. Koristimo ih samo da bismo potvrdili cenu i rok, odgovorili na upit i pripremili ponudu."
+  },
+  "1ec10fx": {
+   "en": "Solutions for businesses and buildings →",
+   "sr": "Rešenja za firme i zgrade →"
   },
   "1eiynf1": {
    "en": "Kapija Svrljiga restaurant",
@@ -397,13 +509,13 @@
    "en": "EV chargers for hotels, garages, new builds, apartment buildings and businesses: a MID meter at every spot, power management and monthly billing. Public, final prices.",
    "sr": "Punjači za hotele, garaže, novogradnju, stambene zgrade i firme: MID brojilo na svakom mestu, upravljanje snagom i mesečni obračun. Javne i konačne cene."
   },
+  "1fa96xz": {
+   "en": "pay the reimbursement as salary: the amount is grossed up, and the company pays 10% income tax (Art. 16 of the Personal Income Tax Law) and social contributions (Art. 13 of the Law on Mandatory Social Insurance Contributions);",
+   "sr": "naknadu isplaćujte kao zaradu: iznos se preračunava u bruto, a firma plaća porez od 10% (čl. 16 Zakona o porezu na dohodak građana) i doprinose (čl. 13 Zakona o doprinosima za obavezno socijalno osiguranje);"
+  },
   "1fc1syr": {
    "en": "Total",
    "sr": "Ukupno"
-  },
-  "58whv8": {
-   "en": "For one or two spots next to the distribution board, no shared part is needed: a hotel with 2 such spots costs about 219.000–242.000 RSD. With more spots, or spots farther from the distribution board, infrastructure that serves all of them is added:",
-   "sr": "Za jedno ili dva mesta pored razvodne table zajednički deo nije potreban: hotel sa 2 takva mesta košta oko 219.000–242.000 RSD. Kad je mesta više ili su dalje od razvodne table, dodaje se infrastruktura koja služi svim mestima:"
   },
   "1ff4d9l": {
    "en": "We work all over Serbia. Installing one spot takes one working day; the rest of the time mostly depends on convening the residents’ assembly.",
@@ -413,13 +525,25 @@
    "en": "Wallbox Plus — 4G, RFID and a display",
    "sr": "Wallbox Plus — 4G, RFID i ekran"
   },
-  "yi3hm4": {
-   "en": "Shared infrastructure with pedestals: 600.000–945.000 RSD",
-   "sr": "Zajednička infrastruktura sa stubovima: 600.000–945.000 RSD"
+  "1fkxtka": {
+   "sr": "Do kada pravilo važi, piše u vodiču",
+   "en": "How long the rule applies is explained in the guide"
   },
   "1fr1k72": {
    "en": "We may change these terms; the current version is always on this page. The law of the Republic of Serbia applies; the court in Novi Sad has jurisdiction over disputes. Effective from: 29.10.2026.",
    "sr": "Uslove možemo izmeniti; važeća verzija je uvek na ovoj stranici. Primenjuje se pravo Republike Srbije; za sporove je nadležan sud u Novom Sadu. Važi od: 29.10.2026."
+  },
+  "1fvbmj9": {
+   "en": "The kit works without a subscription, and there is no contract. With the subscription you get:",
+   "sr": "Komplet radi i bez pretplate, a ugovorne obaveze nema. Sa pretplatom dobijaš:"
+  },
+  "1fwcgwr": {
+   "en": "Prices, your building, electricity and safety",
+   "sr": "Cene, zgrada, struja i bezbednost"
+  },
+  "1fx1wgz": {
+   "en": "socket",
+   "sr": "utičnica"
   },
   "1g2ihem": {
    "en": "Evolako in the field",
@@ -437,17 +561,17 @@
    "en": "Shared power infrastructure for the garage and equipment for each parking spot, from 96.000 RSD per spot, final price.",
    "sr": "Zajednička napojna infrastruktura garaže i oprema po parking mestu, od 96.000 RSD po mestu, konačna cena."
   },
-  "a8v8uy": {
-   "en": "About 143.000–182.000 RSD per spot",
-   "sr": "Po mestu oko 143.000–182.000 RSD"
-  },
   "1gf5e2p": {
    "en": "How to equip a rental garage with a charger: consents, a MID meter at the spot and electricity the tenant pays with the rent, with no markup.",
    "sr": "Kako da garažu za izdavanje opremite punjačem: saglasnosti, MID brojilo na mestu i struja koju zakupac plaća uz kiriju, bez marže."
   },
-  "udt53t": {
-   "en": "Whole project, 10 sockets: 960.000–1.200.000 RSD",
-   "sr": "Ceo projekat, 10 utičnica: 960.000–1.200.000 RSD"
+  "1gi8cpx": {
+   "en": "Installation only",
+   "sr": "Samo ugradnja punjača"
+  },
+  "1gwqq7l": {
+   "en": "About 99.000–134.000 RSD per spot",
+   "sr": "Po mestu oko 99.000–134.000 RSD"
   },
   "1h1l89p": {
    "en": "Building sign-up not sent",
@@ -461,9 +585,17 @@
    "en": "EV charger installation electrician — Evolako",
    "sr": "Električar za ugradnju punjača — Evolako"
   },
+  "1hpphyp": {
+   "en": "Shared infrastructure with pedestals: 424.000–678.000 RSD",
+   "sr": "Zajednička infrastruktura sa stubovima: 424.000–678.000 RSD"
+  },
   "1hwyj5e": {
    "en": "Colleagues at Evolako",
    "sr": "Kolege iz Evolako"
+  },
+  "1hyhsq6": {
+   "en": "About 18.000–28.000 RSD per prepared space",
+   "sr": "Po pripremljenom mestu oko 18.000–28.000 RSD"
   },
   "1i08v21": {
    "en": "Sava Centar (Delta congress center)",
@@ -497,6 +629,10 @@
    "en": "List of places: Statistical Office of the Republic of Serbia",
    "sr": "Spisak mesta: Republički zavod za statistiku"
   },
+  "1iifk5g": {
+   "en": "Total: about 1.794.000–2.153.000 RSD",
+   "sr": "Ukupno oko 1.794.000–2.153.000 RSD"
+  },
   "1iknw9t": {
    "en": "The price per prepared space is the shared part divided by the number of spaces in the garage. The shared part covers the cable route, the sub-panel with load management, preparation of all spaces, the design and the documentation. Two examples with the distribution board 10–30 m from the garage and all spaces prepared, final prices:",
    "sr": "Cena po pripremljenom mestu dobija se kada se zajednički deo podeli na broj mesta u garaži. Zajednički deo čine trasa, podtabla sa upravljanjem snagom, priprema svih mesta, projekat i dokumentacija. Dva primera sa razvodnom tablom na 10–30 m od garaže, sva mesta pripremljena, konačne cene:"
@@ -509,6 +645,22 @@
    "en": "Paid per installation at market rates, paid site visits for assessments, and we supply the materials. All of Serbia. Apply through the form.",
    "sr": "Plaćanje po ugradnji, po tržišnim cenama, plaćen izlazak na procenu, materijal obezbeđujemo mi. Cela Srbija. Prijavi se preko forme."
   },
+  "1izr2v1": {
+   "en": "This is a list of topics, not a contract template: put them into the lease or into an addendum signed by both parties. Ask your insurer whether the garage policy also covers the charger.",
+   "sr": "Ovo je spisak tema, a ne šablon ugovora: upišite ih u ugovor o zakupu ili u aneks koji potpisuju obe strane. Osiguravača pitajte da li polisa za garažu obuhvata i punjač."
+  },
+  "1j3yxad": {
+   "en": "Total: about 1.048.000–1.302.000 RSD",
+   "sr": "Ukupno oko 1.048.000–1.302.000 RSD"
+  },
+  "1je366d": {
+   "sr": "obračunska snaga posle 2026",
+   "en": "billed capacity after 2026"
+  },
+  "1jf8qyu": {
+   "en": "Just the charger",
+   "sr": "Samo punjač"
+  },
   "1jga2og": {
    "en": "START 39.000 RSD, WALLBOX from 94.000 RSD — final prices, with basic installation.",
    "sr": "START 39.000 RSD, WALLBOX od 94.000 RSD — konačne cene, sa osnovnom ugradnjom."
@@ -517,29 +669,53 @@
    "en": "EV chargers for apartment buildings — for building managers",
    "sr": "Punjači za stambene zgrade — za upravnike"
   },
-  "1y547ui": {
-   "en": "11 kW wallbox: 135.000–157.000 RSD",
-   "sr": "Wallbox 11 kW: 135.000–157.000 RSD"
+  "1juc61z": {
+   "en": "If you already have a charger:",
+   "sr": "Ako punjač već imaš:"
+  },
+  "1jyt7rc": {
+   "en": "Law on Metrology (Official Gazette of RS 15/2016), Art. 3",
+   "sr": "Zakon o metrologiji („Sl. glasnik RS“, br. 15/2016), čl. 3"
+  },
+  "1k0ckdb": {
+   "en": "the basis for payment is two documents for the same month: the MID meter statement (kWh) and the employee’s electricity bill (price);",
+   "sr": "osnov za isplatu su dva dokumenta za isti mesec: obračun po MID brojilu (kWh) i račun za struju zaposlenog (cena);"
+  },
+  "1k0fxei": {
+   "en": "Can I buy just the charger, without installation?",
+   "sr": "Mogu li da kupim samo punjač, bez ugradnje?"
   },
   "1k6gtlr": {
    "en": "Example: five employees charge company cars at home, with a wallbox at each address. The kits cost 5 × 104.000 = 520.000 RSD. The monthly statement comes with the subscription of 990 RSD per spot, 4.950 RSD a month in total. Prices are final, with no VAT: the sole proprietor is not in the VAT system. The first 2 months of the subscription are 0 RSD, with no contractual commitment.",
    "sr": "Primer: pet zaposlenih puni službene automobile kod kuće, sa wallboxom na svakoj adresi. Paketi koštaju 5 × 104.000 = 520.000 RSD. Mesečni obračun ide uz pretplatu od 990 RSD po mestu, ukupno 4.950 RSD mesečno. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a. Prva 2 meseca pretplata je 0 RSD, bez ugovorne obaveze."
   },
+  "1k7ivgw": {
+   "en": "Home charging for your EV buyers",
+   "sr": "Kućno punjenje za kupce električnih automobila"
+  },
   "1kelog1": {
    "en": "On-site assessment",
    "sr": "Procena na licu mesta"
+  },
+  "1kp1r3y": {
+   "en": "Two spots next to the distribution board: about 219.000–242.000 RSD.",
+   "sr": "Dva mesta pored razvodne table: oko 219.000–242.000 RSD."
+  },
+  "1kquplg": {
+   "en": "Put who owns the charger and what happens to it when the employee leaves into a written agreement with the employee. The safest course is to pay the reimbursement for the electricity that charges the company car as salary, with income tax and social contributions, because the Personal Income Tax Law does not list it among non-taxable receipts (Art. 18).",
+   "sr": "Čiji je punjač i šta biva sa njim kad zaposleni ode, upišite u pisani sporazum sa zaposlenim. Naknadu za struju kojom se puni službeni auto najsigurnije je isplaćivati kao zaradu, uz porez i doprinose, jer je Zakon o porezu na dohodak građana ne navodi među neoporezivim primanjima (čl. 18)."
   },
   "1ku7ica": {
    "en": "Short news that changes home charging in Serbia: electricity prices, rules for buildings and garages, subsidies and Evolako updates, with source and date.",
    "sr": "Kratke vesti koje menjaju punjenje kod kuće u Srbiji: cene struje, propisi za zgrade i garaže, subvencije i novosti u Evolako, sa izvorom i datumom."
   },
-  "1kw4xur": {
-   "en": "We update this policy as needed; the current version is always on this page. Effective from: 29.10.2026.",
-   "sr": "Politiku ažuriramo po potrebi; važeća verzija je uvek na ovoj stranici. Važi od: 29.10.2026."
-  },
   "1kwz1dm": {
    "en": "With a referral code: 4 months of billing, monitoring and service for 0 RSD. Check your garage in half a minute.",
    "sr": "Uz kod preporuke: 4 meseca obračuna, nadzora i servisa za 0 RSD. Proveri svoju garažu za pola minuta."
+  },
+  "1l2qyyp": {
+   "en": "What the subscription covers →",
+   "sr": "Šta pokriva pretplata →"
   },
   "1l82vjz": {
    "en": "Lalinci rest area",
@@ -577,6 +753,10 @@
    "en": "A charger with a MID meter at the employee's home and in the company parking lot. One monthly statement for all spots: kWh and the amount at the electricity price at each address, in PDF and CSV.",
    "sr": "Punjač sa MID brojilom kod kuće zaposlenog i na parkingu firme. Jedan mesečni obračun za sva mesta: kWh i iznos po ceni struje na svakoj adresi, u PDF i CSV formatu."
   },
+  "1meahdh": {
+   "en": "Five free document templates",
+   "sr": "Pet besplatnih šablona papira"
+  },
   "1mlqcug": {
    "en": "The content of the site is informative. Prices are stated in dinars and are final: the sole proprietor is not in the VAT system. They are indicative until the on-site assessment confirms them; obligations arise only when a contract is concluded. The quiz and the calculator give an estimate based on the data entered and average tariffs — the actual saving depends on consumption, tariffs and charging habits.",
    "sr": "Sadržaj sajta je informativan. Cene su iskazane u dinarima i konačne su: preduzetnik nije u sistemu PDV-a. Informativne su do potvrde procene na lokaciji; obaveze nastaju tek zaključenjem ugovora. Kviz i kalkulator daju procenu na osnovu unetih podataka i prosečnih tarifa — stvarna ušteda zavisi od potrošnje, tarifa i navika punjenja."
@@ -584,6 +764,10 @@
   "1myhva0": {
    "en": "Because it's a real site visit: in Belgrade, Novi Sad and Vojvodina we come within 72 h; elsewhere we agree the date by message. We check the wiring, power and cable route, and you get an exact quote, not a guess over the phone. The full 2.990 RSD is credited toward the installation, so the assessment is practically free if you go ahead. And before that, you get a free rough estimate from photos of the board and the spot.",
    "sr": "Zato što je to pravi izlazak na teren: u Beogradu, Novom Sadu i Vojvodini dolazimo u roku od 72 h, a u ostalim mestima termin dogovaramo u poruci. Proveravamo instalaciju, snagu i put kabla, i dobijaš tačnu ponudu, a ne procenu preko telefona. Celih 2.990 RSD se uračunava u cenu ugradnje, pa je procena praktično besplatna ako nastaviš. A pre toga, po fotografijama table i mesta, okvirnu procenu dobijaš besplatno."
+  },
+  "1n1t7rh": {
+   "en": "Assembly templates",
+   "sr": "Šabloni za skupštinu"
   },
   "1n24nt": {
    "en": "Next →",
@@ -597,6 +781,14 @@
    "en": "For media and partners — media kit",
    "sr": "Za medije i partnere — medija kit"
   },
+  "1ncp4c1": {
+   "en": "Six spots in an outdoor parking lot, on pedestals, with the distribution board 10–30 m away: about 1.048.000–1.302.000 RSD, excluding excavation and asphalt work.",
+   "sr": "Šest mesta na otvorenom parkingu, na stubićima, sa razvodnom tablom udaljenom 10–30 m: oko 1.048.000–1.302.000 RSD, bez iskopa i asfalta."
+  },
+  "1nfxscm": {
+   "en": "11 kW wallbox: 160.000–216.000 RSD",
+   "sr": "Wallbox 11 kW: 160.000–216.000 RSD"
+  },
   "1ngvyoc": {
    "en": "Lot at the former Niš toll station",
    "sr": "Plato bivše naplatne stanice Niš"
@@ -605,9 +797,33 @@
    "en": "Open the free templates →",
    "sr": "Otvori besplatne šablone →"
   },
+  "1o0tjvt": {
+   "en": "Everything for businesses and buildings",
+   "sr": "Sve za firme i zgrade"
+  },
+  "1o64wdp": {
+   "en": "Chargers with free delivery",
+   "sr": "Punjači sa besplatnom dostavom"
+  },
   "1o6euy3": {
    "en": "Evolako — media kit for media and partners",
    "sr": "Evolako — medija kit za medije i partnere"
+  },
+  "1oeg01b": {
+   "en": "11 kW wallbox: 142.000–185.000 RSD per participant",
+   "sr": "Wallbox 11 kW: 142.000–185.000 RSD po učesniku"
+  },
+  "1ojxlqe": {
+   "en": "Shop",
+   "sr": "Prodavnica"
+  },
+  "1okfw9m": {
+   "en": "How a company meters electricity for a company car charged at an employee’s home: a MID meter at the spot, a monthly statement in kWh and how the reimbursement is taxed.",
+   "sr": "Kako firma meri struju za službeni auto koji se puni kod zaposlenog: MID brojilo na mestu, mesečni obračun u kWh i porez na naknadu."
+  },
+  "1orzrkm": {
+   "en": "Shared infrastructure: 390.000–778.000 RSD",
+   "sr": "Zajednička infrastruktura: 390.000–778.000 RSD"
   },
   "1p20u0i": {
    "en": "The chargers in both examples are 11 kW wallboxes with a MID meter, at the kit price of 104.000 RSD (final price). In a larger garage the price per spot is lower, because the sub-board, the route from the distribution board and the documentation are shared across more spots. The exact amount comes after the assessment, which costs 2.990 RSD and is credited toward the installation. For a different number of spots, a rough price is given by the",
@@ -621,13 +837,25 @@
    "en": "If something breaks, a priority visit with no queue: 72 h in Belgrade, Novi Sad and Vojvodina; elsewhere we agree the date by message.",
    "sr": "Ako nešto zapne, izlazak na teren bez čekanja u redu: 72 h u Beogradu, Novom Sadu i Vojvodini, a u ostalim mestima termin dogovaramo u poruci."
   },
-  "7hkewy": {
-   "en": "the sole proprietor ANDREI SMEKHOV PR NOVI SAD, trading as Evolako (“Evolako”, “we”), Katolička porta 6/3, 21000 Novi Sad, Serbia, registration number 68853834, tax ID 116047038. Contact: hello@evolako.com.",
-   "sr": "preduzetnik ANDREI SMEKHOV PR NOVI SAD, koji posluje pod oznakom Evolako („Evolako“, „mi“), Katolička porta 6/3, 21000 Novi Sad, matični broj 68853834, PIB 116047038. Kontakt: hello@evolako.com."
+  "1pgdgpl": {
+   "sr": "Cene u tabeli su naša računica na osnovu cenovnika EPS-a i navedenih naknada, zaokružene. Obračunska snaga, trošak snabdevača i TV taksa uglavnom ne rastu zbog punjenja. Izuzetak su trofazna domaćinstva sa 11,04–17,25 kW dok važi prelazno pravilo AERS-a: kada punjenje podigne mesec preko 350 kWh, obračunava se 11,04 umesto 6,90 kW.",
+   "en": "The prices in the table are our own calculation based on the EPS price list and the fees listed, rounded. Billed capacity, the supplier cost and the TV fee mostly do not grow with charging. The exception is three-phase households with 11.04–17.25 kW while the AERS transitional rule applies: when charging pushes a month over 350 kWh, 11.04 kW is billed instead of 6.90 kW."
   },
   "1phvavj": {
    "en": "A spot with a reinforced socket costs 39.000 RSD, and one with an 11 kW wallbox costs 104.000 RSD — both with a MID-certified meter and basic installation next to the distribution board, final prices. The calculator adds the shared infrastructure for your property and shows an estimated range.",
    "sr": "Mesto sa pojačanom utičnicom košta 39.000 RSD, a sa wallboxom 11 kW 104.000 RSD — oba sa MID brojilom i osnovnom ugradnjom pored razvodne table, konačne cene. Kalkulator dodaje zajedničku infrastrukturu za vaš objekat i pokazuje okvirni raspon."
+  },
+  "1ppny1": {
+   "en": "A new-build garage ready for chargers: a cable route and a box at every spot, plus power management. For 40 spots, about 18.000–28.000 RSD per prepared spot.",
+   "sr": "Garaža u novogradnji spremna za punjače: trasa i kutija kod svakog mesta i upravljanje snagom. Za 40 mesta oko 18.000–28.000 RSD po pripremljenom mestu."
+  },
+  "1ps1g08": {
+   "en": "Space preparation and shared infrastructure: 748.000–1.100.000 RSD",
+   "sr": "Priprema mesta i zajednička infrastruktura: 748.000–1.100.000 RSD"
+  },
+  "1ptjphn": {
+   "en": "Portable chargers",
+   "sr": "Prenosni punjači"
   },
   "1pxkg4b": {
    "en": "EV chargers for hotels",
@@ -641,25 +869,69 @@
    "en": "Sign up your building's address for chargers in its garage. Once five residents sign up, we assess the garage and make an offer for the whole building. It costs the building nothing.",
    "sr": "Prijavi adresu svoje zgrade za punjače u garaži. Kad se prijavi pet stanara, radimo procenu garaže i ponudu za celu zgradu. Zgradu to ne košta ništa."
   },
+  "1q41opp": {
+   "en": "The shared line and chargers need an ordinary majority of those present, with a quorum (Art. 42(1)(16) and Art. 44(1)); if the participants get spots for exclusive use in the shared garage, two-thirds of all votes are needed (Art. 44(2)). The building manager reviews the draft decision before the meeting, then puts the item on the agenda and signs the decision.",
+   "sr": "Za zajedničku liniju i punjače dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16 i čl. 44 st. 1); ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, potrebne su dve trećine ukupnog broja glasova (čl. 44 st. 2). Predlog odluke pre sednice proverava upravnik, a zatim stavlja pitanje na dnevni red i potpisuje odluku."
+  },
+  "1q85ns2": {
+   "en": "Total: about 219.000–242.000 RSD",
+   "sr": "Ukupno oko 219.000–242.000 RSD"
+  },
   "1q9afv9": {
    "en": "You can charge a car from a Schuko socket, but slowly: about 108 km per night at 10 A. When it's safe, when it's enough and what's better.",
    "sr": "Smeš da puniš auto na šuko utičnicu, ali sporo: oko 108 km za noć na 10 A. Kada je to bezbedno, kada je dovoljno i šta je bolje."
+  },
+  "1qbhvs7": {
+   "en": "Total: about 2.549.000–3.280.000 RSD",
+   "sr": "Ukupno oko 2.549.000–3.280.000 RSD"
   },
   "1qe23qz": {
    "en": "The START kit with a reinforced socket costs 39.000 RSD and the WALLBOX 11 kW kit with a MID meter 104.000 RSD, both with basic installation next to the distribution board; prices are final. The buyer gets the exact price, including any cable to the spot, after the site assessment and before installation.",
    "sr": "Paket START sa pojačanom utičnicom košta 39.000 RSD, a WALLBOX 11 kW sa MID brojilom 104.000 RSD, oba sa osnovnom ugradnjom pored razvodne table; cene su konačne. Tačnu cenu, sa kablom do mesta ako je potreban, kupac dobija posle procene, pre ugradnje."
   },
+  "1qfzgkd": {
+   "en": "if the garage is on your apartment’s meter, the bill is in your name, and you charge the tenant for the metered kWh at the average price from the bill for the same month, because charging can push the bill into a more expensive zone.",
+   "sr": "ako je garaža na brojilu vašeg stana, račun glasi na vas, a zakupcu naplaćujete izmerene kWh po prosečnoj ceni sa računa za isti mesec, jer punjenje može da prebaci račun u skuplju zonu."
+  },
+  "1qkmn6f": {
+   "en": "Choosing a model is the hotel’s business decision. The safest options are charging at no charge or within the parking or room price: the Energy Law requires a license to sell electricity (Art. 2, 16 and 17), so introduce billing by metered kWh only once the Energy Agency (AERS) confirms in writing whether a license is needed for it. A hotel in the VAT system charges 20% VAT on paid charging (Art. 23 of the VAT Law) and issues the guest a fiscal receipt (Art. 3 and 4 of the Law on Fiscalization).",
+   "sr": "Izbor modela je poslovna odluka hotela. Najsigurnije je punjenje bez naplate ili u ceni parkinga ili noćenja: za prodaju struje Zakon o energetici traži licencu (čl. 2, 16 i 17), pa naplatu po izmerenim kWh uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za nju potrebna licenca. Hotel u sistemu PDV-a na naplaćeno punjenje obračunava PDV od 20% (čl. 23 Zakona o PDV), a gostu izdaje fiskalni račun (čl. 3 i 4 Zakona o fiskalizaciji)."
+  },
+  "1qm5gh4": {
+   "en": "All chargers and accessories",
+   "sr": "Svi punjači i oprema"
+  },
   "1qoyk4z": {
    "en": "A company car charges at the employee's home or in the company parking lot. A MID meter measures consumption, and the company gets a monthly statement per spot for its accounting.",
    "sr": "Službeni auto se puni kod kuće zaposlenog ili na parkingu firme. MID brojilo meri potrošnju, a firma dobija mesečni obračun po mestu za knjigovodstvo."
+  },
+  "1qulrqg": {
+   "en": "VAT: Evolako is a sole proprietor outside the VAT system, so our invoice for the charger and installation carries no VAT.",
+   "sr": "PDV: preduzetnik Evolako nije u sistemu PDV-a, pa na našem računu za punjač i ugradnju PDV-a nema."
   },
   "1qylix2": {
    "en": "It's optional with no contract commitment — cancel in any month. The kit works without it: you charge as usual, read the meter yourself and do your own billing. Without the subscription there is no automatic report, the warranty ends after the standard 2 years, and service visits follow regular scheduling, without priority.",
    "sr": "Nije obavezna i nema ugovorne obaveze — otkazuješ bilo kog meseca. Komplet radi i bez pretplate: puniš normalno, a brojilo očitavaš sam i sam praviš obračun. Bez pretplate nema automatskog izveštaja, garancija ističe posle standardne 2 godine, a servis ide po redovnim terminima, bez prioriteta."
   },
+  "1rcwede": {
+   "en": "Charging an electric car at home",
+   "sr": "Punjenje električnog auta kod kuće"
+  },
+  "1rdpsus": {
+   "en": "If you are a VAT payer, 20% VAT is charged on the whole fee, whether charging counts as part of parking or as a separate supply of electricity (Art. 23 of the VAT Law). Every payment from an individual, including for a monthly pass, is recorded through an electronic fiscal device (Art. 3 and 4 of the Law on Fiscalization). Introduce separate billing by MID meter only once the Energy Agency (AERS) confirms in writing whether a license is needed for it.",
+   "sr": "Ako ste obveznik PDV-a, PDV od 20% obračunava se na ceo iznos naknade, bez obzira na to da li se punjenje smatra delom parkiranja ili posebnim prometom struje (čl. 23 Zakona o PDV). Svaka naplata fizičkom licu, i za mesečnu kartu, evidentira se preko elektronskog fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji). Posebnu naplatu po MID brojilu uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za nju potrebna licenca."
+  },
+  "1rk3dj": {
+   "en": "Have a charger? Installation from 24.000 RSD",
+   "sr": "Imaš punjač? Ugradnja od 24.000 RSD"
+  },
   "1rq02z2": {
    "en": "Toplik rest area",
    "sr": "Odmorište Toplik"
+  },
+  "1rtgnqq": {
+   "en": "Total: about 640.000–842.000 RSD",
+   "sr": "Ukupno oko 640.000–842.000 RSD"
   },
   "1rudfpr": {
    "en": "reinforced socket or 11 kW wallbox, with a MID meter, final price; basic installation next to the distribution board: up to 2 m of cable, RCD protection and breaker",
@@ -673,6 +945,14 @@
    "en": "Start with 2–4 spots at 11 kW and prepare the cable route for more. How hotels in Serbia charge for charging and how a MID meter shows the cost at the price on your bill.",
    "sr": "Počnite sa 2–4 mesta od 11 kW i pripremite trasu za više. Kako hoteli u Srbiji naplaćuju punjenje i kako MID brojilo pokazuje trošak po ceni sa vašeg računa."
   },
+  "1s9puk6": {
+   "en": "Hotels and vacation rentals",
+   "sr": "Hoteli i apartmani"
+  },
+  "1sdl8nl": {
+   "en": "a company or sole proprietor in the VAT system includes the electricity charged with the rent in the tax base and charges 20% VAT (Art. 17(3)(2) and Art. 23 of the VAT Law);",
+   "sr": "firma ili preduzetnik u sistemu PDV-a struju uz kiriju uključuje u osnovicu i obračunava PDV od 20% (čl. 17 st. 3 tač. 2 i čl. 23 Zakona o PDV);"
+  },
   "1se3839": {
    "en": "Putevi Srbije · A2 · Čačak–Belgrade",
    "sr": "Putevi Srbije · A2 · Čačak–Beograd"
@@ -685,13 +965,29 @@
    "en": "Referral: 2 more months of subscription free",
    "sr": "Preporuka: još 2 meseca pretplate besplatno"
   },
+  "1smbiz9": {
+   "en": "The full range",
+   "sr": "Cela ponuda"
+  },
   "1smo5gc": {
    "en": "Power, electricity and the bill, the MID meter, the building assembly and safety — short and with sources, for charging in a garage or at a building parking spot.",
    "sr": "Snaga, struja i račun, MID brojilo, skupština i bezbednost — kratko i sa izvorima, za punjenje u garaži i na parking mestu zgrade."
   },
+  "1smvxyh": {
+   "en": "Installation only",
+   "sr": "Samo ugradnja"
+  },
   "1svu0j": {
    "en": "Monthly billing with a statement, monitoring with alerts, priority service, a winter check, an extended warranty and moving the kit when you move. First 2 months 0 RSD, no commitment.",
    "sr": "Mesečni obračun sa izveštajem, monitoring sa alarmima, prioritetni servis, zimska provera, produžena garancija i prenos kompleta pri selidbi. Prva 2 meseca 0 RSD, bez obaveza."
+  },
+  "1szstdx": {
+   "en": "At an employee’s home, charging is usually paid through that address’s electricity bill, so the company reimburses the cost at the price on that bill. How this works and how the reimbursement is taxed is covered in the guide on ",
+   "sr": "Kod kuće zaposlenog punjenje se obično plaća preko računa za struju te adrese, pa firma trošak vraća po ceni sa tog računa. Kako se to radi i kako se naknada oporezuje, opisano je u vodiču o"
+  },
+  "1tfea0l": {
+   "en": "Pick a model and a courier brings it to your door. Delivery across Serbia is free.",
+   "sr": "Biraš model, a kurir ga donosi na tvoju adresu. Dostava po Srbiji je besplatna."
   },
   "1tht6x1": {
    "en": "Monthly billing with a statement, monitoring with alerts, priority service within 72 hours, a winter check, an extended warranty and moving the kit when you move. First 2 months 0 RSD, no commitment.",
@@ -701,9 +997,17 @@
    "en": "final price, basic installation from the junction box at the space: up to 2 m of cable, RCD protection and breaker",
    "sr": "konačna cena, osnovna ugradnja od kutije kod mesta: do 2 m kabla, FID zaštita i automat"
   },
+  "1tohz5m": {
+   "en": "Car dealerships",
+   "sr": "Auto saloni"
+  },
   "1trwv74": {
    "en": "Putevi Srbije · A8 · Belgrade–Ruma",
    "sr": "Putevi Srbije · A8 · Beograd–Ruma"
+  },
+  "1txb1ni": {
+   "en": "An example from the calculator: a garage with 10 chargers at 11 kW and the distribution board 30–60 m away costs about 1.430.000–1.818.000 RSD. With another 20 spaces prepared for later, the price is about 1.794.000–2.153.000 RSD.",
+   "sr": "Primer iz kalkulatora: garaža sa 10 punjača od 11 kW i razvodnom tablom udaljenom 30–60 m košta oko 1.430.000–1.818.000 RSD. Uz još 20 mesta pripremljenih za kasnije, cena je oko 1.794.000–2.153.000 RSD."
   },
   "1tzcy5s": {
    "en": "990 RSD per month, final price; first 2 months 0 RSD, no contract lock-in. It includes a monthly statement based on the MID meter (PDF and CSV), a reply within 48 hours, priority service and an annual check of the installation and equipment; the kit works without it too.",
@@ -717,6 +1021,10 @@
    "en": "Open positions at Evolako: home charger sales rep and legal counsel (Belgrade or Novi Sad) and installation electrician (all of Serbia). Apply through the form, reply within 48 hours.",
    "sr": "Otvorene pozicije u Evolako: prodavac kućnih punjača i pravnik (Beograd ili Novi Sad) i električar za ugradnju (cela Srbija). Prijava preko forme, odgovor u roku od 48h."
   },
+  "1ueoxb2": {
+   "en": "Total: about 1.050.000–1.230.000 RSD",
+   "sr": "Ukupno oko 1.050.000–1.230.000 RSD"
+  },
   "1ug9aci": {
    "en": "Evolako START, a reinforced socket with a MID meter, costs 39.000 RSD, and WALLBOX 11 kW with a MID meter 104.000 RSD; prices are final. An on-site assessment is 2.990 RSD and is credited toward the installation.",
    "sr": "Evolako START, pojačana utičnica sa MID brojilom, košta 39.000 RSD, a WALLBOX 11 kW sa MID brojilom 104.000 RSD; cene su konačne. Procena na licu mesta je 2.990 RSD i uračunava se u cenu ugradnje."
@@ -725,21 +1033,37 @@
    "en": "Šid toll station",
    "sr": "Naplatna stanica Šid"
   },
+  "1umr7hr": {
+   "en": "That’s why the company sets out in advance, in an internal policy, which price per kWh it recognizes: the average price from the employee’s bill, including all charges, or the price for the zone and rate from the EPS price list. The statement always shows the kWh as well, so the amount can be checked either way.",
+   "sr": "Zato firma unapred, u internom aktu, određuje koju cenu kWh priznaje: prosečnu cenu sa računa zaposlenog, sa svim naknadama, ili cenu za zonu i tarifu iz cenovnika EPS-a. Obračun uvek daje i kWh, pa se iznos može proveriti na oba načina."
+  },
+  "1uof7ar": {
+   "en": "about 18.000–28.000 RSD per prepared space, excluding chargers",
+   "sr": "oko 18.000–28.000 RSD po pripremljenom mestu, bez punjača"
+  },
   "1uqoalc": {
    "en": "A MID meter at every spot and billing per user, with no markup. Power management spreads the power of the existing connection across several spots.",
    "sr": "MID brojilo na svakom mestu i obračun po korisniku, bez marže. Upravljanje snagom raspoređuje snagu postojećeg priključka na više mesta."
   },
-  "13crc54": {
-   "en": "The shared part grows more slowly than the number of participants: for 5 participants it’s about 280.000–557.000 RSD, and for 20 participants about 623.000–1.055.000 RSD. Split among the participants, each one’s portion keeps getting smaller. Still, a spot in the ZGRADA kit never costs less than 96.000 RSD: in this example, that’s the price of a reinforced socket from 10 participants on.",
-   "sr": "Zajednički deo raste sporije od broja učesnika: za 5 učesnika iznosi oko 280.000–557.000 RSD, a za 20 učesnika oko 623.000–1.055.000 RSD. Kad se podeli na učesnike, na svakog pada sve manji deo. Cena mesta u paketu ZGRADA ipak ne pada ispod 96.000 RSD: u ovom primeru toliko košta pojačana utičnica već sa 10 učesnika."
+  "1v55jlm": {
+   "en": "The participants pay for the shared line, so its cost is split among more people. With five participants, a socket spot costs about 96.000–151.000 RSD; with twenty, 96.000 RSD — the lowest price for a spot in the ZGRADA kit.",
+   "sr": "Zajedničku liniju plaćaju učesnici, pa se njena cena deli na više ljudi. Sa pet učesnika mesto sa utičnicom košta oko 96.000–151.000 RSD, a sa dvadeset 96.000 RSD — to je najniža cena mesta u paketu ZGRADA."
   },
   "1v96d8e": {
    "en": "EV charger price calculator for buildings, hotels and businesses",
    "sr": "Kalkulator cene punjača za zgradu, hotel i firmu"
   },
+  "1vcwzqn": {
+   "en": "5 m cable",
+   "sr": "kabl 5 m"
+  },
   "1vh6var": {
    "en": "reinforced socket with a MID meter — 39.000 RSD, final price: 2.3–3.7 kW, up to about 180 km overnight;",
    "sr": "pojačana utičnica sa MID brojilom — 39.000 RSD, konačna cena: 2,3–3,7 kW, do oko 180 km preko noći;"
+  },
+  "1vhffaf": {
+   "en": "from 69.900 RSD",
+   "sr": "od 69.900 RSD"
   },
   "1vjb6ze": {
    "en": "We prepare every spot in the garage while the building goes up, and apartment buyers order a charger later at the kit price. After handover, we run the electricity billing.",
@@ -748,6 +1072,10 @@
   "1vljhyz": {
    "en": "A charger in your garage or at your spot in the building, installed next to the distribution board, with an optional MID meter. From 39.000 RSD. Belgrade, Novi Sad, Vojvodina.",
    "sr": "Punjač u garaži ili na mestu u zgradi, sa ugradnjom pored razvodne table, MID brojilo po izboru. Od 39.000 RSD. Beograd, Novi Sad, Vojvodina."
+  },
+  "1vnhmvm": {
+   "en": "When some of the cars charge at the company parking lot, each spot there also gets its own MID meter, and load management shares the existing connection’s power among the chargers. Example: 3 spots in the parking lot with the distribution board 10–30 m away, plus 5 employees charging at home, cost about 1.050.000–1.230.000 RSD. For a different number of spots, get an estimated price from the ",
+   "sr": "Kad se deo automobila puni na parkingu firme, i tamo svako mesto dobija svoje MID brojilo, a upravljanje snagom deli snagu postojećeg priključka između punjača. Primer: 3 mesta na parkingu, sa razvodnom tablom udaljenom 10–30 m, i 5 zaposlenih koji pune kod kuće koštaju oko 1.050.000–1.230.000 RSD. Za drugi broj mesta okvirnu cenu daje"
   },
   "1vu4mx5": {
    "en": "Charger price per parking space",
@@ -773,6 +1101,14 @@
    "en": "Ćićevac toll station",
    "sr": "Naplatna stanica Ćićevac"
   },
+  "1wif7kd": {
+   "en": "Message us — we reply within 48 h",
+   "sr": "Piši nam — javljamo se u roku od 48 h"
+  },
+  "1wisiol": {
+   "en": "about 143.000–182.000 RSD",
+   "sr": "oko 143.000–182.000 RSD"
+  },
   "1wky9kq": {
    "en": "RSD, final price",
    "sr": "RSD, konačna cena"
@@ -788,6 +1124,10 @@
   "1x2bklf": {
    "en": "Published operating lease terms don't mention the charger or electricity. Whose charger it is when the car goes back, how the electricity is metered and what to ask the leasing company.",
    "sr": "Objavljeni uslovi operativnog lizinga ne pominju punjač ni struju. Čiji je punjač kad se auto vrati, kako se meri struja i šta pitati lizing kuću."
+  },
+  "1x3k52u": {
+   "en": "990 RSD a month, first 2 months 0 RSD",
+   "sr": "990 RSD mesečno, prva 2 meseca 0 RSD"
   },
   "1x8eo19": {
    "en": "Estimate the price of chargers for a building, hotel, garage or business by the number of spots and the distance from the distribution board. Prices are final; the exact quote comes after the assessment.",
@@ -817,9 +1157,17 @@
    "en": "A buyer who lives in an apartment building asks where they'll charge the car. Send them to us: we get back within 48 hours, do the assessment and send an exact quote. START kit 39.000 RSD, WALLBOX from 94.000 RSD, with VAT.",
    "sr": "Kupac iz zgrade pita gde će puniti auto. Uputite ga nama: javljamo se u roku od 48h, radimo procenu i šaljemo tačnu ponudu. Paket START 39.000 RSD, WALLBOX od 94.000 RSD, sa PDV-om."
   },
+  "1xpypf3": {
+   "en": "Have a charger?",
+   "sr": "Imaš punjač?"
+  },
   "1xtvpog": {
    "en": "assembly templates",
    "sr": "šabloni za skupštinu"
+  },
+  "1y547ui": {
+   "en": "11 kW wallbox: 135.000–157.000 RSD",
+   "sr": "Wallbox 11 kW: 135.000–157.000 RSD"
   },
   "1y97i0n": {
    "en": "Sales, installation and legal. Clear terms, Belgrade and Novi Sad.",
@@ -849,6 +1197,18 @@
    "en": "Open positions at Evolako: home charger sales rep, installation electrician and legal counsel. Belgrade and Novi Sad; apply through the form, reply within 48 hours.",
    "sr": "Otvorene pozicije u Evolako: prodavac kućnih punjača, električar za ugradnju i pravnik. Beograd i Novi Sad, prijava preko forme, odgovor u roku od 48h."
   },
+  "25zrsi": {
+   "en": "In a 40-space garage, preparation costs about 18.000–28.000 RSD per space. After move-in, the same work is done in a garage that’s already in use and requires a residents’ assembly decision.",
+   "sr": "U garaži sa 40 mesta priprema košta oko 18.000–28.000 RSD po mestu. Posle useljenja isti posao se radi u garaži koja se već koristi i traži odluku skupštine stambene zajednice."
+  },
+  "2bvrun": {
+   "en": "We checked the regulations on December 12, 2026 (the Personal Income Tax Law and the Law on Contributions, as amended up to Official Gazette No. 80/2026).",
+   "sr": "Propise smo proverili 12. decembra 2026. (Zakon o porezu na dohodak građana i Zakon o doprinosima, zaključno sa „Sl. glasnik RS“, br. 80/2026)."
+  },
+  "2e1alk": {
+   "en": "Chargers by car model",
+   "sr": "Punjač po modelu auta"
+  },
   "2gtx6i": {
    "en": "What the Law on Planning and Construction requires of plans, what a prepared spot means and what preparation costs per spot in a garage with 40 or 100 spaces.",
    "sr": "Šta Zakon o planiranju i izgradnji traži od planova, šta znači pripremljeno mesto i koliko priprema košta po mestu u garaži sa 40 ili 100 mesta."
@@ -857,21 +1217,45 @@
    "en": "Where do you park?",
    "sr": "Gde je parking?"
   },
+  "2u8i9d": {
+   "en": "New",
+   "sr": "Novo"
+  },
   "30b0l9": {
    "en": "We bring the clients, the materials and the quotes — you do the installation. Belgrade or Novi Sad.",
    "sr": "Klijente, materijal i ponude obezbeđujemo mi — ti radiš instalaciju. Beograd ili Novi Sad."
+  },
+  "30qeyi": {
+   "en": "For a building, hotel or company",
+   "sr": "Za zgradu, hotel ili firmu"
   },
   "31hk7l": {
    "en": "Evolako START is a reinforced socket with a MID meter, 2.3–3.7 kW and up to about 180 km in one night, for 39.000 RSD (final price). An on-site assessment is 2.990 RSD and is credited toward the installation.",
    "sr": "Evolako START je pojačana utičnica sa MID brojilom, 2,3–3,7 kW i do oko 180 km za jednu noć, za 39.000 RSD (konačna cena). Procena na licu mesta je 2.990 RSD i uračunava se u cenu ugradnje."
   },
+  "3buhze": {
+   "en": "chargers in the company parking lot",
+   "sr": "punjačima na parkingu firme"
+  },
   "3jii6": {
    "en": "The price of one charging spot is made up of the kit for that spot, a share of the property’s shared infrastructure and, only when needed, a power increase from EDS, the grid operator. The kit with basic installation next to the distribution board costs 39.000 or 104.000 RSD (final price); the shared part depends on the distance to the distribution board, the number of spots and the type of property.",
    "sr": "Cena jednog mesta za punjenje sastoji se od paketa za to mesto, udela u zajedničkoj infrastrukturi objekta i, samo kad je potrebno, povećanja snage kod Elektrodistribucije. Paket sa osnovnom ugradnjom pored razvodne table košta 39.000 ili 104.000 RSD (konačna cena), a zajednički deo zavisi od udaljenosti razvodne table, broja mesta i vrste objekta."
   },
+  "3jv6a5": {
+   "en": "about 15.000–23.000 RSD",
+   "sr": "oko 15.000–23.000 RSD"
+  },
   "3le19b": {
    "en": "The calculator adds up the charging spots and the shared infrastructure for your property. You get the exact price in the quote after the site assessment.",
    "sr": "Kalkulator sabira mesta za punjenje i zajedničku infrastrukturu za vaš objekat. Tačnu cenu dobijate u ponudi posle procene."
+  },
+  "3tty4m": {
+   "en": "A charger to match your car:",
+   "sr": "Punjač prema autu:"
+  },
+  "40p6b0": {
+   "en": "a company or sole proprietor records payments from a tenant who is an individual through an electronic fiscal device (Art. 3 and 4 of the Law on Fiscalization);",
+   "sr": "firma ili preduzetnik naplatu od zakupca koji je fizičko lice evidentira preko elektronskog fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji);"
   },
   "4a67jq": {
    "en": "assembly templates →",
@@ -889,17 +1273,21 @@
    "en": "All of Serbia",
    "sr": "Cela Srbija"
   },
+  "58whv8": {
+   "en": "For one or two spots next to the distribution board, no shared part is needed: a hotel with 2 such spots costs about 219.000–242.000 RSD. With more spots, or spots farther from the distribution board, infrastructure that serves all of them is added:",
+   "sr": "Za jedno ili dva mesta pored razvodne table zajednički deo nije potreban: hotel sa 2 takva mesta košta oko 219.000–242.000 RSD. Kad je mesta više ili su dalje od razvodne table, dodaje se infrastruktura koja služi svim mestima:"
+  },
   "5bm6bi": {
    "en": "Write to hello@evolako.com, on WhatsApp, Viber or Telegram — we work every day and reply within 48 hours. We speak Serbian, Russian and English.",
    "sr": "Piši na hello@evolako.com, u WhatsApp, Viber ili Telegram — radimo svakog dana, a odgovor stiže u roku od 48h. Govorimo srpski, ruski i engleski."
   },
-  "d21jum": {
-   "en": "About 15.000–23.000 RSD per prepared space",
-   "sr": "Po pripremljenom mestu oko 15.000–23.000 RSD"
+  "5fs8ip": {
+   "en": "Businesses and venues",
+   "sr": "Firme i objekti"
   },
-  "1iifk5g": {
-   "en": "Total: about 1.794.000–2.153.000 RSD",
-   "sr": "Ukupno oko 1.794.000–2.153.000 RSD"
+  "5m9m97": {
+   "en": "New builds and developers",
+   "sr": "Novogradnja i investitori"
   },
   "5nxqum": {
    "en": "Evolako START is a reinforced socket with a MID meter, 2.3–3.7 kW and up to about 180 km in one night, for 39.000 RSD (final price). Document templates for the assembly are free for everyone, and the on-site assessment is 2.990 RSD and counts toward the installation price.",
@@ -913,6 +1301,10 @@
    "en": "Belgrade toll station",
    "sr": "Naplatna stanica Beograd"
   },
+  "67wmdb": {
+   "en": "Wallbox with a cable or a socket",
+   "sr": "Wallbox sa kablom ili sa utičnicom"
+  },
   "6dq1iq": {
    "en": "Rules of thumb from EU practice, the overnight math from 17.25 kW and a table for 10, 20 and 50 spots. The real figure comes from the property's approved power and the assessment.",
    "sr": "Pravila iz prakse u EU, noćna računica od 17,25 kW i tabela za 10, 20 i 50 mesta. Stvarnu brojku daju odobrena snaga objekta i procena."
@@ -920,10 +1312,6 @@
   "6evf04": {
    "en": "Referral sign-up sent",
    "sr": "Preporuka prijava success"
-  },
-  "110hs6m": {
-   "en": "ANDREI SMEKHOV PR NOVI SAD (Evolako) · Katolička porta 6/3, 21000 Novi Sad, Serbia · registration number 68853834 · tax ID 116047038",
-   "sr": "ANDREI SMEKHOV PR NOVI SAD (Evolako) · Katolička porta 6/3, 21000 Novi Sad · matični broj 68853834 · PIB 116047038"
   },
   "6oapzv": {
    "en": "What goes into the price of a charging spot in a building, hotel or business: the kit with a MID meter, the shared part, the subscription and example final prices.",
@@ -933,17 +1321,25 @@
    "en": "Charger and basic installation, optional MID meter, free document templates",
    "sr": "Punjač i osnovna ugradnja, MID brojilo po izboru, besplatni šabloni papira"
   },
-  "1v55jlm": {
-   "en": "The participants pay for the shared line, so its cost is split among more people. With five participants, a socket spot costs about 96.000–151.000 RSD; with twenty, 96.000 RSD — the lowest price for a spot in the ZGRADA kit.",
-   "sr": "Zajedničku liniju plaćaju učesnici, pa se njena cena deli na više ljudi. Sa pet učesnika mesto sa utičnicom košta oko 96.000–151.000 RSD, a sa dvadeset 96.000 RSD — to je najniža cena mesta u paketu ZGRADA."
-  },
   "6qatxy": {
    "en": "A rough price for the whole property: charging spots, shared infrastructure and the subscription. Example final prices for a hotel, a garage, an apartment building and a new build.",
    "sr": "Okvirna cena za ceo objekat: mesta za punjenje, zajednička infrastruktura i pretplata. Primeri konačnih cena za hotel, garažu, stambenu zgradu i novogradnju."
   },
+  "6yeaap": {
+   "en": "write the kWh price and the calculation method into an internal policy, so anyone can check the amount;",
+   "sr": "cenu kWh i način obračuna upišite u interni akt, da bi svako mogao da proveri iznos;"
+  },
   "73cap5": {
    "en": "Fee by agreement. Buildings, companies, the electricity distribution company and contracts in Serbian. Belgrade or Novi Sad, partly remote. Apply through the form.",
    "sr": "Honorar po dogovoru. Zgrade, firme, elektrodistribucija i ugovori na srpskom. Beograd ili Novi Sad, delom na daljinu. Prijavi se preko forme."
+  },
+  "7bl68q": {
+   "en": "A MID meter at the employee’s spot, a monthly statement in kWh and the tax on the reimbursement.",
+   "sr": "MID brojilo na mestu zaposlenog, mesečni obračun u kWh i porez na naknadu."
+  },
+  "7hkewy": {
+   "en": "the sole proprietor ANDREI SMEKHOV PR NOVI SAD, trading as Evolako (“Evolako”, “we”), Katolička porta 6/3, 21000 Novi Sad, Serbia, registration number 68853834, tax ID 116047038. Contact: hello@evolako.com.",
+   "sr": "preduzetnik ANDREI SMEKHOV PR NOVI SAD, koji posluje pod oznakom Evolako („Evolako“, „mi“), Katolička porta 6/3, 21000 Novi Sad, matični broj 68853834, PIB 116047038. Kontakt: hello@evolako.com."
   },
   "7ymsp6": {
    "en": "The price of a spot equals the kit price, and the shared infrastructure depends on the property. Prices are final, with no VAT: the sole proprietor is not in the VAT system.",
@@ -957,13 +1353,13 @@
    "en": "reinforced socket — 39.000 RSD, final price: 2.3–3.7 kW, up to about 180 km overnight.",
    "sr": "pojačana utičnica — 39.000 RSD, konačna cena: 2,3–3,7 kW, do oko 180 km preko noći."
   },
-  "1uof7ar": {
-   "en": "about 18.000–28.000 RSD per prepared space, excluding chargers",
-   "sr": "oko 18.000–28.000 RSD po pripremljenom mestu, bez punjača"
-  },
   "85rr7e": {
    "en": "We work in your city too.",
    "sr": "Radimo i u tvom gradu."
+  },
+  "8f9ktz": {
+   "en": "IOCAH20 with 5 m cable",
+   "sr": "IOCAH20 sa kablom 5 m"
   },
   "8jjrew": {
    "en": "In a car park, a car sits for hours or days, so slow charging is enough. A MID meter at every spot shows how much each car used.",
@@ -981,6 +1377,10 @@
    "en": "The examples are estimated prices from this calculator. Prices are final, with no VAT: the sole proprietor is not in the VAT system.",
    "sr": "Primeri su okvirne cene iz ovog kalkulatora. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
   },
+  "96lbum": {
+   "en": "if you rent out the garage as an individual, we found no regulation or opinion saying whether the electricity you collect counts as rental income, so the safest course is to declare it together with the rent;",
+   "sr": "ako garažu izdajete kao fizičko lice, propis ili mišljenje koje kaže da li se naplaćena struja računa u prihod od izdavanja nismo našli, pa je najsigurnije da je prijavite zajedno sa kirijom;"
+  },
   "992z0s": {
    "en": "The Evolako team",
    "sr": "Tim Evolako"
@@ -988,10 +1388,6 @@
   "9e6k97": {
    "en": "Installation of a charger you already have (CE marking and 6 mA DC fault current protection) next to the distribution board: up to 2 m of cable, RCD protection and a circuit breaker — 24.000 RSD. All prices with VAT.",
    "sr": "Ugradnja punjača koji već imaš (CE oznaka i zaštita od DC struje kvara 6 mA) pored razvodne table: do 2 m kabla, FID zaštita i automat — 24.000 RSD. Sve sa PDV-om."
-  },
-  "zxj2zs": {
-   "en": "Infrastructure with the cable route and junction boxes for 20 more spots: 754.000–1.113.000 RSD",
-   "sr": "Infrastruktura sa trasom i kutijama za još 20 mesta: 754.000–1.113.000 RSD"
   },
   "9vcjxt": {
    "en": "Belgrade",
@@ -1013,9 +1409,17 @@
    "en": "Putevi Srbije · A1 · Subotica–Belgrade",
    "sr": "Putevi Srbije · A1 · Subotica–Beograd"
   },
+  "a2zzes": {
+   "en": "How electricity is settled with the building",
+   "sr": "Kako se struja obračunava sa zgradom"
+  },
   "a3nk56": {
    "en": "A home charger for the buyers of your electric cars: assessment, installation and document templates anywhere in Serbia. Public prices with VAT.",
    "sr": "Kućni punjač za kupce vaših električnih automobila: procena, ugradnja i šabloni papira u celoj Srbiji. Javne cene sa PDV-om."
+  },
+  "a8v8uy": {
+   "en": "About 143.000–182.000 RSD per spot",
+   "sr": "Po mestu oko 143.000–182.000 RSD"
   },
   "aa5j0q": {
    "en": "final price; three-phase, charges an empty car fully overnight; 2-year warranty",
@@ -1024,6 +1428,10 @@
   "ae1ly6": {
    "en": "EV chargers for gated car parks and long-stay parking at airports and stations: charging while the car is parked, a MID meter at every spot and chargers on pedestals.",
    "sr": "Punjači za parkinge sa rampom i dugoročni parking kod aerodroma i stanica: punjenje dok auto stoji, MID brojilo na svakom mestu i punjači na stubovima."
+  },
+  "ae2kst": {
+   "en": "If EDS rejects the request, use the appeal within those 15 days; if the reason can be fixed, for example a missing document, you can also submit the request again. If the decision still doesn’t arrive after the reminder, submit another reminder and keep the receipts for the request and the reminders.",
+   "sr": "Ako EDS odbije zahtev, iskoristi žalbu u tom roku od 15 dana; ako je razlog otklonjiv, na primer nedostaje dokument, zahtev možeš i da podneseš ponovo. Ako rešenje ne stigne ni posle urgencije, predaj novu urgenciju i čuvaj potvrde o predaji zahteva i urgencija."
   },
   "aqqhya": {
    "en": "Estimate the price of chargers for a building, hotel, garage or business by the number of spots and the distance from the distribution board. With VAT; the exact quote comes after the assessment.",
@@ -1057,6 +1465,10 @@
    "en": "Careers at Evolako — 3 open positions",
    "sr": "Karijera u Evolako — 3 otvorene pozicije"
   },
+  "bliq6h": {
+   "en": "A template of the decision on the shared charging line that you fill in with your building’s details. Before the meeting, the draft decision should be reviewed by the building manager.",
+   "sr": "Šablon odluke o zajedničkoj liniji za punjače, koji popunjavate podacima svoje zgrade. Predlog odluke pre sednice treba da proveri upravnik."
+  },
   "busfe3": {
    "en": "Dimitrovgrad toll station",
    "sr": "Naplatna stanica Dimitrovgrad"
@@ -1077,6 +1489,10 @@
    "en": "List of cities →",
    "sr": "Spisak gradova →"
   },
+  "cd5x25": {
+   "en": "Help",
+   "sr": "Pomoć"
+  },
   "co20fm": {
    "en": "EV chargers in a building garage: a 5-step plan",
    "sr": "Punjači u garaži stambene zgrade: plan u 5 koraka"
@@ -1088,6 +1504,18 @@
   "cxmdqw": {
    "en": "The team is based in these two cities. We install all over Serbia, so we’re looking for electricians in other cities too.",
    "sr": "Tim je u ova dva grada. Ugradnje radimo u celoj Srbiji, pa električare tražimo i u drugim gradovima."
+  },
+  "cxrlhj": {
+   "en": "How installation works",
+   "sr": "Kako ide ugradnja"
+  },
+  "d21jum": {
+   "en": "About 15.000–23.000 RSD per prepared space",
+   "sr": "Po pripremljenom mestu oko 15.000–23.000 RSD"
+  },
+  "d6uu78": {
+   "en": "2 more months of subscription free, on top of the standard 2 — 4 months for 0 RSD in total: monthly statement, kit monitoring, priority service, winter check and extended warranty.",
+   "sr": "Još 2 meseca pretplate besplatno, povrh standardna 2 — ukupno 4 meseca za 0 RSD: mesečni obračun, nadzor kompleta, prioritetni servis, zimska provera i produžena garancija."
   },
   "dsy4hc": {
    "en": "Installations are done by licensed electricians, to our standard, with our checklist and installation description. If you are a licensed electrician anywhere in Serbia and would like to work with us, write to us.",
@@ -1108,6 +1536,14 @@
   "e77z2t": {
    "en": "Billing, monitoring and priority service",
    "sr": "Obračun, nadzor i prioritetni servis"
+  },
+  "ecn58z": {
+   "en": "Four spots in a garage, with the distribution board 10–30 m away: about 640.000–842.000 RSD, or about 160.000–211.000 RSD per spot.",
+   "sr": "Četiri mesta u garaži, sa razvodnom tablom udaljenom 10–30 m: oko 640.000–842.000 RSD, odnosno oko 160.000–211.000 RSD po mestu."
+  },
+  "et3q3z": {
+   "en": "Total about 1.048.000–1.302.000 RSD, excluding trenching",
+   "sr": "Ukupno oko 1.048.000–1.302.000 RSD, bez iskopa"
   },
   "ey5f7h": {
    "en": "Putevi Srbije · A3 · Šid–Belgrade",
@@ -1133,6 +1569,10 @@
    "en": "Hrtkovci toll station",
    "sr": "Naplatna stanica Hrtkovci"
   },
+  "fetv7": {
+   "en": "Price-per-spot calculator",
+   "sr": "Kalkulator cene po mestu"
+  },
   "ffdx52": {
    "en": "The project costs the building nothing. Each resident who wants a charger pays for their own spot — 39.000 RSD for a reinforced socket or 104.000 RSD for an 11 kW wallbox, with a MID meter, at the final price — plus a share of the shared line: the sub-panel, the cable route and the as-built documentation. In the ZGRADA kit, a spot with its share of the line costs from 96.000 RSD. The templates for the residents’ assembly are free for everyone.",
    "sr": "Projekat ne košta zgradu ništa. Svaki stanar koji želi punjač plaća svoje mesto — 39.000 RSD za pojačanu utičnicu ili 104.000 RSD za wallbox 11 kW, sa MID brojilom, po konačnoj ceni — i deo zajedničke linije: podtable, trase i dokumentacije o izvedenim radovima. U paketu ZGRADA mesto sa delom linije košta od 96.000 RSD. Šabloni za skupštinu su besplatni za sve."
@@ -1140,6 +1580,10 @@
   "fkd3ke": {
    "en": "WALLBOX — 11 kW smart wallbox",
    "sr": "WALLBOX — smart wallbox 11 kW"
+  },
+  "fox9sa": {
+   "en": "We install the wallbox you already have: next to the distribution board, with up to 2 m of cable, an RCD (FID) and a circuit breaker.",
+   "sr": "Ugrađujemo wallbox koji već imaš: pored razvodne table, do 2 m kabla, sa FID zaštitom i automatskim osiguračem."
   },
   "fq0018": {
    "en": "We agree the date of the on-site assessment by message. It costs 2.990 RSD and is fully credited toward the installation.",
@@ -1153,21 +1597,29 @@
    "en": "Vrnjačka Banja toll station",
    "sr": "Naplatna stanica Vrnjačka Banja"
   },
+  "gaeqe9": {
+   "en": "How they differ and which one suits your garage",
+   "sr": "Po čemu se razlikuju i koji je za tvoju garažu"
+  },
   "ghpp5i": {
    "en": "START — reinforced socket + MID meter",
    "sr": "START — pojačana utičnica + MID brojilo"
+  },
+  "ghrv90": {
+   "en": "Space preparation and shared infrastructure: 1.509.000–2.240.000 RSD",
+   "sr": "Priprema mesta i zajednička infrastruktura: 1.509.000–2.240.000 RSD"
   },
   "gmj9w0": {
    "en": "One such solution is Evolako START, a reinforced socket with a MID meter for charging at 2.3–3.7 kW. The meeting and the arrangement with the manager are run by the association itself; you’ll find free templates of the draft decision and other documents for the meeting here:",
    "sr": "Jedno takvo rešenje je Evolako START, pojačana utičnica sa MID brojilom za punjenje snagom 2,3–3,7 kW. Sednicu i dogovor sa upravnikom vodi sama zajednica, a besplatne šablone predloga odluke i ostalih dokumenata za sednicu naći ćeš ovde:"
   },
+  "gucwcz": {
+   "en": "by car model →",
+   "sr": "po modelu auta →"
+  },
   "h3nr3r": {
    "en": "The examples are for a garage with up to 30 spaces and a distribution board 10–30 m from the garage. The price is per participant: a spot with a MID meter plus their part of the shared line. Prices are final, with no VAT: the sole proprietor is not in the VAT system.",
    "sr": "Primeri važe za garažu do 30 mesta i razvodnu tablu na 10–30 m od garaže. Cena je po učesniku: mesto sa MID brojilom i deo zajedničke linije. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
-  },
-  "1cmqlab": {
-   "en": "The more participants, the smaller each spot’s share of the line. With 10 participants, for example, the shared line in a garage with up to 30 spaces costs about 387.000–805.000 RSD and is split among all ten. To estimate the price for your garage, use the ",
-   "sr": "Kad je učesnika više, deo linije po mestu je manji. Sa 10 učesnika, na primer, zajednička linija u garaži do 30 mesta košta oko 387.000–805.000 RSD i deli se na svih deset. Za svoju garažu izračunajte okvirnu cenu u"
   },
   "hnb9wg": {
    "en": "We work all over Serbia.",
@@ -1181,10 +1633,6 @@
    "en": "Where we work: all of Serbia. For a property anywhere in the country, send us the address and photos of the distribution board, and we’ll arrange the on-site assessment by message.",
    "sr": "Gde radimo: u celoj Srbiji. Za objekat u bilo kom mestu pošaljite adresu i fotografije razvodne table, a procenu na licu mesta dogovaramo u poruci."
   },
-  "25zrsi": {
-   "en": "In a 40-space garage, preparation costs about 18.000–28.000 RSD per space. After move-in, the same work is done in a garage that’s already in use and requires a residents’ assembly decision.",
-   "sr": "U garaži sa 40 mesta priprema košta oko 18.000–28.000 RSD po mestu. Posle useljenja isti posao se radi u garaži koja se već koristi i traži odluku skupštine stambene zajednice."
-  },
   "hxeivl": {
    "en": "After the assessment come the quote with the price for each participant and our technical description of the installation. The templates for the residents’ assembly — a draft decision, the agenda item wording and answers to residents’ questions, plus a step-by-step checklist — are free for everyone, even if we don’t do your installation. The initiator or the building manager fills in the templates. All the templates are here:",
    "sr": "Posle procene stižu ponuda sa cenom za svakog učesnika i naš tehnički opis ugradnje. Šabloni za skupštinu — predlog odluke, tekst tačke dnevnog reda i odgovori na pitanja stanara, uz čeklistu korak po korak — besplatni su za sve, i bez ugradnje kod nas. Šablone popunjava inicijator ili upravnik. Svi šabloni su ovde:"
@@ -1197,6 +1645,10 @@
    "en": "This policy explains what personal data we collect on evolako.rs, in the shop at shop.evolako.rs, in My Evolako (app.evolako.rs) and in the Evolako app, why we collect it, how long we keep it and what rights you have under Serbia's Law on Personal Data Protection (“ZZPL”).",
    "sr": "Ova politika objašnjava koje podatke o ličnosti prikupljamo na sajtu evolako.rs, u prodavnici shop.evolako.rs, u Moj Evolako (app.evolako.rs) i u aplikaciji Evolako, zašto ih prikupljamo, koliko ih čuvamo i koja prava imaš po Zakonu o zaštiti podataka o ličnosti („ZZPL“)."
   },
+  "i2u08": {
+   "en": "Mini 11/22 kW with RFID, 5 m cable",
+   "sr": "Mini 11/22 kW sa RFID čitačem, kabl 5 m"
+  },
   "i2wn3m": {
    "en": "Our voice in legal and formal conversations in Serbian. Fee by agreement.",
    "sr": "Naš glas u pravnim i formalnim razgovorima na srpskom. Honorar po dogovoru."
@@ -1205,13 +1657,21 @@
    "en": "Assembly templates — free for everyone",
    "sr": "Šabloni za skupštinu — besplatni za sve"
   },
+  "iawb6e": {
+   "en": "A company measures the electricity used by a company car with a dedicated MID meter at the charging spot and reimburses the cost from a monthly statement: the kWh used, at the electricity price for the employee’s address. The Ministry of Finance has published no opinion on this reimbursement, so the safest course is to pay it as salary, with income tax and social contributions.",
+   "sr": "Firma meri struju za službeni auto posebnim MID brojilom na mestu za punjenje i trošak vraća po mesečnom obračunu: kWh po ceni struje na adresi zaposlenog. Mišljenja Ministarstva finansija o toj naknadi nema, pa je najsigurnije da je firma isplaćuje kao zaradu, uz porez i doprinose."
+  },
+  "icsd4b": {
+   "en": "about 160.000–211.000 RSD",
+   "sr": "oko 160.000–211.000 RSD"
+  },
   "imimvp": {
    "en": "Who pays for the electricity when a neighbor charges a car from a shared socket, what the Law on Housing and Building Maintenance says and how a building can settle it with a separate meter.",
    "sr": "Ko plaća struju kad komšija puni auto iz zajedničke utičnice, šta kaže Zakon o stanovanju i kako da se zgrada dogovori uz odvojeno brojilo."
   },
-  "n2ufk4": {
-   "en": "Total: about 1.430.000–1.818.000 RSD",
-   "sr": "Ukupno oko 1.430.000–1.818.000 RSD"
+  "iwvsva": {
+   "en": "Electronic invoices via SEF are mandatory between VAT payers and toward the public sector, and they are not issued to individuals. The rest depends on how you rent out the garage:",
+   "sr": "Elektronska faktura preko SEF-a obavezna je između obveznika PDV i prema javnom sektoru, a fizičkim licima se ne izdaje. Ostalo zavisi od toga kako garažu izdajete:"
   },
   "j4j9kh": {
    "en": "Putevi Srbije · A3 · Belgrade–Šid",
@@ -1233,17 +1693,13 @@
    "en": "Each spot costs the same as the kit. Pedestals, the distribution cabinet with load management, the cable route, documentation and the installation check are priced per car park; in the calculator, choose “Open-air car park”. Prices are final, with no VAT: the sole proprietor is not in the VAT system.",
    "sr": "Svako mesto košta kao paket. Stubovi, razvodni orman sa upravljanjem snagom, trasa, dokumentacija i provera instalacije računaju se po parkingu; u kalkulatoru izaberite „Na otvorenom parkingu“. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
   },
-  "1ncp4c1": {
-   "en": "Six spots in an outdoor parking lot, on pedestals, with the distribution board 10–30 m away: about 1.048.000–1.302.000 RSD, excluding excavation and asphalt work.",
-   "sr": "Šest mesta na otvorenom parkingu, na stubićima, sa razvodnom tablom udaljenom 10–30 m: oko 1.048.000–1.302.000 RSD, bez iskopa i asfalta."
+  "jl7ciz": {
+   "en": "Total: about 1.164.000–1.516.000 RSD",
+   "sr": "Ukupno oko 1.164.000–1.516.000 RSD"
   },
   "jlbgsz": {
    "en": "Moving out, or a new user taking over? We transfer the kit and switch the billing: 72 h in Belgrade, Novi Sad and Vojvodina; elsewhere we agree the date by message.",
    "sr": "Selidba ili novi korisnik? Prenos kompleta i prevezivanje obračuna: 72 h u Beogradu, Novom Sadu i Vojvodini, a u ostalim mestima termin dogovaramo u poruci."
-  },
-  "1hpphyp": {
-   "en": "Shared infrastructure with pedestals: 424.000–678.000 RSD",
-   "sr": "Zajednička infrastruktura sa stubovima: 424.000–678.000 RSD"
   },
   "jyxfil": {
    "en": "A home charger for the buyers of your electric cars: assessment, installation and document templates anywhere in Serbia. Public, final prices.",
@@ -1257,13 +1713,9 @@
    "en": "Orion eMobility · On the E-70 motorway between Adaševci and Kuzmin, Adaševci",
    "sr": "Orion eMobility · Na Autoputu E-70 na relaciji Adaševci-Kuzmin, Adaševci"
   },
-  "12y8eu6": {
-   "en": "Reinforced socket: 96.000–120.000 RSD per participant",
-   "sr": "Pojačana utičnica: 96.000–120.000 RSD po učesniku"
-  },
-  "1qbhvs7": {
-   "en": "Total: about 2.549.000–3.280.000 RSD",
-   "sr": "Ukupno oko 2.549.000–3.280.000 RSD"
+  "kl9zbn": {
+   "en": "While the transitional rule applies, going from 11.04 to 17.25 kW does not raise the billed power on your bill. On December 24, 2026, AERS extended this rule until December 31, 2028.",
+   "sr": "Prelazak sa 11,04 na 17,25 kW, dok važi prelazno pravilo, ne podiže obračunsku snagu na računu. AERS je 24. decembra 2026. produžio ovo pravilo do 31. decembra 2028."
   },
   "l3oxce": {
    "en": "Total: 39.000 RSD",
@@ -1277,25 +1729,53 @@
    "en": "a spot with an 11 kW wallbox, final price",
    "sr": "mesto sa wallboxom 11 kW, konačna cena"
   },
-  "12pcy32": {
-   "en": "Total about 990.000–1.335.000 RSD, excluding trenching",
-   "sr": "Ukupno oko 990.000–1.335.000 RSD, bez iskopa"
+  "lhv7ym": {
+   "en": "Our shop has home chargers from 69.900 RSD, portable chargers and cables. Delivery across Serbia is free, and you can add installation to your order.",
+   "sr": "U prodavnici su kućni punjači od 69.900 RSD, prenosni punjači i kablovi. Dostava po Srbiji je besplatna, a ugradnju možeš dodati uz porudžbinu."
+  },
+  "lwk63q": {
+   "en": "Operating leases are not mentioned in the published information about the program. Whether the subsidy also applies to them and whether it would affect the monthly price, ask the leasing company and the Ministry of Environmental Protection, which runs the program.",
+   "sr": "Operativni lizing se u objavljenim informacijama o programu ne pominje. Da li subvencija važi i za njega i da li bi se odrazila na mesečnu cenu, pitajte lizing kuću i Ministarstvo zaštite životne sredine, koje sprovodi program."
   },
   "lx4dir": {
    "en": "Each spot costs the same as a kit. Shared infrastructure — a sub-panel with load management, the cable route, boxes, as-built documentation and an installation check — is priced per property. Prices are final, with no VAT: the sole proprietor is not in the VAT system.",
    "sr": "Svako mesto košta kao paket. Zajednička infrastruktura — podtabla sa upravljanjem snagom, trasa, kutije, dokumentacija o izvedenim radovima i provera instalacije — računa se po objektu. Cene su konačne, bez PDV-a: preduzetnik nije u sistemu PDV-a."
   },
+  "lyeqsv": {
+   "en": "We haven’t found a published opinion from the Ministry of Finance on reimbursing electricity for a company car charged at an employee’s home. The Personal Income Tax Law does not list such a reimbursement among non-taxable receipts (Art. 18), so before the first payment the safest course is to settle the following:",
+   "sr": "Nismo našli objavljeno mišljenje Ministarstva finansija o naknadi troška struje za službeni auto koji se puni kod zaposlenog. Zakon o porezu na dohodak građana takvu naknadu ne navodi među neoporezivim primanjima (čl. 18), pa je pre prve isplate najsigurnije urediti ovo:"
+  },
   "lzgm5m": {
    "en": "Iocharger 22 kW set to 11 kW, with 4G, RFID cards and a display, with basic installation next to the distribution board: 115.000 RSD with a Type 2 socket, 127.000 RSD with a 5 m cable. MID meter +10.000 RSD. All prices with VAT.",
    "sr": "Iocharger 22 kW podešen na 11 kW, sa 4G vezom, RFID karticama i ekranom, sa osnovnom ugradnjom pored razvodne table: 115.000 RSD sa Type 2 utičnicom, 127.000 RSD sa kablom 5 m. MID brojilo +10.000 RSD. Sve sa PDV-om."
   },
-  "3jv6a5": {
-   "en": "about 15.000–23.000 RSD",
-   "sr": "oko 15.000–23.000 RSD"
+  "m1e3h8": {
+   "en": "Garages and parking lots",
+   "sr": "Garaže i parkinzi"
+  },
+  "m1ktt5": {
+   "en": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · Reg. no. 68853834 · Tax ID 116047038",
+   "sr": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · MB 68853834 · PIB 116047038"
+  },
+  "me9i3o": {
+   "en": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · Reg. no. 68853834 · Tax ID 116047038 · hello@evolako.com",
+   "sr": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · MB 68853834 · PIB 116047038 · hello@evolako.com"
+  },
+  "mjjj3a": {
+   "en": "Assembly templates and billing by the MID meter",
+   "sr": "Šabloni za skupštinu i obračun po MID brojilu"
+  },
+  "mlauzb": {
+   "en": "11 kW wallbox: 142.000–185.000 RSD",
+   "sr": "Wallbox 11 kW: 142.000–185.000 RSD"
   },
   "mssd5o": {
    "en": "Koševi toll station",
    "sr": "Naplatna stanica Koševi"
+  },
+  "n2ufk4": {
+   "en": "Total: about 1.430.000–1.818.000 RSD",
+   "sr": "Ukupno oko 1.430.000–1.818.000 RSD"
   },
   "n4pkva": {
    "en": "e.g. Kamenica, municipality of Niš",
@@ -1305,9 +1785,25 @@
    "en": "Paid per installation at market rates, paid site visits for assessments, and we supply the materials. Belgrade or Novi Sad. Apply through the form.",
    "sr": "Plaćanje po ugradnji, po tržišnim cenama, plaćen izlazak na procenu, materijal obezbeđujemo mi. Beograd ili Novi Sad. Prijavi se preko forme."
   },
+  "nutnl1": {
+   "en": "Apartment buildings",
+   "sr": "Stambene zgrade"
+  },
+  "o657v0": {
+   "en": "What do you need?",
+   "sr": "Šta ti treba?"
+  },
+  "oed8al": {
+   "en": "Help choosing a charger",
+   "sr": "Pomoć pri izboru punjača"
+  },
   "ol0n2c": {
    "en": "Anyone who joins later pays only for their own spot and the connection to the existing line, and it costs the building nothing. A monthly statement per spot, a reply within 48 hours, priority service and an annual check of the installation and equipment are part of the subscription at 990 RSD per month per spot (final price). The subscription is 0 RSD for the first 2 months; it’s optional, has no contract lock-in and applies only to spots with a charger.",
    "sr": "Ko se priključi kasnije, snosi samo cenu svog mesta i priključenja na postojeću liniju, a zgradu to ne košta ništa. Mesečni obračun po mestu, odgovor u roku od 48h, prioritetni servis i godišnja provera instalacije i opreme deo su pretplate od 990 RSD mesečno po mestu (konačna cena). Prva 2 meseca pretplata je 0 RSD; opciona je, bez ugovorne obaveze i računa se samo za mesta sa punjačem."
+  },
+  "on2faf": {
+   "en": "Home chargers",
+   "sr": "Kućni punjači"
   },
   "otf0tw": {
    "en": "With a referral code you get 2 more months of subscription free — 4 months for 0 RSD in total. Check your garage in half a minute and leave your contact.",
@@ -1316,6 +1812,10 @@
   "owyml3": {
    "en": "final price, optional; first 2 months 0 RSD, no contract lock-in",
    "sr": "konačna cena, opciono; prva 2 meseca 0 RSD, bez ugovorne obaveze"
+  },
+  "p1wot8": {
+   "en": "The Ministry of Finance has published no opinion on reimbursing electricity for a company car, so the safest course is to pay it as salary, with 10% income tax and social contributions. We provide the data: a monthly per-spot statement with kWh and the amount at that address’s electricity rate.",
+   "sr": "Mišljenja Ministarstva finansija o naknadi troška struje za službeni auto nema, pa je najsigurnije isplaćivati je kao zaradu, uz porez od 10% i doprinose. Mi dajemo podatke: mesečni obračun po mestu sa kWh i iznosom po ceni struje na toj adresi."
   },
   "p424ug": {
    "en": "e.g. Čačak or Futog",
@@ -1337,10 +1837,6 @@
    "en": "How much an ordinary socket charges, why long charging heats up old contacts and when you need a dedicated line with a reinforced socket or a wallbox.",
    "sr": "Koliko puni obična utičnica, zašto dugo punjenje greje stare kontakte i kada ti treba namenska linija sa pojačanom utičnicom ili wallbox."
   },
-  "1ps1g08": {
-   "en": "Space preparation and shared infrastructure: 748.000–1.100.000 RSD",
-   "sr": "Priprema mesta i zajednička infrastruktura: 748.000–1.100.000 RSD"
-  },
   "phwvq3": {
    "en": "Kruševac West toll station",
    "sr": "Naplatna stanica Kruševac zapad"
@@ -1348,10 +1844,6 @@
   "pttt79": {
    "en": "A charger with a MID meter where the company car spends the night — at the employee’s home or in the company car park, anywhere in Serbia. An on-site assessment costs 2.990 RSD with VAT and is credited toward the installation; we reply within 48 hours.",
    "sr": "Punjač sa MID brojilom na mestu gde službeni auto stoji noću — kod zaposlenog ili na parkingu firme, u celoj Srbiji. Procena na licu mesta košta 2.990 RSD sa PDV-om i uračunava se u cenu ugradnje; javljamo se u roku od 48h."
-  },
-  "m1ktt5": {
-   "en": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · Reg. no. 68853834 · Tax ID 116047038",
-   "sr": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · MB 68853834 · PIB 116047038"
   },
   "qdjylr": {
    "en": "A guest arrives in the evening and has a full battery by morning: an 11 kW wallbox with a MID meter at every spot, at public prices with VAT.",
@@ -1361,17 +1853,17 @@
    "en": "Subotica toll station",
    "sr": "Naplatna stanica Subotica"
   },
+  "qm96l2": {
+   "en": "AERS: transitional billed-power rule extended until December 31, 2028 (December 24, 2026)",
+   "sr": "AERS: prelazno pravilo za obračunsku snagu produženo do 31. decembra 2028. (24. decembra 2026.)"
+  },
   "qt2ga3": {
    "en": "EV chargers for hotels, garages, new builds, apartment buildings and businesses: a MID meter at every spot, power management and monthly billing. Public prices with VAT.",
    "sr": "Punjači za hotele, garaže, novogradnju, stambene zgrade i firme: MID brojilo na svakom mestu, upravljanje snagom i mesečni obračun. Javne cene sa PDV-om."
   },
-  "1q85ns2": {
-   "en": "Total: about 219.000–242.000 RSD",
-   "sr": "Ukupno oko 219.000–242.000 RSD"
-  },
-  "13hbc2p": {
-   "en": "about 18.000–28.000 RSD",
-   "sr": "oko 18.000–28.000 RSD"
+  "qvk4tk": {
+   "en": "IOCAH20 with Type 2 socket",
+   "sr": "IOCAH20 sa Type 2 utičnicom"
   },
   "r50nl6": {
    "en": "Prices are final and include basic installation; document templates are free for everyone. You know the full price, extras included, before any work starts.",
@@ -1385,6 +1877,10 @@
    "en": "The price of a spot is the kit price: 39.000 RSD for a reinforced socket or 104.000 RSD for an 11 kW wallbox, both with a MID meter; prices are final. Basic installation next to the distribution board is included: up to 2 m of cable, RCD protection and a breaker.",
    "sr": "Cena mesta je cena paketa: 39.000 RSD za pojačanu utičnicu ili 104.000 RSD za wallbox 11 kW, oba sa MID brojilom; cene su konačne. Uključena je osnovna ugradnja pored razvodne table: do 2 m kabla, FID zaštita i automat."
   },
+  "rdlm4e": {
+   "en": "Every month your EPS bill also includes billed power — an amount per kW, on top of the electricity you use. Until December 31, 2028, a transitional rule applies to three-phase households with approved power above 11.04 kW and up to 17.25 kW. They are billed for 11.04 kW, and in a month with consumption up to 350 kWh, for 6.90 kW.",
+   "sr": "Svakog meseca na računu EPS-a plaćaš i obračunsku snagu — iznos po kW, pored same potrošnje. Do 31. decembra 2028. važi prelazno pravilo za trofazna domaćinstva sa odobrenom snagom iznad 11,04, a najviše 17,25 kW. Njima se obračunava 11,04 kW, a u mesecu sa potrošnjom do 350 kWh — 6,90 kW."
+  },
   "rsm0io": {
    "en": "From the first resident sign-ups to charging in the garage: a power assessment, templates and the assembly decision, installation and billing by MID meter. The project costs the building nothing.",
    "sr": "Od prvih prijava stanara do punjenja u garaži: procena snage, šabloni i odluka skupštine, ugradnja i obračun po MID brojilu. Zgradu projekat ne košta ništa."
@@ -1397,13 +1893,9 @@
    "en": "How to increase your approved power with EDS: when you need it, which documents, what you pay once and what monthly, how long it takes and what if EDS is late.",
    "sr": "Kako se povećava odobrena snaga kod EDS-a: kada ti treba, koja dokumenta, šta plaćaš jednokratno, a šta mesečno, koliko traje i šta ako EDS kasni."
   },
-  "17ziwrb": {
-   "en": "The website evolako.rs is run by the sole proprietor ANDREI SMEKHOV PR NOVI SAD, Katolička porta 6/3, 21000 Novi Sad, Serbia, registration number 68853834, tax ID 116047038, trading as Evolako (“Evolako”). By using the website you accept these terms.",
-   "sr": "Sajt evolako.rs vodi preduzetnik ANDREI SMEKHOV PR NOVI SAD, Katolička porta 6/3, 21000 Novi Sad, matični broj 68853834, PIB 116047038, koji posluje pod oznakom Evolako („Evolako“). Korišćenjem sajta prihvataš ove uslove."
-  },
-  "et3q3z": {
-   "en": "Total about 1.048.000–1.302.000 RSD, excluding trenching",
-   "sr": "Ukupno oko 1.048.000–1.302.000 RSD, bez iskopa"
+  "rwo48e": {
+   "en": "During the on-site assessment we check your approved power, distribution board and cable route, and tell you whether you need an increase at all. The assessment costs 2.990 RSD and counts toward the installation price. We set the wallbox current to match the power you already have; dynamic load management comes with WALLBOX PREMIUM with the PowerBoost meter.",
+   "sr": "Na proceni na licu mesta proveravamo odobrenu snagu, razvodnu tablu i put kabla i kažemo da li ti povećanje uopšte treba. Procena košta 2.990 RSD i uračunava se u cenu ugradnje. Struju wallboxa podešavamo prema snazi koju već imaš; dinamičko upravljanje ima WALLBOX PREMIUM sa PowerBoost brojilom."
   },
   "s3lml3": {
    "en": "Write to us — you get a technical description of the installation. The assembly templates — a draft decision, the agenda item and answers to residents’ questions — are free for everyone. The solution costs the building nothing.",
@@ -1412,10 +1904,6 @@
   "s4wngf": {
    "en": "All over Serbia. We speak Serbian, Russian and English.",
    "sr": "U celoj Srbiji. Govorimo srpski, ruski i engleski."
-  },
-  "1ueoxb2": {
-   "en": "Total: about 1.050.000–1.230.000 RSD",
-   "sr": "Ukupno oko 1.050.000–1.230.000 RSD"
   },
   "scbh5v": {
    "en": "The car: the equipment works with every EV and plug-in hybrid (Type 2 standard) — you change the car, not the kit. Moving: with a subscription we transfer the kit to the new address, or hand it over to the next user of your garage — handover and re-linking of the billing: 72 h in Belgrade, Novi Sad and Vojvodina; elsewhere we agree the date by message.",
@@ -1433,25 +1921,57 @@
    "en": "Iocharger 11 kW smart wallbox (OCPP, Type 2, 5 m cable) with basic installation next to the distribution board (up to 2 m of cable, RCD protection and a circuit breaker): 94.000 RSD; 104.000 RSD with a MID meter for billing. Document templates are free for everyone. Prices are final.",
    "sr": "Iocharger 11 kW smart wallbox (OCPP, Type 2, kabl 5 m) sa osnovnom ugradnjom pored razvodne table (do 2 m kabla, FID zaštita i automat): 94.000 RSD; 104.000 RSD uz MID brojilo za obračun. Šabloni papira su besplatni za sve. Cene su konačne."
   },
-  "1gwqq7l": {
-   "en": "About 99.000–134.000 RSD per spot",
-   "sr": "Po mestu oko 99.000–134.000 RSD"
+  "sv4g4w": {
+   "en": "Delivery from mid-January",
+   "sr": "Isporuka od sredine januara"
+  },
+  "svqhim": {
+   "en": "A MID meter for your charger",
+   "sr": "MID brojilo za punjač"
+  },
+  "svx15h": {
+   "en": "Shared infrastructure in the parking lot, distribution board 10–30 m away: 218.000–398.000 RSD",
+   "sr": "Zajednička infrastruktura na parkingu, razvodna tabla na 10–30 m: 218.000–398.000 RSD"
+  },
+  "t5ibhp": {
+   "en": "Home and portable chargers, cables and accessories. You can add installation to your order — from 24.000 RSD.",
+   "sr": "Kućni i prenosni punjači, kablovi i oprema. Ugradnju možeš dodati uz porudžbinu — od 24.000 RSD."
   },
   "t5o3nq": {
    "en": "11 kW chargers for hotels and apartments: guests charge overnight, and a MID meter at every spot measures consumption. Final prices and an on-site assessment.",
    "sr": "Punjači 11 kW za hotele i apartmane: gost puni auto preko noći, a MID brojilo na svakom mestu meri potrošnju. Konačne cene i procena na objektu."
   },
-  "1wisiol": {
-   "en": "about 143.000–182.000 RSD",
-   "sr": "oko 143.000–182.000 RSD"
+  "tfzddu": {
+   "en": "Belgrade, Novi Sad, Niš and all of Serbia",
+   "sr": "Beograd, Novi Sad, Niš i cela Srbija"
+  },
+  "tm2syy": {
+   "en": "DC chargers for businesses",
+   "sr": "DC punjači za firme"
   },
   "trepuo": {
    "en": "Openly, final prices with basic installation next to the distribution board: START (reinforced socket + MID meter) — 39.000 RSD; WALLBOX 11 kW — from 94.000 RSD (with a MID meter 104.000); Wallbox Plus with 4G — from 115.000 RSD; Wallbox Premium — 155.000 RSD; installation of your own charger — from 24.000 RSD; the ZGRADA kit for 2–6 spots — from 96.000 RSD per spot. RCD protection, a breaker and document templates are included in every price. A MID meter comes with START and ZGRADA and is optional with WALLBOX (+10.000); with installation only, the charger is yours. Full breakdowns are on the Kits & pricing page. Cable to your spot, trunking, a wall passage or a new board are priced separately, at the assessment, before any work starts.",
    "sr": "Otvoreno, konačne cene sa osnovnom ugradnjom pored razvodne table: START (pojačana utičnica + MID brojilo) — 39.000 RSD; WALLBOX 11 kW — od 94.000 RSD (sa MID brojilom 104.000); Wallbox Plus sa 4G vezom — od 115.000 RSD; Wallbox Premium — 155.000 RSD; samo ugradnja tvog punjača — od 24.000 RSD; paket ZGRADA za 2–6 mesta — od 96.000 RSD po mestu. U svaku cenu su uključeni FID zaštita, automat i šabloni papira. MID brojilo je u START i ZGRADA, uz WALLBOX po izboru (+10.000); kod samo ugradnje punjač je tvoj. Detaljni sastavi — na stranici Paketi i cene. Kabl do tvog mesta, kanalice, prolaz kroz zid ili nova tabla — posebno, po proceni, pre početka radova."
   },
-  "12cr31s": {
-   "en": "About 160.000–211.000 RSD per spot",
-   "sr": "Po mestu oko 160.000–211.000 RSD"
+  "tup9pu": {
+   "en": "Reinforced socket: 96.000–151.000 RSD",
+   "sr": "Pojačana utičnica: 96.000–151.000 RSD"
+  },
+  "tupuiv": {
+   "en": "Where inquiries come from: visits are also counted by our own counter, which turns the IP address and browser into a mark that lasts one day and does not store the IP address itself. When you send a form, we use that mark to add to your inquiry which site or link you came from (for example ChatGPT, Google or BlokVolt) and which page you landed on. Nothing is stored in your browser for this.",
+   "sr": "Odakle dolaze upiti: posete broji i naš brojač, koji od IP adrese i pregledača pravi oznaku što važi samo jedan dan, a samu IP adresu ne čuva. Kad pošalješ formu, po toj oznaci uz upit upisujemo sa kog sajta ili linka si došao (na primer ChatGPT, Google ili BlokVolt) i na koju stranicu. Za to se ništa ne čuva u tvom pregledaču."
+  },
+  "u7prvu": {
+   "en": "Guests charge overnight, cost tracked per spot",
+   "sr": "Gosti pune preko noći, trošak po mestu"
+  },
+  "u7vqoy": {
+   "en": "Businesses and company cars",
+   "sr": "Firme i službena vozila"
+  },
+  "udt53t": {
+   "en": "Whole project, 10 sockets: 960.000–1.200.000 RSD",
+   "sr": "Ceo projekat, 10 utičnica: 960.000–1.200.000 RSD"
   },
   "umu582": {
    "en": "Chargers in an apartment building's garage at no cost to the building: templates for the assembly, a MID meter at every spot, electricity with no markup. From 96.000 RSD per spot.",
@@ -1477,6 +1997,10 @@
    "en": "final price; 2.3–3.7 kW, for regular users with their own cable",
    "sr": "konačna cena; 2,3–3,7 kW, za redovne korisnike sa svojim kablom"
   },
+  "v9p9lm": {
+   "en": "DC chargers and larger orders",
+   "sr": "DC punjači i veće količine"
+  },
   "vlrhcz": {
    "en": "One day. Assessment: 72 h in Belgrade, Novi Sad and Vojvodina; elsewhere we agree the date by message. Document templates are free for everyone.",
    "sr": "Jedan dan. Procena: 72 h u Beogradu, Novom Sadu i Vojvodini, a u ostalim mestima termin dogovaramo u poruci. Šabloni papira su besplatni za sve."
@@ -1489,17 +2013,13 @@
    "en": "ZGRADA — shared infrastructure for 2–6 spots",
    "sr": "ZGRADA — zajednička infrastruktura za 2–6 mesta"
   },
-  "1txb1ni": {
-   "en": "An example from the calculator: a garage with 10 chargers at 11 kW and the distribution board 30–60 m away costs about 1.430.000–1.818.000 RSD. With another 20 spaces prepared for later, the price is about 1.794.000–2.153.000 RSD.",
-   "sr": "Primer iz kalkulatora: garaža sa 10 punjača od 11 kW i razvodnom tablom udaljenom 30–60 m košta oko 1.430.000–1.818.000 RSD. Uz još 20 mesta pripremljenih za kasnije, cena je oko 1.794.000–2.153.000 RSD."
+  "vzsxea": {
+   "en": "Conduit and a junction box at every spot while the building goes up",
+   "sr": "Trasa i kutija kod svakog mesta dok se zgrada gradi"
   },
-  "yaa576": {
-   "en": "Reinforced socket: 96.000–120.000 RSD",
-   "sr": "Pojačana utičnica: 96.000–120.000 RSD"
-  },
-  "1ppny1": {
-   "en": "A new-build garage ready for chargers: a cable route and a box at every spot, plus power management. For 40 spots, about 18.000–28.000 RSD per prepared spot.",
-   "sr": "Garaža u novogradnji spremna za punjače: trasa i kutija kod svakog mesta i upravljanje snagom. Za 40 mesta oko 18.000–28.000 RSD po pripremljenom mestu."
+  "w67iq0": {
+   "en": "outside the VAT system no VAT is charged, but the electricity you collect counts toward turnover: you must register for VAT once turnover over the previous 12 months exceeds 8.000.000 dinars;",
+   "sr": "van sistema PDV-a PDV se ne obračunava, ali naplaćena struja ulazi u promet: obaveza evidentiranja za PDV nastaje kad promet u prethodnih 12 meseci pređe 8.000.000 dinara;"
   },
   "wtm3rj": {
    "en": "Installation only — installing your charger",
@@ -1517,9 +2037,9 @@
    "en": "For charging at home, 11 kW is enough: a 22 kW charger needs 32 A per phase, more than an apartment has, and most cars take 11 kW at most.",
    "sr": "Za punjenje kod kuće dovoljno je 11 kW: punjač od 22 kW traži 32 A po fazi, više nego što stan ima, a većina auta prima najviše 11 kW."
   },
-  "me9i3o": {
-   "en": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · Reg. no. 68853834 · Tax ID 116047038 · hello@evolako.com",
-   "sr": "ANDREI SMEKHOV PR NOVI SAD · Katolička porta 6/3, 21000 Novi Sad · MB 68853834 · PIB 116047038 · hello@evolako.com"
+  "xcisxy": {
+   "en": "If you’d rather not pay the reimbursement as salary, charge the company car in the company parking lot, where the company pays for the electricity itself, so there is no reimbursement to the employee. Metering and power in the parking lot are covered in the guide on ",
+   "sr": "Ako ne želite da naknadu isplaćujete kao zaradu, službeni auto punite na parkingu firme, gde struju plaća sama firma, pa naknade zaposlenom nema. Merenje i snaga na parkingu opisani su u vodiču o"
   },
   "xe2yvj": {
    "en": "Newsletter",
@@ -1537,6 +2057,10 @@
    "en": "Essent (NL) · Charger, Belgrade",
    "sr": "Essent (NL) · Punjač, Beograd"
   },
+  "xmf8ve": {
+   "en": "We update this policy as needed; the current version is always on this page. Effective from: 26.12.2026.",
+   "sr": "Politiku ažuriramo po potrebi; važeća verzija je uvek na ovoj stranici. Važi od: 26.12.2026."
+  },
   "xpkql7": {
    "en": "© 2026 Evolako · We work all over Serbia · We speak Serbian, Russian and English",
    "sr": "© 2026 Evolako · Radimo u celoj Srbiji · Govorimo srpski, ruski i engleski"
@@ -1545,9 +2069,29 @@
    "en": "All over Serbia. The team is based in Belgrade and Novi Sad.",
    "sr": "U celoj Srbiji. Tim je u Beogradu i Novom Sadu."
   },
+  "xzlywz": {
+   "en": "Data for your books",
+   "sr": "Podaci za knjigovodstvo"
+  },
+  "y3fo5": {
+   "en": "What you need and what it costs",
+   "sr": "Šta ti treba i koliko košta"
+  },
+  "yaa576": {
+   "en": "Reinforced socket: 96.000–120.000 RSD",
+   "sr": "Pojačana utičnica: 96.000–120.000 RSD"
+  },
   "ygyty1": {
    "en": "Evolako works all over Serbia. Leave your contact and send photos of your distribution board and the spot for the charger — the estimate from photos is free.",
    "sr": "Evolako radi u celoj Srbiji. Ostavi kontakt i pošalji fotografije razvodne table i mesta za punjač — predprocena po fotografijama je besplatna."
+  },
+  "yi3hm4": {
+   "en": "Shared infrastructure with pedestals: 600.000–945.000 RSD",
+   "sr": "Zajednička infrastruktura sa stubovima: 600.000–945.000 RSD"
+  },
+  "yl4wz1": {
+   "en": "The PDF is a document for your accounting records, and the CSV imports into accounting software. The Ministry of Finance has published no opinion on this reimbursement, so the safest course is to pay it as salary, with income tax and social contributions.",
+   "sr": "PDF je dokument za knjigovodstvo, a CSV se uvozi u knjigovodstveni program. Mišljenja Ministarstva finansija o ovoj naknadi nema, pa je najsigurnije isplaćivati je kao zaradu, uz porez i doprinose."
   },
   "ymm3xi": {
    "en": "Public EV chargers in Serbia on one map: fast DC and AC, network prices with date and source. Plus what charging at home costs, overnight.",
@@ -1560,6 +2104,10 @@
   "ys1cdd": {
    "en": "A reinforced socket on a dedicated line, RCD protection (Type A + DC), a certified MID meter and basic installation next to the distribution board (up to 2 m of cable); document templates included. Cable to a spot farther away and any other work — quoted at the assessment, before work starts. All prices with VAT.",
    "sr": "Pojačana utičnica na namenskoj liniji, FID zaštita (tip A + DC), sertifikovano MID brojilo i osnovna ugradnja pored razvodne table (do 2 m kabla); šabloni papira su uz to. Kabl do udaljenijeg mesta i ostali radovi — po proceni, pre početka radova. Sve sa PDV-om."
+  },
+  "ysxaa0": {
+   "en": "Shop for businesses",
+   "sr": "Prodavnica za firme"
   },
   "yzqj2k": {
    "en": "Building sign-up sent",
@@ -1577,10 +2125,6 @@
    "en": "Legal counsel for partnerships and contracts — Evolako",
    "sr": "Pravnik za saradnju i ugovore — Evolako"
   },
-  "1d42gjx": {
-   "en": "If, along with the 10 chargers, another 20 spaces in the garage are prepared for later with a cable route and junction box, the price is about 1.794.000–2.153.000 RSD. A charger can later go in at any of those 20 spaces as a basic installation, at the kit price.",
-   "sr": "Ako se uz 10 punjača u garaži pripremi još 20 mesta za kasnije, sa trasom i kutijom, cena je oko 1.794.000–2.153.000 RSD. Na svako od tih 20 mesta punjač se kasnije postavlja osnovnom ugradnjom, po ceni paketa."
-  },
   "zs762h": {
    "en": "Who pays for the electricity, what the building assembly decides, what it costs and what the subscription covers — straight answers to 28 questions about charging an electric car at home in an apartment building.",
    "sr": "Ko plaća struju, šta kaže skupština, koliko košta i šta pokriva pretplata — otvoreni odgovori na 28 pitanja o kućnom punjenju električnog auta u zgradi."
@@ -1589,553 +2133,13 @@
    "en": "Use and shorten them freely. The figures are as of 29.10.2026.",
    "sr": "Slobodno ih koristite i skraćujte. Brojke važe na dan 29.10.2026."
   },
-  "d6uu78": {
-   "en": "2 more months of subscription free, on top of the standard 2 — 4 months for 0 RSD in total: monthly statement, kit monitoring, priority service, winter check and extended warranty.",
-   "sr": "Još 2 meseca pretplate besplatno, povrh standardna 2 — ukupno 4 meseca za 0 RSD: mesečni obračun, nadzor kompleta, prioritetni servis, zimska provera i produžena garancija."
-  },
-  "2e1alk": {
-   "en": "Chargers by car model",
-   "sr": "Punjač po modelu auta"
-  },
-  "1gi8cpx": {
-   "en": "Installation only",
-   "sr": "Samo ugradnja punjača"
-  },
-  "1juc61z": {
-   "en": "If you already have a charger:",
-   "sr": "Ako punjač već imaš:"
-  },
   "zuabmj": {
    "en": "installation only →",
    "sr": "samo ugradnja →"
   },
-  "3tty4m": {
-   "en": "A charger to match your car:",
-   "sr": "Punjač prema autu:"
-  },
-  "gucwcz": {
-   "en": "by car model →",
-   "sr": "po modelu auta →"
-  },
-  "1ojxlqe": {
-   "en": "Shop",
-   "sr": "Prodavnica"
-  },
-  "1589akj": {
-   "en": "Open the shop",
-   "sr": "Otvori prodavnicu"
-  },
-  "1x3k52u": {
-   "en": "990 RSD a month, first 2 months 0 RSD",
-   "sr": "990 RSD mesečno, prva 2 meseca 0 RSD"
-  },
-  "1tohz5m": {
-   "en": "Car dealerships",
-   "sr": "Auto saloni"
-  },
-  "tfzddu": {
-   "en": "Belgrade, Novi Sad, Niš and all of Serbia",
-   "sr": "Beograd, Novi Sad, Niš i cela Srbija"
-  },
-  "1tfea0l": {
-   "en": "Pick a model and a courier brings it to your door. Delivery across Serbia is free.",
-   "sr": "Biraš model, a kurir ga donosi na tvoju adresu. Dostava po Srbiji je besplatna."
-  },
-  "1smbiz9": {
-   "en": "The full range",
-   "sr": "Cela ponuda"
-  },
-  "1fwcgwr": {
-   "en": "Prices, your building, electricity and safety",
-   "sr": "Cene, zgrada, struja i bezbednost"
-  },
-  "v9p9lm": {
-   "en": "DC chargers and larger orders",
-   "sr": "DC punjači i veće količine"
-  },
-  "tm2syy": {
-   "en": "DC chargers for businesses",
-   "sr": "DC punjači za firme"
-  },
-  "5fs8ip": {
-   "en": "Businesses and venues",
-   "sr": "Firme i objekti"
-  },
-  "u7vqoy": {
-   "en": "Businesses and company cars",
-   "sr": "Firme i službena vozila"
-  },
-  "m1e3h8": {
-   "en": "Garages and parking lots",
-   "sr": "Garaže i parkinzi"
-  },
-  "u7prvu": {
-   "en": "Guests charge overnight, cost tracked per spot",
-   "sr": "Gosti pune preko noći, trošak po mestu"
-  },
-  "1s9puk6": {
-   "en": "Hotels and vacation rentals",
-   "sr": "Hoteli i apartmani"
-  },
-  "qvk4tk": {
-   "en": "IOCAH20 with Type 2 socket",
-   "sr": "IOCAH20 sa Type 2 utičnicom"
-  },
-  "8f9ktz": {
-   "en": "IOCAH20 with 5 m cable",
-   "sr": "IOCAH20 sa kablom 5 m"
-  },
-  "1xpypf3": {
-   "en": "Have a charger?",
-   "sr": "Imaš punjač?"
-  },
-  "1rk3dj": {
-   "en": "Have a charger? Installation from 24.000 RSD",
-   "sr": "Imaš punjač? Ugradnja od 24.000 RSD"
-  },
-  "sv4g4w": {
-   "en": "Delivery from mid-January",
-   "sr": "Isporuka od sredine januara"
-  },
-  "1a5fu18": {
-   "en": "Public chargers in Serbia, with prices",
-   "sr": "Javni punjači u Srbiji, sa cenama"
-  },
-  "1d15sbe": {
-   "en": "Cables and accessories",
-   "sr": "Kablovi i oprema"
-  },
-  "cxrlhj": {
-   "en": "How installation works",
-   "sr": "Kako ide ugradnja"
-  },
-  "a2zzes": {
-   "en": "How electricity is settled with the building",
-   "sr": "Kako se struja obračunava sa zgradom"
-  },
-  "fetv7": {
-   "en": "Price-per-spot calculator",
-   "sr": "Kalkulator cene po mestu"
-  },
-  "125dc7l": {
-   "en": "How much power you really need",
-   "sr": "Koliko snage ti zaista treba"
-  },
-  "1fvbmj9": {
-   "en": "The kit works without a subscription, and there is no contract. With the subscription you get:",
-   "sr": "Komplet radi i bez pretplate, a ugovorne obaveze nema. Sa pretplatom dobijaš:"
-  },
-  "t5ibhp": {
-   "en": "Home and portable chargers, cables and accessories. You can add installation to your order — from 24.000 RSD.",
-   "sr": "Kućni i prenosni punjači, kablovi i oprema. Ugradnju možeš dodati uz porudžbinu — od 24.000 RSD."
-  },
-  "1563iob": {
-   "en": "A home charger with installation, or just the charger from our shop. A MID meter and an exact monthly bill — fully legal, and up to 10× cheaper than public charging.",
-   "sr": "Kućni punjač sa ugradnjom ili samo punjač iz prodavnice. MID brojilo i mesečni obračun do dinara — legalno i do 10× jeftinije od javnog punjenja."
-  },
-  "on2faf": {
-   "en": "Home chargers",
-   "sr": "Kućni punjači"
-  },
-  "1k7ivgw": {
-   "en": "Home charging for your EV buyers",
-   "sr": "Kućno punjenje za kupce električnih automobila"
-  },
-  "svqhim": {
-   "en": "A MID meter for your charger",
-   "sr": "MID brojilo za punjač"
-  },
-  "i2u08": {
-   "en": "Mini 11/22 kW with RFID, 5 m cable",
-   "sr": "Mini 11/22 kW sa RFID čitačem, kabl 5 m"
-  },
-  "2u8i9d": {
-   "en": "New",
-   "sr": "Novo"
-  },
-  "5m9m97": {
-   "en": "New builds and developers",
-   "sr": "Novogradnja i investitori"
-  },
-  "1meahdh": {
-   "en": "Five free document templates",
-   "sr": "Pet besplatnih šablona papira"
-  },
-  "1wif7kd": {
-   "en": "Message us — we reply within 48 h",
-   "sr": "Piši nam — javljamo se u roku od 48 h"
-  },
-  "gaeqe9": {
-   "en": "How they differ and which one suits your garage",
-   "sr": "Po čemu se razlikuju i koji je za tvoju garažu"
-  },
-  "13yr8bp": {
-   "en": "A reinforced socket or an 11 kW wallbox with basic installation next to the distribution board. The price is final.",
-   "sr": "Pojačana utičnica ili wallbox 11 kW sa osnovnom ugradnjom pored razvodne table. Cena je konačna."
-  },
-  "cd5x25": {
-   "en": "Help",
-   "sr": "Pomoć"
-  },
-  "oed8al": {
-   "en": "Help choosing a charger",
-   "sr": "Pomoć pri izboru punjača"
-  },
-  "1ptjphn": {
-   "en": "Portable chargers",
-   "sr": "Prenosni punjači"
-  },
-  "18hqhug": {
-   "en": "Optional subscription",
-   "sr": "Pretplata po izboru"
-  },
-  "ysxaa0": {
-   "en": "Shop for businesses",
-   "sr": "Prodavnica za firme"
-  },
-  "14e6p99": {
-   "en": "An 11 or 22 kW charger at home",
-   "sr": "Punjač od 11 ili 22 kW kod kuće"
-  },
-  "18rnv0v": {
-   "en": "Charger with installation",
-   "sr": "Punjač sa ugradnjom"
-  },
-  "1o64wdp": {
-   "en": "Chargers with free delivery",
-   "sr": "Punjači sa besplatnom dostavom"
-  },
-  "1rcwede": {
-   "en": "Charging an electric car at home",
-   "sr": "Punjenje električnog auta kod kuće"
-  },
-  "131wajb": {
-   "en": "Charging at the employee's home or in the company car park",
-   "sr": "Punjenje kod kuće zaposlenog ili na parkingu firme"
-  },
-  "1ec10fx": {
-   "en": "Solutions for businesses and buildings →",
-   "sr": "Rešenja za firme i zgrade →"
-  },
-  "1jf8qyu": {
-   "en": "Just the charger",
-   "sr": "Samo punjač"
-  },
-  "1smvxyh": {
-   "en": "Installation only",
-   "sr": "Samo ugradnja"
-  },
-  "nutnl1": {
-   "en": "Apartment buildings",
-   "sr": "Stambene zgrade"
-  },
-  "101ocml": {
-   "en": "Apartment buildings and building managers",
-   "sr": "Stambene zgrade i upravnici"
-  },
-  "10wdg8i": {
-   "en": "Every user pays for electricity by their own meter",
-   "sr": "Svaki korisnik plaća struju po svom brojilu"
-  },
-  "1o0tjvt": {
-   "en": "Everything for businesses and buildings",
-   "sr": "Sve za firme i zgrade"
-  },
-  "1qm5gh4": {
-   "en": "All chargers and accessories",
-   "sr": "Svi punjači i oprema"
-  },
-  "19jhblb": {
-   "en": "Tesla, BYD, VW, Renault and other models",
-   "sr": "Tesla, BYD, VW, Renault i drugi modeli"
-  },
-  "vzsxea": {
-   "en": "Conduit and a junction box at every spot while the building goes up",
-   "sr": "Trasa i kutija kod svakog mesta dok se zgrada gradi"
-  },
-  "15wnkrf": {
-   "en": "Installation",
-   "sr": "Ugradnja"
-  },
-  "fox9sa": {
-   "en": "We install the wallbox you already have: next to the distribution board, with up to 2 m of cable, an RCD (FID) and a circuit breaker.",
-   "sr": "Ugrađujemo wallbox koji već imaš: pored razvodne table, do 2 m kabla, sa FID zaštitom i automatskim osiguračem."
-  },
-  "67wmdb": {
-   "en": "Wallbox with a cable or a socket",
-   "sr": "Wallbox sa kablom ili sa utičnicom"
-  },
-  "30qeyi": {
-   "en": "For a building, hotel or company",
-   "sr": "Za zgradu, hotel ili firmu"
-  },
-  "13rdfwm": {
-   "en": "A building, hotel, garage or company?",
-   "sr": "Zgrada, hotel, garaža ili firma?"
-  },
-  "1vcwzqn": {
-   "en": "5 m cable",
-   "sr": "kabl 5 m"
-  },
-  "100e2pv": {
-   "en": "from 24.000 RSD",
-   "sr": "od 24.000 RSD"
-  },
-  "1cfrnvd": {
-   "en": "from 39.000 RSD",
-   "sr": "od 39.000 RSD"
-  },
-  "1vhffaf": {
-   "en": "from 69.900 RSD",
-   "sr": "od 69.900 RSD"
-  },
-  "1fx1wgz": {
-   "en": "socket",
-   "sr": "utičnica"
-  },
-  "1n1t7rh": {
-   "en": "Assembly templates",
-   "sr": "Šabloni za skupštinu"
-  },
-  "mjjj3a": {
-   "en": "Assembly templates and billing by the MID meter",
-   "sr": "Šabloni za skupštinu i obračun po MID brojilu"
-  },
-  "1l2qyyp": {
-   "en": "What the subscription covers →",
-   "sr": "Šta pokriva pretplata →"
-  },
-  "y3fo5": {
-   "en": "What you need and what it costs",
-   "sr": "Šta ti treba i koliko košta"
-  },
-  "o657v0": {
-   "en": "What do you need?",
-   "sr": "Šta ti treba?"
-  },
-  "19d8o0p": {
-   "en": "Free delivery",
-   "sr": "Besplatna dostava"
-  },
-  "1c9fwq4": {
-   "en": "Just need a charger?",
-   "sr": "Treba ti samo punjač?"
-  },
-  "lhv7ym": {
-   "en": "Our shop has home chargers from 69.900 RSD, portable chargers and cables. Delivery across Serbia is free, and you can add installation to your order.",
-   "sr": "U prodavnici su kućni punjači od 69.900 RSD, prenosni punjači i kablovi. Dostava po Srbiji je besplatna, a ugradnju možeš dodati uz porudžbinu."
-  },
-  "1k0fxei": {
-   "en": "Can I buy just the charger, without installation?",
-   "sr": "Mogu li da kupim samo punjač, bez ugradnje?"
-  },
-  "13ms9mb": {
-   "en": "You can. The shop has home and portable chargers, cables and accessories, and delivery across Serbia is free. You can add installation to your order — from 24.000 RSD.",
-   "sr": "Možeš. U prodavnici su kućni i prenosni punjači, kablovi i oprema, a dostava po Srbiji je besplatna. Ugradnju možeš dodati uz porudžbinu — od 24.000 RSD."
-  },
-  "1pgdgpl": {
-   "sr": "Cene u tabeli su naša računica na osnovu cenovnika EPS-a i navedenih naknada, zaokružene. Obračunska snaga, trošak snabdevača i TV taksa uglavnom ne rastu zbog punjenja. Izuzetak su trofazna domaćinstva sa 11,04–17,25 kW dok važi prelazno pravilo AERS-a: kada punjenje podigne mesec preko 350 kWh, obračunava se 11,04 umesto 6,90 kW.",
-   "en": "The prices in the table are our own calculation based on the EPS price list and the fees listed, rounded. Billed capacity, the supplier cost and the TV fee mostly do not grow with charging. The exception is three-phase households with 11.04–17.25 kW while the AERS transitional rule applies: when charging pushes a month over 350 kWh, 11.04 kW is billed instead of 6.90 kW."
-  },
-  "1fkxtka": {
-   "sr": "Do kada pravilo važi, piše u vodiču",
-   "en": "How long the rule applies is explained in the guide"
-  },
-  "1je366d": {
-   "sr": "obračunska snaga posle 2026",
-   "en": "billed capacity after 2026"
-  },
-  "1okfw9m": {
-   "en": "How a company meters electricity for a company car charged at an employee’s home: a MID meter at the spot, a monthly statement in kWh and how the reimbursement is taxed.",
-   "sr": "Kako firma meri struju za službeni auto koji se puni kod zaposlenog: MID brojilo na mestu, mesečni obračun u kWh i porez na naknadu."
-  },
-  "11wabiv": {
-   "en": "A MID meter at the charging spot, a monthly statement in kWh, the electricity price at the employee’s address and the tax on the reimbursement.",
-   "sr": "MID brojilo na mestu za punjenje, mesečni obračun u kWh, cena struje na adresi zaposlenog i porez na naknadu."
-  },
-  "iawb6e": {
-   "en": "A company measures the electricity used by a company car with a dedicated MID meter at the charging spot and reimburses the cost from a monthly statement: the kWh used, at the electricity price for the employee’s address. The Ministry of Finance has published no opinion on this reimbursement, so the safest course is to pay it as salary, with income tax and social contributions.",
-   "sr": "Firma meri struju za službeni auto posebnim MID brojilom na mestu za punjenje i trošak vraća po mesečnom obračunu: kWh po ceni struje na adresi zaposlenog. Mišljenja Ministarstva finansija o toj naknadi nema, pa je najsigurnije da je firma isplaćuje kao zaradu, uz porez i doprinose."
-  },
-  "1umr7hr": {
-   "en": "That’s why the company sets out in advance, in an internal policy, which price per kWh it recognizes: the average price from the employee’s bill, including all charges, or the price for the zone and rate from the EPS price list. The statement always shows the kWh as well, so the amount can be checked either way.",
-   "sr": "Zato firma unapred, u internom aktu, određuje koju cenu kWh priznaje: prosečnu cenu sa računa zaposlenog, sa svim naknadama, ili cenu za zonu i tarifu iz cenovnika EPS-a. Obračun uvek daje i kWh, pa se iznos može proveriti na oba načina."
-  },
-  "175xzyp": {
-   "en": "Tax and documents before the first reimbursement",
-   "sr": "Porez i papiri pre prve naknade"
-  },
-  "lyeqsv": {
-   "en": "We haven’t found a published opinion from the Ministry of Finance on reimbursing electricity for a company car charged at an employee’s home. The Personal Income Tax Law does not list such a reimbursement among non-taxable receipts (Art. 18), so before the first payment the safest course is to settle the following:",
-   "sr": "Nismo našli objavljeno mišljenje Ministarstva finansija o naknadi troška struje za službeni auto koji se puni kod zaposlenog. Zakon o porezu na dohodak građana takvu naknadu ne navodi među neoporezivim primanjima (čl. 18), pa je pre prve isplate najsigurnije urediti ovo:"
-  },
-  "1fa96xz": {
-   "en": "pay the reimbursement as salary: the amount is grossed up, and the company pays 10% income tax (Art. 16 of the Personal Income Tax Law) and social contributions (Art. 13 of the Law on Mandatory Social Insurance Contributions);",
-   "sr": "naknadu isplaćujte kao zaradu: iznos se preračunava u bruto, a firma plaća porez od 10% (čl. 16 Zakona o porezu na dohodak građana) i doprinose (čl. 13 Zakona o doprinosima za obavezno socijalno osiguranje);"
-  },
-  "1k0ckdb": {
-   "en": "the basis for payment is two documents for the same month: the MID meter statement (kWh) and the employee’s electricity bill (price);",
-   "sr": "osnov za isplatu su dva dokumenta za isti mesec: obračun po MID brojilu (kWh) i račun za struju zaposlenog (cena);"
-  },
-  "6yeaap": {
-   "en": "write the kWh price and the calculation method into an internal policy, so anyone can check the amount;",
-   "sr": "cenu kWh i način obračuna upišite u interni akt, da bi svako mogao da proveri iznos;"
-  },
-  "1dv9wy7": {
-   "en": "sign a written agreement with the employee: who may charge at that spot, who owns the charger and the meter, and what happens to them if the employee leaves the company or moves;",
-   "sr": "sa zaposlenim potpišite pisani sporazum: ko sme da puni na tom mestu, čiji su punjač i brojilo i šta biva sa njima kad zaposleni napusti firmu ili se preseli;"
-  },
-  "198jyky": {
-   "en": "if the employee also uses the company car privately, that is taxed separately: 1% of the car’s market value per month (Art. 14a of the Personal Income Tax Law);",
-   "sr": "ako zaposleni službeni auto koristi i privatno, to se oporezuje posebno: 1% tržišne vrednosti vozila mesečno (čl. 14a Zakona o porezu na dohodak građana);"
-  },
-  "1qulrqg": {
-   "en": "VAT: Evolako is a sole proprietor outside the VAT system, so our invoice for the charger and installation carries no VAT.",
-   "sr": "PDV: preduzetnik Evolako nije u sistemu PDV-a, pa na našem računu za punjač i ugradnju PDV-a nema."
-  },
-  "xcisxy": {
-   "en": "If you’d rather not pay the reimbursement as salary, charge the company car in the company parking lot, where the company pays for the electricity itself, so there is no reimbursement to the employee. Metering and power in the parking lot are covered in the guide on ",
-   "sr": "Ako ne želite da naknadu isplaćujete kao zaradu, službeni auto punite na parkingu firme, gde struju plaća sama firma, pa naknade zaposlenom nema. Merenje i snaga na parkingu opisani su u vodiču o"
-  },
-  "3buhze": {
-   "en": "chargers in the company parking lot",
-   "sr": "punjačima na parkingu firme"
-  },
-  "2bvrun": {
-   "en": "We checked the regulations on December 12, 2026 (the Personal Income Tax Law and the Law on Contributions, as amended up to Official Gazette No. 80/2026).",
-   "sr": "Propise smo proverili 12. decembra 2026. (Zakon o porezu na dohodak građana i Zakon o doprinosima, zaključno sa „Sl. glasnik RS“, br. 80/2026)."
-  },
-  "1ckqito": {
-   "en": "Personal Income Tax Law (as amended up to Official Gazette No. 80/2026), Art. 14a, 16 and 18",
-   "sr": "Zakon o porezu na dohodak građana (zaključno sa „Sl. glasnik RS“, br. 80/2026), čl. 14a, 16 i 18"
-  },
-  "1c39iyj": {
-   "en": "Law on Mandatory Social Insurance Contributions, Art. 13",
-   "sr": "Zakon o doprinosima za obavezno socijalno osiguranje, čl. 13"
-  },
-  "xzlywz": {
-   "en": "Data for your books",
-   "sr": "Podaci za knjigovodstvo"
-  },
-  "yl4wz1": {
-   "en": "The PDF is a document for your accounting records, and the CSV imports into accounting software. The Ministry of Finance has published no opinion on this reimbursement, so the safest course is to pay it as salary, with income tax and social contributions.",
-   "sr": "PDF je dokument za knjigovodstvo, a CSV se uvozi u knjigovodstveni program. Mišljenja Ministarstva finansija o ovoj naknadi nema, pa je najsigurnije isplaćivati je kao zaradu, uz porez i doprinose."
-  },
-  "19uqhu7": {
-   "en": "The MID meter, monthly statements and the tax on the electricity reimbursement.",
-   "sr": "MID brojilo, mesečni obračun i porez na naknadu troška struje."
-  },
-  "p1wot8": {
-   "en": "The Ministry of Finance has published no opinion on reimbursing electricity for a company car, so the safest course is to pay it as salary, with 10% income tax and social contributions. We provide the data: a monthly per-spot statement with kWh and the amount at that address’s electricity rate.",
-   "sr": "Mišljenja Ministarstva finansija o naknadi troška struje za službeni auto nema, pa je najsigurnije isplaćivati je kao zaradu, uz porez od 10% i doprinose. Mi dajemo podatke: mesečni obračun po mestu sa kWh i iznosom po ceni struje na toj adresi."
-  },
-  "1rdpsus": {
-   "en": "If you are a VAT payer, 20% VAT is charged on the whole fee, whether charging counts as part of parking or as a separate supply of electricity (Art. 23 of the VAT Law). Every payment from an individual, including for a monthly pass, is recorded through an electronic fiscal device (Art. 3 and 4 of the Law on Fiscalization). Introduce separate billing by MID meter only once the Energy Agency (AERS) confirms in writing whether a license is needed for it.",
-   "sr": "Ako ste obveznik PDV-a, PDV od 20% obračunava se na ceo iznos naknade, bez obzira na to da li se punjenje smatra delom parkiranja ili posebnim prometom struje (čl. 23 Zakona o PDV). Svaka naplata fizičkom licu, i za mesečnu kartu, evidentira se preko elektronskog fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji). Posebnu naplatu po MID brojilu uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za nju potrebna licenca."
-  },
-  "1kquplg": {
-   "en": "Put who owns the charger and what happens to it when the employee leaves into a written agreement with the employee. The safest course is to pay the reimbursement for the electricity that charges the company car as salary, with income tax and social contributions, because the Personal Income Tax Law does not list it among non-taxable receipts (Art. 18).",
-   "sr": "Čiji je punjač i šta biva sa njim kad zaposleni ode, upišite u pisani sporazum sa zaposlenim. Naknadu za struju kojom se puni službeni auto najsigurnije je isplaćivati kao zaradu, uz porez i doprinose, jer je Zakon o porezu na dohodak građana ne navodi među neoporezivim primanjima (čl. 18)."
-  },
-  "1szstdx": {
-   "en": "At an employee’s home, charging is usually paid through that address’s electricity bill, so the company reimburses the cost at the price on that bill. How this works and how the reimbursement is taxed is covered in the guide on ",
-   "sr": "Kod kuće zaposlenog punjenje se obično plaća preko računa za struju te adrese, pa firma trošak vraća po ceni sa tog računa. Kako se to radi i kako se naknada oporezuje, opisano je u vodiču o"
-  },
-  "lwk63q": {
-   "en": "Operating leases are not mentioned in the published information about the program. Whether the subsidy also applies to them and whether it would affect the monthly price, ask the leasing company and the Ministry of Environmental Protection, which runs the program.",
-   "sr": "Operativni lizing se u objavljenim informacijama o programu ne pominje. Da li subvencija važi i za njega i da li bi se odrazila na mesečnu cenu, pitajte lizing kuću i Ministarstvo zaštite životne sredine, koje sprovodi program."
-  },
-  "7bl68q": {
-   "en": "A MID meter at the employee’s spot, a monthly statement in kWh and the tax on the reimbursement.",
-   "sr": "MID brojilo na mestu zaposlenog, mesečni obračun u kWh i porez na naknadu."
-  },
-  "1qkmn6f": {
-   "en": "Choosing a model is the hotel’s business decision. The safest options are charging at no charge or within the parking or room price: the Energy Law requires a license to sell electricity (Art. 2, 16 and 17), so introduce billing by metered kWh only once the Energy Agency (AERS) confirms in writing whether a license is needed for it. A hotel in the VAT system charges 20% VAT on paid charging (Art. 23 of the VAT Law) and issues the guest a fiscal receipt (Art. 3 and 4 of the Law on Fiscalization).",
-   "sr": "Izbor modela je poslovna odluka hotela. Najsigurnije je punjenje bez naplate ili u ceni parkinga ili noćenja: za prodaju struje Zakon o energetici traži licencu (čl. 2, 16 i 17), pa naplatu po izmerenim kWh uvedite tek kada Agencija za energetiku (AERS) pismeno odgovori da li je za nju potrebna licenca. Hotel u sistemu PDV-a na naplaćeno punjenje obračunava PDV od 20% (čl. 23 Zakona o PDV), a gostu izdaje fiskalni račun (čl. 3 i 4 Zakona o fiskalizaciji)."
-  },
-  "1c6xdmm": {
-   "en": "The charger goes on your meter, a MID meter measures consumption, and the tenant pays for electricity with the rent at the price on your bill. What to agree in writing and how VAT and fiscal receipts work.",
-   "sr": "Punjač ide na vaše brojilo, MID brojilo meri potrošnju, a zakupac struju plaća uz kiriju po ceni sa vašeg računa. Šta dogovoriti pisano i kako se obračunavaju PDV i fiskalni račun."
-  },
-  "17c3pem": {
-   "en": "MID stands for the EU Measuring Instruments Directive 2014/32/EU, and in Serbia the same area is covered by the Rulebook on Measuring Instruments (Official Gazette of RS 3/2018), which is aligned with that directive. A meter by which you bill another party for electricity is subject to legal metrological control (Art. 3 of the Law on Metrology): a compliant meter with the markings required in Serbia needs no initial verification, and after that it is verified every 12 years (Rulebook on Types of Measuring Instruments Subject to Legal Control, Art. 3 and 5).",
-   "sr": "MID je oznaka evropske Direktive o mernim instrumentima 2014/32/EU, a u Srbiji istu oblast uređuje Pravilnik o merilima („Sl. glasnik RS“, br. 3/2018), usklađen sa tom direktivom. Brojilo po kome drugom licu naplaćujete struju podleže zakonskoj kontroli (čl. 3 Zakona o metrologiji): usaglašeno brojilo sa oznakama propisanim u Srbiji prvi put se ne overava, a posle se overava svakih 12 godina (Pravilnik o vrstama merila koja podležu zakonskoj kontroli, čl. 3 i 5)."
-  },
-  "iwvsva": {
-   "en": "Electronic invoices via SEF are mandatory between VAT payers and toward the public sector, and they are not issued to individuals. The rest depends on how you rent out the garage:",
-   "sr": "Elektronska faktura preko SEF-a obavezna je između obveznika PDV i prema javnom sektoru, a fizičkim licima se ne izdaje. Ostalo zavisi od toga kako garažu izdajete:"
-  },
-  "1sdl8nl": {
-   "en": "a company or sole proprietor in the VAT system includes the electricity charged with the rent in the tax base and charges 20% VAT (Art. 17(3)(2) and Art. 23 of the VAT Law);",
-   "sr": "firma ili preduzetnik u sistemu PDV-a struju uz kiriju uključuje u osnovicu i obračunava PDV od 20% (čl. 17 st. 3 tač. 2 i čl. 23 Zakona o PDV);"
-  },
-  "w67iq0": {
-   "en": "outside the VAT system no VAT is charged, but the electricity you collect counts toward turnover: you must register for VAT once turnover over the previous 12 months exceeds 8.000.000 dinars;",
-   "sr": "van sistema PDV-a PDV se ne obračunava, ali naplaćena struja ulazi u promet: obaveza evidentiranja za PDV nastaje kad promet u prethodnih 12 meseci pređe 8.000.000 dinara;"
-  },
-  "40p6b0": {
-   "en": "a company or sole proprietor records payments from a tenant who is an individual through an electronic fiscal device (Art. 3 and 4 of the Law on Fiscalization);",
-   "sr": "firma ili preduzetnik naplatu od zakupca koji je fizičko lice evidentira preko elektronskog fiskalnog uređaja (čl. 3 i 4 Zakona o fiskalizaciji);"
-  },
-  "96lbum": {
-   "en": "if you rent out the garage as an individual, we found no regulation or opinion saying whether the electricity you collect counts as rental income, so the safest course is to declare it together with the rent;",
-   "sr": "ako garažu izdajete kao fizičko lice, propis ili mišljenje koje kaže da li se naplaćena struja računa u prihod od izdavanja nismo našli, pa je najsigurnije da je prijavite zajedno sa kirijom;"
-  },
-  "1qfzgkd": {
-   "en": "if the garage is on your apartment’s meter, the bill is in your name, and you charge the tenant for the metered kWh at the average price from the bill for the same month, because charging can push the bill into a more expensive zone.",
-   "sr": "ako je garaža na brojilu vašeg stana, račun glasi na vas, a zakupcu naplaćujete izmerene kWh po prosečnoj ceni sa računa za isti mesec, jer punjenje može da prebaci račun u skuplju zonu."
-  },
-  "1izr2v1": {
-   "en": "This is a list of topics, not a contract template: put them into the lease or into an addendum signed by both parties. Ask your insurer whether the garage policy also covers the charger.",
-   "sr": "Ovo je spisak tema, a ne šablon ugovora: upišite ih u ugovor o zakupu ili u aneks koji potpisuju obe strane. Osiguravača pitajte da li polisa za garažu obuhvata i punjač."
-  },
-  "19wrgdr": {
-   "en": "Law on Fiscalization, Art. 3 and 4",
-   "sr": "Zakon o fiskalizaciji, čl. 3 i 4"
-  },
-  "1jyt7rc": {
-   "en": "Law on Metrology (Official Gazette of RS 15/2016), Art. 3",
-   "sr": "Zakon o metrologiji („Sl. glasnik RS“, br. 15/2016), čl. 3"
-  },
-  "ae2kst": {
-   "en": "If EDS rejects the request, use the appeal within those 15 days; if the reason can be fixed, for example a missing document, you can also submit the request again. If the decision still doesn’t arrive after the reminder, submit another reminder and keep the receipts for the request and the reminders.",
-   "sr": "Ako EDS odbije zahtev, iskoristi žalbu u tom roku od 15 dana; ako je razlog otklonjiv, na primer nedostaje dokument, zahtev možeš i da podneseš ponovo. Ako rešenje ne stigne ni posle urgencije, predaj novu urgenciju i čuvaj potvrde o predaji zahteva i urgencija."
-  },
-  "1awxjd0": {
-   "en": "Installing a socket or charger with a MID meter, and the fee its user pays, need an ordinary majority of those present, with a quorum (Art. 42(1)(16), Art. 44(1) and Art. 45). If the decision also gives your neighbor exclusive use of a shared spot in the garage, that is disposing of a common part and takes 2/3 of all votes (Art. 44(2)). So the safest course is for the proposal to get 2/3 of all votes: such a decision holds in both cases.",
-   "sr": "Za postavljanje utičnice ili punjača sa MID brojilom i za naknadu koju plaća njegov korisnik dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16, čl. 44 st. 1 i čl. 45). Ako odluka komšiji daje i isključivo korišćenje zajedničkog mesta u garaži, to je raspolaganje zajedničkim delom i traži 2/3 ukupnog broja glasova (čl. 44 st. 2). Zato je najsigurnije da predlog dobije 2/3 svih glasova: takva odluka važi u oba slučaja."
-  },
-  "1dh3ajo": {
-   "en": "A decision cannot be guaranteed in advance, but a concrete proposal with metering has a better chance than a general debate. If the proposal doesn’t pass, don’t do anything on the shared installation yourself, because the assembly decides on items on common parts (Art. 42(1)(16)). Add answers to your neighbors’ objections to the proposal and bring it up again at the next meeting.",
-   "sr": "Odluka se ne može unapred garantovati, ali konkretan predlog sa merenjem ima više šanse od opšte rasprave. Ako predlog ne prođe, ne preduzimaj ništa sam na zajedničkoj instalaciji, jer o stvarima na zajedničkim delovima odlučuje skupština (čl. 42 st. 1 tač. 16). Predlog dopuni odgovorima na primedbe komšija i iznesi ga ponovo na sledećoj sednici."
-  },
-  "bliq6h": {
-   "en": "A template of the decision on the shared charging line that you fill in with your building’s details. Before the meeting, the draft decision should be reviewed by the building manager.",
-   "sr": "Šablon odluke o zajedničkoj liniji za punjače, koji popunjavate podacima svoje zgrade. Predlog odluke pre sednice treba da proveri upravnik."
-  },
-  "14lkbde": {
-   "en": "Installing a shared line and chargers, and the fee their owners pay, need an ordinary majority of the votes of those present, with a quorum (Law on Housing and Building Maintenance, Art. 42(1)(16) and Art. 44(1)). If the participants get spots for exclusive use in the shared garage, that is disposing of common parts and takes two-thirds of all votes (Art. 44(2)). A decision with two-thirds of all votes holds in both cases.",
-   "sr": "Za ugradnju zajedničke linije i punjača i za naknadu njihovih vlasnika dovoljna je obična većina glasova prisutnih, uz kvorum (Zakon o stanovanju i održavanju zgrada, čl. 42 st. 1 tač. 16 i čl. 44 st. 1). Ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, to je raspolaganje zajedničkim delovima i traži dve trećine ukupnog broja glasova (čl. 44 st. 2). Odluka sa dve trećine svih glasova važi u oba slučaja."
-  },
-  "1q41opp": {
-   "en": "The shared line and chargers need an ordinary majority of those present, with a quorum (Art. 42(1)(16) and Art. 44(1)); if the participants get spots for exclusive use in the shared garage, two-thirds of all votes are needed (Art. 44(2)). The building manager reviews the draft decision before the meeting, then puts the item on the agenda and signs the decision.",
-   "sr": "Za zajedničku liniju i punjače dovoljna je obična većina prisutnih, uz kvorum (čl. 42 st. 1 tač. 16 i čl. 44 st. 1); ako učesnici dobijaju mesta na isključivo korišćenje u zajedničkoj garaži, potrebne su dve trećine ukupnog broja glasova (čl. 44 st. 2). Predlog odluke pre sednice proverava upravnik, a zatim stavlja pitanje na dnevni red i potpisuje odluku."
-  },
-  "rwo48e": {
-   "en": "During the on-site assessment we check your approved power, distribution board and cable route, and tell you whether you need an increase at all. The assessment costs 2.990 RSD and counts toward the installation price. We set the wallbox current to match the power you already have; dynamic load management comes with WALLBOX PREMIUM with the PowerBoost meter.",
-   "sr": "Na proceni na licu mesta proveravamo odobrenu snagu, razvodnu tablu i put kabla i kažemo da li ti povećanje uopšte treba. Procena košta 2.990 RSD i uračunava se u cenu ugradnje. Struju wallboxa podešavamo prema snazi koju već imaš; dinamičko upravljanje ima WALLBOX PREMIUM sa PowerBoost brojilom."
-  },
-  "rdlm4e": {
-   "en": "Every month your EPS bill also includes billed power — an amount per kW, on top of the electricity you use. Until December 31, 2028, a transitional rule applies to three-phase households with approved power above 11.04 kW and up to 17.25 kW. They are billed for 11.04 kW, and in a month with consumption up to 350 kWh, for 6.90 kW.",
-   "sr": "Svakog meseca na računu EPS-a plaćaš i obračunsku snagu — iznos po kW, pored same potrošnje. Do 31. decembra 2028. važi prelazno pravilo za trofazna domaćinstva sa odobrenom snagom iznad 11,04, a najviše 17,25 kW. Njima se obračunava 11,04 kW, a u mesecu sa potrošnjom do 350 kWh — 6,90 kW."
-  },
-  "kl9zbn": {
-   "en": "While the transitional rule applies, going from 11.04 to 17.25 kW does not raise the billed power on your bill. On December 24, 2026, AERS extended this rule until December 31, 2028.",
-   "sr": "Prelazak sa 11,04 na 17,25 kW, dok važi prelazno pravilo, ne podiže obračunsku snagu na računu. AERS je 24. decembra 2026. produžio ovo pravilo do 31. decembra 2028."
-  },
-  "qm96l2": {
-   "en": "AERS: transitional billed-power rule extended until December 31, 2028 (December 24, 2026)",
-   "sr": "AERS: prelazno pravilo za obračunsku snagu produženo do 31. decembra 2028. (24. decembra 2026.)"
+  "zxj2zs": {
+   "en": "Infrastructure with the cable route and junction boxes for 20 more spots: 754.000–1.113.000 RSD",
+   "sr": "Infrastruktura sa trasom i kutijama za još 20 mesta: 754.000–1.113.000 RSD"
   }
  }
 }
